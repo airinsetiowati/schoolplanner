@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ringkasan jadwal mengajar, tugas, ulangan, dan agenda guru.">
+  <meta name="theme-color" content="#004ac6">
+  <title>Dashboard Guru — SchoolPlanner</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/app.css">
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen" data-role="guru" data-page="dashboard">
+  <a class="app-skip-link" href="#main-content">Lewati ke konten</a>
+  
+<aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest z-40 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)] app-sidebar" id="app-sidebar">
+<div class="flex flex-col">
+<div class="h-16 px-space-lg flex items-center gap-space-sm bg-surface-container-lowest">
+<img alt="Brand logo. - Primary color: #2563eb
+- Font: inter
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="../../assets/img/logo.svg"/>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">SchoolPlanner</span>
+<span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm tracking-wider uppercase font-semibold">GURU</span>
+</div>
+</div>
+<div class="px-space-md py-space-sm">
+<span class="px-space-sm font-label-sm text-label-sm uppercase text-outline tracking-wider font-semibold">Menu Utama</span>
+</div>
+<nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]">
+<a class="flex items-center gap-3 px-space-md py-2.5 transition-colors bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]" data-path="dashboard" href="dashboard.html" aria-current="page">
+<span class="material-symbols-outlined text-[20px]">grid_view</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="jadwal-mengajar" href="jadwal.html">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<span>Jadwal Mengajar</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tugas" href="tugas.html">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+<span>Tugas</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="ulangan-harian" href="ulangan-harian.html">
+<span class="material-symbols-outlined text-[20px]">quiz</span>
+<span>Ulangan Harian</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="kegiatan" href="kegiatan.html">
+<span class="material-symbols-outlined text-[20px]">event_note</span>
+<span>Kegiatan</span>
+</a>
+</nav>
+</div>
+<div class="p-space-md flex flex-col gap-1 bg-surface-container-lowest">
+<div class="px-space-sm pb-space-xs">
+<span class="font-label-sm text-label-sm uppercase text-outline tracking-wider font-semibold">Pengaturan &amp; Akun</span>
+</div>
+<nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]">
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="profil" href="profil.html">
+<span class="material-symbols-outlined text-[20px]">manage_accounts</span>
+<span>Profil</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors" data-path="login" href="../../index.html?logout=1">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Keluar</span>
+</a>
+</nav>
+</div>
+</aside>
+<div class="app-backdrop" data-app-backdrop aria-hidden="true"></div>
+<header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-30 flex items-center justify-between px-space-xl app-header">
+<button type="button" class="app-menu-toggle" data-menu-toggle aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="app-sidebar"><span class="material-symbols-outlined text-[23px]">menu</span></button><a class="app-mobile-brand" href="dashboard.html" aria-label="SchoolPlanner — Dashboard"><img src="../../assets/img/logo.svg" alt=""><span>SchoolPlanner</span></a>
+<div class="flex items-center gap-space-lg flex-1 max-w-xl">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]" placeholder="Cari jadwal, tugas, atau materi..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-space-lg">
+<div class="hidden xl:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary text-[18px]">calendar_month</span>
+
+</div>
+<button aria-label="Notifikasi" class="relative p-2 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-error text-on-error font-label-sm text-label-sm font-bold">2</span>
+</button>
+<div class="flex items-center gap-3 pl-2 app-profile">
+<div class="flex flex-col text-right">
+<span class="font-label-lg text-label-lg text-on-surface leading-tight font-semibold">Budi Santoso, S.Kom.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Guru Produktif RPL</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ring-2 ring-primary-container/20">
+<span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+</div>
+</div>
+</div>
+</header>
+
+  <main class="w-full pt-16 bg-surface px-space-xl py-space-xl app-main" id="main-content" tabindex="-1"><div class="flex flex-col w-full">
+<!-- Welcome & Quick Actions Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm mb-space-xl">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute right-40 -bottom-20 w-64 h-64 rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col xl:flex-row xl:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-1 max-w-2xl">
+<div class="flex items-center gap-2">
+
+<span class="text-outline font-label-sm text-label-sm">•</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">SMK Unggulan Terpadu</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1">
+          Selamat Datang! 👋
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Berikut adalah ringkasan jadwal pembelajaran, evaluasi tugas siswa, dan agenda kegiatan Anda hari ini di SMK Unggulan Terpadu.
+        </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-3">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary-container transition-all active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" type="button">
+<span class="material-symbols-outlined text-[18px]">add_task</span>
+<span>+ Berikan Tugas</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-surface-container-lowest text-secondary font-label-lg text-label-lg shadow-sm hover:bg-surface-container-low transition-all active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[18px]">quiz</span>
+<span>+ Buat Ulangan</span>
+</button>
+<a class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-lg bg-surface-container text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-high hover:text-on-surface transition-colors" href="jadwal.html">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Lihat Jadwal Lengkap</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Stat Cards (4 Grid) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-xl">
+<!-- Stat 1: Jadwal Mengajar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Jadwal Mengajar</span>
+<span class="font-display-md text-display-md text-on-surface mt-1" id="guruStatJadwal">0 Sesi Mengajar</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">schedule</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="guruStatJadwalMeta">Total 0 JP terdaftar</span>
+</div>
+</div>
+<!-- Stat 2: Jumlah Tugas Diberikan -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Tugas Diberikan</span>
+<span class="font-display-md text-display-md text-on-surface mt-1" id="guruStatTugas">0 Tugas Aktif</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">assignment</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">school</span>
+
+</div>
+</div>
+<!-- Stat 3: Tugas Perlu Diperiksa -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Perlu Diperiksa</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">Evaluasi</span>
+</div>
+<span class="font-display-md text-display-md text-on-surface mt-1" id="guruStatPeriksa">0 Siswa</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">fact_check</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">rate_review</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Rekap ketuntasan tugas siswa</span>
+</div>
+</div>
+<!-- Stat 4: Ulangan Terdekat -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Ulangan Terdekat</span>
+<span class="font-headline-lg text-headline-lg text-on-surface mt-1 truncate" id="guruStatUlangan">Belum Ada</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">assignment_turned_in</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">event</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="guruStatUlanganMeta">Belum ada jadwal ulangan</span>
+</div>
+</div>
+</div>
+<!-- Middle Section: 2 Columns Balanced (Jadwal Mengajar & Tugas Terbaru) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl mb-space-xl">
+<!-- Left Column: Jadwal Mengajar (span 6) -->
+<div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col">
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">calendar_today</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Jadwal Mengajar</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Prioritas pembelajaran tatap muka &amp; laboratorium</p>
+</div>
+</div>
+<a class="font-label-md text-label-md text-primary hover:text-primary-container inline-flex items-center gap-1 font-semibold group" href="jadwal.html">
+<span>Lihat Semua</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Schedule List -->
+<div class="flex flex-col gap-3 flex-1" id="guruDashboardJadwalList">
+<div class="p-6 rounded-xl bg-surface-container-low/60 border border-dashed border-outline-variant/40 text-center text-outline font-body-sm text-body-sm">Memuat jadwal mengajar...</div>
+</div>
+</div>
+<!-- Right Column: Tugas Terbaru (span 6) -->
+<div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col">
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">assignment</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Tugas Terbaru</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Progres pengumpulan &amp; status evaluasi siswa</p>
+</div>
+</div>
+<a class="font-label-md text-label-md text-primary hover:text-primary-container inline-flex items-center gap-1 font-semibold group" href="tugas.html">
+<span>Lihat Semua Tugas</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Tugas Cards -->
+<div class="flex flex-col gap-3 flex-1" id="guruDashboardTugasList">
+<div class="p-6 rounded-xl bg-surface-container-low/60 border border-dashed border-outline-variant/40 text-center text-outline font-body-sm text-body-sm">Memuat daftar tugas...</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: 2 Columns Balanced (Ulangan Terdekat & Informasi Kegiatan Sekolah) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<!-- Left Column: Ulangan Terdekat (span 6) -->
+<div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col">
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[22px]">quiz</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Ulangan Terdekat</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Jadwal asesmen formatif dan PTS mendatang</p>
+</div>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors font-semibold" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Jadwalkan Ulangan</span>
+</button>
+</div>
+<!-- Exam List -->
+<div class="flex flex-col gap-3 flex-1" id="guruDashboardUlanganList">
+<div class="p-6 rounded-xl bg-surface-container-low/60 border border-dashed border-outline-variant/40 text-center text-outline font-body-sm text-body-sm">Memuat jadwal ulangan...</div>
+</div>
+</div>
+<!-- Right Column: Informasi Kegiatan Sekolah (span 6) -->
+<div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col">
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">event_note</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Informasi Kegiatan Sekolah</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Agenda kedinasan, rapat, dan workshop guru</p>
+</div>
+</div>
+<a class="font-label-md text-label-md text-primary hover:text-primary-container inline-flex items-center gap-1 font-semibold group" href="kegiatan.html">
+<span>Lihat Agenda Lengkap</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Event Items -->
+<div class="flex flex-col gap-3 flex-1" id="guruDashboardKegiatanList">
+<div class="p-6 rounded-xl bg-surface-container-low/60 border border-dashed border-outline-variant/40 text-center text-outline font-body-sm text-body-sm">Memuat agenda kegiatan...</div>
+</div>
+</div>
+</div>
+</div></main>
+  <div id="app-toast-stack" aria-live="polite" aria-atomic="false"></div>
+  
+  <script src="../../assets/js/app.js"></script>
+</body>
+</html>

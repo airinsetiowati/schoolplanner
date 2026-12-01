@@ -1,0 +1,898 @@
+<aside class="fixed left-0 top-0 bottom-0 w-64 bg-surface-container-lowest z-50 flex flex-col shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Brand logo. - Primary color: #2563eb
+- Font: inter
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XVsKpEIq-4A7XWtBmuNRewTYwloGpY0619tQrXYMWAJ4_puBtvaOKEJf5zXYVK3Lg46CXw0eV4xPRCulZPTUosyGyrBDCujKqwSzOAcpaEoQNvBCe4Daj9QkWtoCLrqqU1dgcqJw2Ch34g4iXBCF9HJ8oZiXblm__0NNJHhrq42X1qTUeEhCG3OxvNfyNL_qxCjTzaIG81biVy9fhcaAn4fr2MT8a1_UnWTLJAgPHarkFm3id0BGnRmCs"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface truncate leading-tight">SchoolPlanner</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Admin Panel</span></div></div><div class="flex-1 overflow-y-auto px-space-sm py-space-md space-y-space-md"><div class="px-space-sm"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">MENU UTAMA</span></div><nav class="space-y-space-xs flex flex-col" data-active-classes="bg-primary-container text-on-primary font-bold shadow-sm rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="data-siswa" href="#"><span class="material-symbols-outlined text-[20px]">school</span><span>Data Siswa</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="data-guru" href="#"><span class="material-symbols-outlined text-[20px]">badge</span><span>Data Guru</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="data-kelas" href="#"><span class="material-symbols-outlined text-[20px]">meeting_room</span><span>Data Kelas</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="data-jurusan" href="#"><span class="material-symbols-outlined text-[20px]">account_tree</span><span>Data Jurusan</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="mata-pelajaran" href="#"><span class="material-symbols-outlined text-[20px]">auto_stories</span><span>Mata Pelajaran</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="jadwal" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>Jadwal</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="ujian" href="#"><span class="material-symbols-outlined text-[20px]">assignment</span><span>Ujian</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-colors bg-primary-container text-on-primary font-bold shadow-sm rounded-lg" data-path="kegiatan" href="#"><span class="material-symbols-outlined text-[20px]">event_available</span><span>Kegiatan</span></a></nav><div class="px-space-sm pt-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">PENGATURAN</span></div><nav class="space-y-space-xs flex flex-col" data-active-classes="bg-primary-container text-on-primary font-bold shadow-sm rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md" data-path="profil" href="#"><span class="material-symbols-outlined text-[20px]">manage_accounts</span><span>Profil</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors font-body-md text-body-md" data-path="login" href="#"><span class="material-symbols-outlined text-[20px]">logout</span><span>Keluar</span></a></nav></div><div class="p-space-sm bg-surface-container-low"><div class="flex items-center gap-space-sm px-space-xs py-space-xs"><div class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></div><span class="font-label-sm text-label-sm text-on-surface-variant">Sistem Sinkron • v2.4</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-gutter shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-space-md flex-1 max-w-lg"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span><input class="w-full h-10 pl-10 pr-space-md bg-surface-container-low text-on-surface placeholder:text-outline rounded-lg font-body-md text-body-md outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Cari siswa, guru, kelas, kegiatan..." type="text"/></div></div><div class="flex items-center gap-space-lg"><div class="hidden xl:flex items-center gap-space-sm"><span class="font-body-sm text-body-sm text-on-surface-variant">Senin, 10 Maret 2025</span><span class="w-1 h-1 rounded-full bg-outline-variant"></span><span class="inline-flex items-center px-space-xs py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">TA 2024/2025 Genap</span></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-error text-on-error font-label-sm text-[10px] font-bold">3</span></button><div class="h-6 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-lg text-label-lg text-on-surface leading-tight font-semibold">Drs. H. Mulyadi, M.Pd.</span><span class="font-label-sm text-label-sm text-on-surface-variant">Administrator Sekolah</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/10" src="https://lh3.googleusercontent.com/aida/AEtjO1WBnvhGUgISFGM0tDpXUof6e5VoOQ-Ggw6z032A0dwpN1C7ZzBk3eVkWxaFUVlNVxqsqEjmkVHgHNTYIwy_luk05AfrVP9lL9yKoM1lbE_GrfRCjTONcseaM0C04471n3N4K9o2GxCQ1atfMdfJfw13uphl3--86RqeStDOYbv6uut5vukndfkJFesDYgz_WntbWc5pSEWksFHDRU-YEzxpZ5o3iyxCrIAwKQ0Y0nOnj4JbWMUHe6VJXGA"/></div></div></header><main class="relative w-full pt-16 bg-surface min-h-screen px-gutter py-space-lg"><div class="flex flex-col w-full space-y-space-lg">
+<!-- Top Breadcrumb & Summary Header -->
+<section class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="space-y-1">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">
+<span class="text-primary font-bold">SMK Unggulan Terpadu</span>
+<span>•</span>
+<span>Manajemen Kegiatan & Agenda</span>
+</div>
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight">Kegiatan Sekolah</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Kelola informasi kegiatan, workshop, lomba, dan agenda resmi yang berlangsung di sekolah.</p>
+</div>
+<!-- Quick Metrics -->
+<div class="flex items-center gap-space-md flex-wrap sm:flex-nowrap">
+<div class="flex items-center gap-space-md bg-surface-container-lowest px-space-md py-space-sm rounded-xl shadow-sm min-w-[210px]">
+<div class="w-11 h-11 rounded-lg bg-primary-container/10 text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Kegiatan</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold">24 Agenda</span>
+<span class="font-label-sm text-label-sm text-tertiary font-medium">18 Terjadwal • 4 Berlangsung</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md bg-surface-container-lowest px-space-md py-space-sm rounded-xl shadow-sm min-w-[210px]">
+<div class="w-11 h-11 rounded-lg bg-secondary-container/10 text-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">event_upcoming</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Agenda Bulan Ini</span>
+<span class="font-headline-md text-headline-md text-on-surface font-bold">8 Kegiatan</span>
+<span class="font-label-sm text-label-sm text-outline font-medium">Maret 2025</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Actions Toolbar -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-space-md">
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-sm flex-1">
+<button class="bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2.5 rounded-lg flex items-center gap-2 shadow-sm transition-colors" onclick="openModal('modal-tambah')" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Tambah Kegiatan</span>
+</button>
+<div class="relative w-full sm:w-72">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-low transition-colors" placeholder="Cari kegiatan, lokasi, panitia..." type="text"/>
+</div>
+<!-- Filter Bulan -->
+<select class="h-10 px-3 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none cursor-pointer">
+<option>Semua Bulan</option>
+<option selected="">Maret 2025 (Aktif)</option>
+<option>April 2025</option>
+<option>Mei 2025</option>
+<option>Juni 2025</option>
+</select>
+<!-- Filter Jenis Kegiatan -->
+<select class="h-10 px-3 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none cursor-pointer">
+<option>Semua Jenis</option>
+<option>Workshop</option>
+<option>Kegiatan Sekolah</option>
+<option>Seminar</option>
+<option>Perlombaan</option>
+<option>Kegiatan Akademik</option>
+</select>
+<!-- Filter Status -->
+<select class="h-10 px-3 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none cursor-pointer">
+<option>Semua Status</option>
+<option>Akan Datang</option>
+<option>Sedang Berlangsung</option>
+<option>Selesai</option>
+</select>
+</div>
+<!-- Right controls: Print, Export, View Toggle -->
+<div class="flex items-center gap-space-xs self-end xl:self-center">
+<button class="p-2 rounded-lg bg-surface text-on-surface-variant hover:bg-surface-container transition-colors" title="Unduh Rekap Kegiatan" type="button">
+<span class="material-symbols-outlined text-[20px]">file_download</span>
+</button>
+<button class="p-2 rounded-lg bg-surface text-on-surface-variant hover:bg-surface-container transition-colors" title="Cetak Daftar Agenda" type="button">
+<span class="material-symbols-outlined text-[20px]">print</span>
+</button>
+<div class="h-6 w-px bg-surface-container-high mx-1"></div>
+<div class="flex items-center bg-surface p-1 rounded-lg">
+<button class="p-1.5 rounded-md bg-surface-container-lowest text-primary shadow-sm" id="btn-view-grid" onclick="setViewMode('grid')" title="Tampilan Kartu" type="button">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</button>
+<button class="p-1.5 rounded-md text-on-surface-variant hover:text-on-surface" id="btn-view-list" onclick="setViewMode('list')" title="Tampilan Tabel / List" type="button">
+<span class="material-symbols-outlined text-[18px]">format_list_bulleted</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Section: Cards Grid View -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg" id="activities-grid">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<div class="space-y-space-md pl-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+            Workshop
+          </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+            Sedang Berlangsung
+          </span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors leading-snug cursor-pointer" onclick="openDetail(0)">
+            Workshop Pengembangan Aplikasi Mobile Flutter & Cloud Firebase
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Pelatihan teknis intensif pembuatan aplikasi mobile berbasis Flutter dengan integrasi REST API dan Firebase untuk siswa kelas XI dan XII RPL.
+          </p>
+</div>
+<div class="space-y-2 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span class="text-on-surface font-medium">10 - 12 Maret 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>08:00 - 15:30 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Laboratorium Komputer RPL 1 & 2</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-low/50 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-xl">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold flex items-center gap-1" onclick="openDetail(0)" type="button">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="openEditModal(0)" title="Edit Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container transition-colors" onclick="openDeleteModal('Workshop Pengembangan Aplikasi Mobile Flutter & Cloud Firebase')" title="Hapus Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary"></div>
+<div class="space-y-space-md pl-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+            Seminar
+          </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            Akan Datang
+          </span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors leading-snug cursor-pointer" onclick="openDetail(1)">
+            Seminar Industri: Peluang Karier Cyber Security & DevOps 2025
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Menghadirkan narasumber praktisi dari PT Telekomunikasi Indonesia membahas kesiapan kompetensi lulusan IT kejuruan.
+          </p>
+</div>
+<div class="space-y-2 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span class="text-on-surface font-medium">15 Maret 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>09:00 - 12:30 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Auditorium Utama Lantai 3</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-low/50 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-xl">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold flex items-center gap-1" onclick="openDetail(1)" type="button">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="openEditModal(1)" title="Edit Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container transition-colors" onclick="openDeleteModal('Seminar Industri: Peluang Karier Cyber Security & DevOps 2025')" title="Hapus Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary-container"></div>
+<div class="space-y-space-md pl-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+            Perlombaan
+          </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            Akan Datang
+          </span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors leading-snug cursor-pointer" onclick="openDetail(2)">
+            Lomba Keterampilan Siswa (LKS) Tingkat Kota Jurusan IT Network
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Seleksi perwakilan sekolah untuk bidang IT Network System Administration dan Graphic Design Technology.
+          </p>
+</div>
+<div class="space-y-2 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span class="text-on-surface font-medium">20 - 22 Maret 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>07:30 - 16:00 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Lab Cisco Network & Server Hall</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-low/50 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-xl">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold flex items-center gap-1" onclick="openDetail(2)" type="button">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="openEditModal(2)" title="Edit Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container transition-colors" onclick="openDeleteModal('Lomba Keterampilan Siswa (LKS) Tingkat Kota Jurusan IT Network')" title="Hapus Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-tertiary-container"></div>
+<div class="space-y-space-md pl-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+            Kegiatan Akademik
+          </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            Akan Datang
+          </span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors leading-snug cursor-pointer" onclick="openDetail(3)">
+            Penilaian Tengah Semester (PTS) Genap TA 2024/2025
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Evaluasi capaian pembelajaran kurikulum merdeka berbasis komputer (CBT) terpusat di server sekolah.
+          </p>
+</div>
+<div class="space-y-2 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span class="text-on-surface font-medium">24 - 29 Maret 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>07:30 - 13:00 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Seluruh Ruang Kelas X, XI, XII</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-low/50 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-xl">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold flex items-center gap-1" onclick="openDetail(3)" type="button">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="openEditModal(3)" title="Edit Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container transition-colors" onclick="openDeleteModal('Penilaian Tengah Semester (PTS) Genap TA 2024/2025')" title="Hapus Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error"></div>
+<div class="space-y-space-md pl-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+            Kegiatan Sekolah
+          </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            Akan Datang
+          </span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors leading-snug cursor-pointer" onclick="openDetail(4)">
+            Bakti Sosial & Pesantren Ramadhan 1446 H
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Peningkatan karakter spiritual siswa kejuruan melalui kajian keagamaan, tadarus bersama, dan penyaluran sembako warga sekitar.
+          </p>
+</div>
+<div class="space-y-2 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span class="text-on-surface font-medium">02 - 04 April 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>08:00 - 14:00 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Masjid Al-Ittihad & Aula Barat</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-low/50 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-xl">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold flex items-center gap-1" onclick="openDetail(4)" type="button">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="openEditModal(4)" title="Edit Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container transition-colors" onclick="openDeleteModal('Bakti Sosial & Pesantren Ramadhan 1446 H')" title="Hapus Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-outline-variant"></div>
+<div class="space-y-space-md pl-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+            Workshop
+          </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low text-outline font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+            Selesai
+          </span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors leading-snug cursor-pointer" onclick="openDetail(5)">
+            Bootcamp UI/UX Design System dengan Figma untuk DKV
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+            Workshop perancangan prototipe interaktif modern dan design tokens standar industri digital.
+          </p>
+</div>
+<div class="space-y-2 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span class="text-on-surface font-medium">03 - 05 Maret 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>08:30 - 15:00 WIB</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Studio Multimedia Lantai 2</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-low/50 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-xl">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold flex items-center gap-1" onclick="openDetail(5)" type="button">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="openEditModal(5)" title="Edit Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container transition-colors" onclick="openDeleteModal('Bootcamp UI/UX Design System dengan Figma untuk DKV')" title="Hapus Kegiatan" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Alternative List View (Hidden by default, toggleable via UI) -->
+<section class="hidden bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden" id="activities-list">
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-md text-body-md">
+<thead class="bg-surface-container text-on-surface font-label-lg text-label-lg">
+<tr>
+<th class="py-3 px-space-md font-semibold">Nama Kegiatan</th>
+<th class="py-3 px-space-md font-semibold">Jenis</th>
+<th class="py-3 px-space-md font-semibold">Jadwal Pelaksanaan</th>
+<th class="py-3 px-space-md font-semibold">Lokasi</th>
+<th class="py-3 px-space-md font-semibold">Status</th>
+<th class="py-3 px-space-md font-semibold text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md font-semibold text-on-surface cursor-pointer" onclick="openDetail(0)">
+              Workshop Pengembangan Aplikasi Mobile Flutter & Cloud Firebase
+            </td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed text-xs font-semibold">Workshop</span>
+</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">10 - 12 Maret 2025 • 08:00 - 15:30</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">Lab Komputer RPL 1 & 2</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-xs font-semibold">Berlangsung</span>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1 rounded text-primary hover:bg-surface-container-high" onclick="openDetail(0)" title="Detail" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1 rounded text-on-surface-variant hover:bg-surface-container-high" onclick="openEditModal(0)" title="Edit" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1 rounded text-error hover:bg-error-container" onclick="openDeleteModal('Workshop Pengembangan Aplikasi Mobile Flutter & Cloud Firebase')" title="Hapus" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3.5 px-space-md font-semibold text-on-surface cursor-pointer" onclick="openDetail(1)">
+              Seminar Industri: Peluang Karier Cyber Security & DevOps 2025
+            </td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded-md bg-primary-fixed text-on-primary-fixed text-xs font-semibold">Seminar</span>
+</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">15 Maret 2025 • 09:00 - 12:30</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">Auditorium Utama Lantai 3</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary text-xs font-semibold">Akan Datang</span>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1 rounded text-primary hover:bg-surface-container-high" onclick="openDetail(1)" type="button"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="p-1 rounded text-on-surface-variant hover:bg-surface-container-high" onclick="openEditModal(1)" type="button"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+<button class="p-1 rounded text-error hover:bg-error-container" onclick="openDeleteModal('Seminar Industri: Peluang Karier Cyber Security & DevOps 2025')" type="button"><span class="material-symbols-outlined text-[18px]">delete</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Pagination Bar -->
+<section class="flex flex-col sm:flex-row items-center justify-between gap-space-md py-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<div>
+      Menampilkan <span class="font-semibold text-on-surface">1 - 6</span> dari <span class="font-semibold text-on-surface">24</span> kegiatan terdaftar
+    </div>
+<div class="flex items-center gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors font-medium cursor-not-allowed opacity-50" disabled="" type="button">
+        Sebelumnya
+      </button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-bold flex items-center justify-center shadow-sm" type="button">1</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high flex items-center justify-center transition-colors" type="button">2</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high flex items-center justify-center transition-colors" type="button">3</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high flex items-center justify-center transition-colors" type="button">4</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors font-medium" type="button">
+        Berikutnya
+      </button>
+</div>
+</section>
+<!-- MODAL 1: TAMBAH KEGIATAN -->
+<div class="fixed inset-0 z-50 hidden bg-on-background/50 backdrop-blur-sm flex items-center justify-center p-space-md" id="modal-tambah">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-2xl max-h-[921px] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+<div class="px-space-lg py-space-md flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">event_note</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Tambah Kegiatan Baru</h2>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high" onclick="closeModal('modal-tambah')" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-lg overflow-y-auto space-y-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Nama Kegiatan <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-low" placeholder="Contoh: Workshop Cloud Computing AWS & Azure" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Jenis Kegiatan <span class="text-error">*</span></label>
+<select class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none">
+<option value="Workshop">Workshop</option>
+<option value="Kegiatan Sekolah">Kegiatan Sekolah</option>
+<option value="Seminar">Seminar</option>
+<option value="Perlombaan">Perlombaan</option>
+<option value="Kegiatan Akademik">Kegiatan Akademik</option>
+</select>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Status Awal <span class="text-error">*</span></label>
+<select class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none">
+<option selected="" value="Akan Datang">Akan Datang</option>
+<option value="Sedang Berlangsung">Sedang Berlangsung</option>
+<option value="Selesai">Selesai</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Tanggal Mulai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="date"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Tanggal Selesai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="date"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Waktu Mulai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="time" value="08:00"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Waktu Selesai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="time" value="15:30"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Lokasi Pelaksanaan <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-low" placeholder="Contoh: Auditorium Utama Gedung C Lantai 3" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Deskripsi & Catatan Agenda</label>
+<textarea class="w-full p-3 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-low resize-none" placeholder="Tuliskan gambaran ringkas, materi pokok, atau instruksi kegiatan..." rows="3"></textarea>
+</div>
+</div>
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-4 py-2 rounded-lg bg-surface text-on-surface hover:bg-surface-container transition-colors font-label-lg text-label-lg font-medium" onclick="closeModal('modal-tambah')" type="button">Batal</button>
+<button class="px-4 py-2 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-semibold shadow-sm transition-colors" onclick="saveNewActivity()" type="button">Simpan Kegiatan</button>
+</div>
+</div>
+</div>
+<!-- MODAL 2: DETAIL KEGIATAN -->
+<div class="fixed inset-0 z-50 hidden bg-on-background/50 backdrop-blur-sm flex items-center justify-center p-space-md" id="modal-detail">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-2xl max-h-[921px] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+<div class="px-space-lg py-space-md flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">info</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Detail Informasi Kegiatan</h2>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high" onclick="closeModal('modal-detail')" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-lg overflow-y-auto space-y-space-lg">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="px-2.5 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold" id="detail-type-badge">Workshop</span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold" id="detail-status-badge">Sedang Berlangsung</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-bold leading-snug" id="detail-title">
+            Workshop Pengembangan Aplikasi Mobile Flutter & Cloud Firebase
+          </h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Tanggal Pelaksanaan</span>
+<p class="font-body-md text-body-md text-on-surface font-semibold flex items-center gap-1.5" id="detail-date">
+<span class="material-symbols-outlined text-primary text-[18px]">calendar_today</span>
+              10 - 12 Maret 2025
+            </p>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Waktu Agenda</span>
+<p class="font-body-md text-body-md text-on-surface font-semibold flex items-center gap-1.5" id="detail-time">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+              08:00 - 15:30 WIB
+            </p>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Lokasi / Ruangan</span>
+<p class="font-body-md text-body-md text-on-surface font-semibold flex items-center gap-1.5" id="detail-loc">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+              Laboratorium Komputer RPL 1 & 2
+            </p>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Target / Lingkup Peserta</span>
+<p class="font-body-md text-body-md text-on-surface font-semibold flex items-center gap-1.5" id="detail-target">
+<span class="material-symbols-outlined text-primary text-[18px]">group</span>
+              Siswa Tingkat XI & XII RPL
+            </p>
+</div>
+</div>
+<div class="space-y-space-xs">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold uppercase tracking-wide">Deskripsi Kegiatan</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="detail-desc">
+            Pelatihan teknis intensif pembuatan aplikasi mobile berbasis Flutter dengan integrasi REST API dan Firebase untuk siswa kelas XI dan XII RPL. Peserta dilatih membangun arsitektur clean-code, manajemen otentikasi pengguna, penyimpanan data cloud real-time, dan tata kelola repository Git.
+          </p>
+</div>
+<div class="p-space-md rounded-xl bg-primary-fixed/30 flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">verified_user</span>
+<div class="space-y-0.5">
+<span class="font-label-sm text-label-sm text-primary font-bold">Verifikasi Panitia Akademik</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kegiatan resmi ini telah terdaftar dalam kalender akademik semester genap dan disetujui oleh Kepala Sekolah.</p>
+</div>
+</div>
+</div>
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-between">
+<button class="px-4 py-2 rounded-lg bg-surface text-on-surface hover:bg-surface-container font-label-lg text-label-lg transition-colors" onclick="closeModal('modal-detail')" type="button">Tutup</button>
+<button class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg font-semibold flex items-center gap-2 hover:bg-primary transition-colors" id="btn-detail-edit" onclick="switchDetailToEdit()" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Edit Kegiatan Ini</span>
+</button>
+</div>
+</div>
+</div>
+<!-- MODAL 3: EDIT KEGIATAN -->
+<div class="fixed inset-0 z-50 hidden bg-on-background/50 backdrop-blur-sm flex items-center justify-center p-space-md" id="modal-edit">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-2xl max-h-[921px] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+<div class="px-space-lg py-space-md flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">edit_note</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Edit Kegiatan Sekolah</h2>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high" onclick="closeModal('modal-edit')" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-lg overflow-y-auto space-y-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Nama Kegiatan <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-low" id="edit-input-title" type="text" value="Workshop Pengembangan Aplikasi Mobile Flutter & Cloud Firebase"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Jenis Kegiatan <span class="text-error">*</span></label>
+<select class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" id="edit-select-type">
+<option selected="" value="Workshop">Workshop</option>
+<option value="Kegiatan Sekolah">Kegiatan Sekolah</option>
+<option value="Seminar">Seminar</option>
+<option value="Perlombaan">Perlombaan</option>
+<option value="Kegiatan Akademik">Kegiatan Akademik</option>
+</select>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Status Pelaksanaan <span class="text-error">*</span></label>
+<select class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" id="edit-select-status">
+<option value="Akan Datang">Akan Datang</option>
+<option selected="" value="Sedang Berlangsung">Sedang Berlangsung</option>
+<option value="Selesai">Selesai</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Tanggal Mulai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="date" value="2025-03-10"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Tanggal Selesai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="date" value="2025-03-12"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Waktu Mulai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="time" value="08:00"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Waktu Selesai <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none" type="time" value="15:30"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Lokasi Pelaksanaan <span class="text-error">*</span></label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-low" id="edit-input-loc" type="text" value="Laboratorium Komputer RPL 1 & 2"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Deskripsi</label>
+<textarea class="w-full p-3 rounded-lg bg-surface text-on-surface font-body-md text-body-md outline-none focus:bg-surface-container-low resize-none" id="edit-input-desc" rows="3">Pelatihan teknis intensif pembuatan aplikasi mobile berbasis Flutter dengan integrasi REST API dan Firebase untuk siswa kelas XI dan XII RPL.</textarea>
+</div>
+</div>
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-4 py-2 rounded-lg bg-surface text-on-surface hover:bg-surface-container transition-colors font-label-lg text-label-lg font-medium" onclick="closeModal('modal-edit')" type="button">Batal</button>
+<button class="px-4 py-2 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-semibold shadow-sm transition-colors" onclick="saveEditActivity()" type="button">Simpan Perubahan</button>
+</div>
+</div>
+</div>
+<!-- MODAL 4: HAPUS KEGIATAN (KONFIRMASI) -->
+<div class="fixed inset-0 z-50 hidden bg-on-background/50 backdrop-blur-sm flex items-center justify-center p-space-md" id="modal-delete">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-md overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+<div class="p-space-lg flex flex-col items-center text-center space-y-space-md">
+<div class="w-14 h-14 rounded-full bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">warning</span>
+</div>
+<div class="space-y-1.5">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Hapus Kegiatan?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Apakah Anda yakin ingin menghapus agenda kegiatan <span class="font-semibold text-on-surface underline" id="delete-activity-name">"Workshop Pengembangan Aplikasi Mobile Flutter"</span>? Jadwal dan informasi kegiatan ini akan dihapus dari sistem.
+          </p>
+</div>
+</div>
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-4 py-2 rounded-lg bg-surface text-on-surface hover:bg-surface-container transition-colors font-label-lg text-label-lg font-medium" onclick="closeModal('modal-delete')" type="button">Batal</button>
+<button class="px-4 py-2 rounded-lg bg-error hover:bg-error/90 text-on-error font-label-lg text-label-lg font-semibold shadow-sm transition-colors" onclick="confirmDeleteActivity()" type="button">Ya, Hapus Kegiatan</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Active Sidebar highlight enforcement
+  (function initActiveMenu() {
+    const aside = document.querySelector('aside');
+    if (aside) {
+      const links = aside.querySelectorAll('nav a');
+      links.forEach(link => {
+        if (link.getAttribute('data-path') === 'kegiatan') {
+          link.className = "flex items-center gap-space-sm px-space-sm py-2 rounded-lg bg-primary-container text-on-primary font-bold shadow-sm transition-colors font-body-md text-body-md";
+        } else if (link.getAttribute('data-path') !== 'login') {
+          link.className = "flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-md text-body-md";
+        }
+      });
+    }
+  })();
+
+  // Sample data store for Detail & Edit actions
+  const activitiesData = [
+    {
+      title: "Workshop Pengembangan Aplikasi Mobile Flutter & Cloud Firebase",
+      type: "Workshop",
+      typeClass: "bg-secondary-fixed text-on-secondary-fixed",
+      status: "Sedang Berlangsung",
+      statusClass: "bg-tertiary-fixed text-on-tertiary-fixed",
+      date: "10 - 12 Maret 2025",
+      time: "08:00 - 15:30 WIB",
+      loc: "Laboratorium Komputer RPL 1 & 2",
+      target: "Siswa Tingkat XI & XII RPL",
+      desc: "Pelatihan teknis intensif pembuatan aplikasi mobile berbasis Flutter dengan integrasi REST API dan Firebase untuk siswa kelas XI dan XII RPL. Peserta dilatih membangun arsitektur clean-code, manajemen otentikasi pengguna, penyimpanan data cloud real-time, dan tata kelola repository Git."
+    },
+    {
+      title: "Seminar Industri: Peluang Karier Cyber Security & DevOps 2025",
+      type: "Seminar",
+      typeClass: "bg-primary-fixed text-on-primary-fixed",
+      status: "Akan Datang",
+      statusClass: "bg-surface-container-high text-primary",
+      date: "15 Maret 2025",
+      time: "09:00 - 12:30 WIB",
+      loc: "Auditorium Utama Lantai 3",
+      target: "Seluruh Siswa TKJ & RPL (Tingkat XII)",
+      desc: "Menghadirkan narasumber praktisi dari PT Telekomunikasi Indonesia membahas kesiapan kompetensi lulusan IT kejuruan dalam menghadapi era automasi infrastruktur, cloud security, dan sertifikasi internasional."
+    },
+    {
+      title: "Lomba Keterampilan Siswa (LKS) Tingkat Kota Jurusan IT Network",
+      type: "Perlombaan",
+      typeClass: "bg-secondary-fixed text-on-secondary-fixed",
+      status: "Akan Datang",
+      statusClass: "bg-surface-container-high text-primary",
+      date: "20 - 22 Maret 2025",
+      time: "07:30 - 16:00 WIB",
+      loc: "Lab Cisco Network & Server Hall",
+      target: "Delegasi Terpilih Kelas XI & XII",
+      desc: "Seleksi perwakilan sekolah untuk bidang IT Network System Administration dan Graphic Design Technology menuju kompetensi tingkat provinsi Jawa Barat."
+    },
+    {
+      title: "Penilaian Tengah Semester (PTS) Genap TA 2024/2025",
+      type: "Kegiatan Akademik",
+      typeClass: "bg-tertiary-fixed text-on-tertiary-fixed",
+      status: "Akan Datang",
+      statusClass: "bg-surface-container-high text-primary",
+      date: "24 - 29 Maret 2025",
+      time: "07:30 - 13:00 WIB",
+      loc: "Seluruh Ruang Kelas X, XI, XII",
+      target: "Seluruh Siswa & Dewan Guru",
+      desc: "Evaluasi capaian pembelajaran kurikulum merdeka berbasis komputer (CBT) terpusat di server sekolah dengan pemantauan pengawas ruang mandiri."
+    },
+    {
+      title: "Bakti Sosial & Pesantren Ramadhan 1446 H",
+      type: "Kegiatan Sekolah",
+      typeClass: "bg-error-container text-on-error-container",
+      status: "Akan Datang",
+      statusClass: "bg-surface-container-high text-primary",
+      date: "02 - 04 April 2025",
+      time: "08:00 - 14:00 WIB",
+      loc: "Masjid Al-Ittihad & Aula Barat",
+      target: "Seluruh Warga SMK & Masyarakat Sekitar",
+      desc: "Peningkatan karakter spiritual siswa kejuruan melalui kajian keagamaan, tadarus bersama, peringatan Nuzulul Qur'an dan penyaluran sembako warga sekitar kampus sekolah."
+    },
+    {
+      title: "Bootcamp UI/UX Design System dengan Figma untuk DKV",
+      type: "Workshop",
+      typeClass: "bg-secondary-fixed text-on-secondary-fixed",
+      status: "Selesai",
+      statusClass: "bg-surface-container-low text-outline",
+      date: "03 - 05 Maret 2025",
+      time: "08:30 - 15:00 WIB",
+      loc: "Studio Multimedia Lantai 2",
+      target: "Siswa Jurusan Desain Komunikasi Visual",
+      desc: "Workshop perancangan prototipe interaktif modern dan tokens design standar industri digital, portofolio showcase, dan studi kasus landing page produk."
+    }
+  ];
+
+  let currentActiveIndex = 0;
+
+  function setViewMode(mode) {
+    const grid = document.getElementById('activities-grid');
+    const list = document.getElementById('activities-list');
+    const btnGrid = document.getElementById('btn-view-grid');
+    const btnList = document.getElementById('btn-view-list');
+
+    if (mode === 'grid') {
+      grid.classList.remove('hidden');
+      list.classList.add('hidden');
+      btnGrid.className = "p-1.5 rounded-md bg-surface-container-lowest text-primary shadow-sm";
+      btnList.className = "p-1.5 rounded-md text-on-surface-variant hover:text-on-surface";
+    } else {
+      grid.classList.add('hidden');
+      list.classList.remove('hidden');
+      btnList.className = "p-1.5 rounded-md bg-surface-container-lowest text-primary shadow-sm";
+      btnGrid.className = "p-1.5 rounded-md text-on-surface-variant hover:text-on-surface";
+    }
+  }
+
+  function openModal(id) {
+    const el = document.getElementById(id);
+    if (el) el.classList.remove('hidden');
+  }
+
+  function closeModal(id) {
+    const el = document.getElementById(id);
+    if (el) el.classList.add('hidden');
+  }
+
+  function openDetail(index) {
+    currentActiveIndex = index;
+    const item = activitiesData[index];
+    if (!item) return;
+
+    document.getElementById('detail-title').innerText = item.title;
+    document.getElementById('detail-type-badge').innerText = item.type;
+    document.getElementById('detail-type-badge').className = "px-2.5 py-0.5 rounded-md font-label-sm text-label-sm font-semibold " + item.typeClass;
+    document.getElementById('detail-status-badge').innerText = item.status;
+    document.getElementById('detail-status-badge').className = "px-2.5 py-0.5 rounded-full font-label-sm text-label-sm font-semibold " + item.statusClass;
+    document.getElementById('detail-date').innerHTML = `<span class="material-symbols-outlined text-primary text-[18px]">calendar_today</span>` + item.date;
+    document.getElementById('detail-time').innerHTML = `<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>` + item.time;
+    document.getElementById('detail-loc').innerHTML = `<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>` + item.loc;
+    document.getElementById('detail-target').innerHTML = `<span class="material-symbols-outlined text-primary text-[18px]">group</span>` + item.target;
+    document.getElementById('detail-desc').innerText = item.desc;
+
+    openModal('modal-detail');
+  }
+
+  function switchDetailToEdit() {
+    closeModal('modal-detail');
+    openEditModal(currentActiveIndex);
+  }
+
+  function openEditModal(index) {
+    currentActiveIndex = index;
+    const item = activitiesData[index] || activitiesData[0];
+    document.getElementById('edit-input-title').value = item.title;
+    document.getElementById('edit-select-type').value = item.type;
+    document.getElementById('edit-select-status').value = item.status;
+    document.getElementById('edit-input-loc').value = item.loc;
+    document.getElementById('edit-input-desc').value = item.desc;
+    openModal('modal-edit');
+  }
+
+  function openDeleteModal(name) {
+    document.getElementById('delete-activity-name').innerText = `"${name}"`;
+    openModal('modal-delete');
+  }
+
+  function saveNewActivity() {
+    closeModal('modal-tambah');
+  }
+
+  function saveEditActivity() {
+    closeModal('modal-edit');
+  }
+
+  function confirmDeleteActivity() {
+    closeModal('modal-delete');
+  }
+</script></main></div>

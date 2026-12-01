@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kelola program keahlian, konsentrasi, dan rombongan belajar.">
+  <meta name="theme-color" content="#004ac6">
+  <title>Data Jurusan — SchoolPlanner</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/app.css">
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen" data-role="admin" data-page="data-jurusan">
+  <a class="app-skip-link" href="#main-content">Lewati ke konten</a>
+  
+<aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between select-none app-sidebar" id="app-sidebar">
+<div class="flex flex-col">
+<div class="h-16 px-space-lg flex items-center justify-between shadow-[0_1px_3px_rgba(15,23,42,0.05)]">
+<div class="flex items-center gap-space-sm">
+<img alt="SchoolPlanner Official Logo" class="h-8 w-auto object-contain" src="../../assets/img/logo.svg">
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">SchoolPlanner</span>
+</div>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Admin Panel</span>
+</div>
+<div class="px-space-md py-space-sm">
+<p class="px-space-sm py-space-xs font-label-sm text-label-sm uppercase tracking-wider text-outline">Manajemen Akademik</p>
+</div>
+<nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-primary-container text-on-primary font-label-lg shadow-[0_1px_3px_rgba(15,23,42,0.05)]">
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="dashboard.html">
+<span class="material-symbols-outlined text-[20px]">grid_view</span>
+<span class="">Dashboard</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="data-siswa" href="data-siswa.html">
+<span class="material-symbols-outlined text-[20px]">school</span>
+<span class="">Data Siswa</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="data-guru" href="data-guru.html">
+<span class="material-symbols-outlined text-[20px]">person_apron</span>
+<span class="">Data Guru</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="data-kelas" href="data-kelas.html">
+<span class="material-symbols-outlined text-[20px]">meeting_room</span>
+<span class="">Data Kelas</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg transition-all bg-primary-container text-on-primary font-label-lg shadow-[0_1px_3px_rgba(15,23,42,0.05)]" data-path="data-jurusan" href="data-jurusan.html" aria-current="page">
+<span class="material-symbols-outlined text-[20px]">account_tree</span>
+<span class="">Data Jurusan</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="mata-pelajaran" href="mata-pelajaran.html">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+<span class="">Mata Pelajaran</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="jadwal" href="jadwal.html">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span class="">Jadwal</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="ujian" href="data-ujian.html">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+<span class="">Ujian</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="kegiatan" href="kegiatan.html">
+<span class="material-symbols-outlined text-[20px]">event_upcoming</span>
+<span class="">Kegiatan</span>
+</a>
+</nav>
+</div>
+<div class="p-space-md shadow-[0_-1px_3px_rgba(15,23,42,0.03)] bg-surface-container-lowest flex flex-col gap-1">
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="profil" href="profil.html">
+<span class="material-symbols-outlined text-[20px]">manage_accounts</span>
+<span class="">Profil</span>
+</a>
+<a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-all" data-path="keluar" href="../../index.html?logout=1">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span class="">Keluar</span>
+</a>
+</div>
+</aside>
+<div class="app-backdrop" data-app-backdrop aria-hidden="true"></div>
+<header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-xl app-header">
+<button type="button" class="app-menu-toggle" data-menu-toggle aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="app-sidebar"><span class="material-symbols-outlined text-[23px]">menu</span></button><a class="app-mobile-brand" href="dashboard.html" aria-label="SchoolPlanner — Dashboard"><img src="../../assets/img/logo.svg" alt=""><span>SchoolPlanner</span></a>
+<div class="flex items-center gap-space-md">
+<div class="relative flex items-center w-80">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant pointer-events-none text-[20px]">search</span>
+<input class="w-full h-10 pl-10 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" placeholder="Cari siswa, guru, kelas, atau mapel..." type="text">
+</div>
+<div class="h-5 w-px bg-surface-container-high">
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="">Senin, 10 Maret 2025</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg">
+<div class="flex items-center gap-2 bg-surface-container-high px-space-sm py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse">
+</span>
+
+</div>
+<button aria-label="Notifikasi" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 bg-error text-on-error rounded-full font-label-sm text-[10px] flex items-center justify-center font-bold ring-2 ring-surface-container-lowest">3</span>
+</button>
+<div class="h-7 w-px bg-surface-container-high">
+</div>
+<div class="flex items-center gap-space-sm app-profile">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ring-2 ring-primary-container/20">
+<span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+</div>
+
+<div class="flex flex-col text-left">
+<span class="font-label-lg text-label-lg text-on-surface leading-tight">Drs. H. Mulyadi, M.Pd.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Administrator Sekolah</span>
+</div>
+</div>
+</div>
+</header>
+
+  <main class="relative pt-16 bg-surface min-h-screen p-8 app-main" id="main-content" tabindex="-1"><div class="flex flex-col w-full">
+<!-- Top Operational Banner & Meta Section -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg mb-space-lg">
+<div>
+<div class="flex items-center gap-2 mb-1.5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+          Manajemen Keahlian &amp; Program Vokasi
+        </span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-outline tracking-wider font-semibold uppercase">SMK Unggulan Terpadu</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Data Jurusan</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Kelola data jurusan, rumpun kejuruan, dan distribusi kelas yang tersedia di sekolah.</p>
+</div>
+<!-- Summary KPI Badges (Right Header Alignment) -->
+<div class="flex flex-wrap items-center gap-3">
+<!-- KPI 1 -->
+<div class="bg-surface-container-lowest p-3.5 px-4 rounded-xl shadow-sm flex items-center gap-3 min-w-[210px]">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">account_tree</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Total Program Keahlian</span>
+<div class="flex items-baseline gap-2 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="statTotalJurusan">0 Jurusan</span>
+<span class="inline-flex items-center px-1.5 py-0.2 rounded bg-surface-container text-primary font-label-sm text-[10px] font-bold" id="statAktifJurusanBadge">0 Aktif</span>
+</div>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-container-lowest p-3.5 px-4 rounded-xl shadow-sm flex items-center gap-3 min-w-[210px]">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">groups</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Rombongan Belajar</span>
+<div class="flex items-baseline gap-2 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="statTotalRombel">0 Rombel</span>
+<span class="text-on-surface-variant font-label-sm text-[11px] font-medium" id="statTotalSiswa">0 Siswa</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Toolbar & Interactive Controls -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm mb-space-lg flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md">
+<!-- Left Actions: Add & Search -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 flex-1">
+<button class="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-primary-container hover:bg-primary text-on-primary rounded-lg font-label-lg text-label-lg transition-all shadow-sm active:scale-[0.99] whitespace-nowrap cursor-pointer" id="btnTambahJurusan" onclick="openAddModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Tambah Jurusan</span>
+</button>
+<!-- Search Input Container -->
+<div class="relative flex-1 max-w-sm">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md placeholder:text-outline outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="searchInput" oninput="filterTable()" placeholder="Cari kode, nama, atau rumpun jurusan..." type="text"/>
+</div>
+<!-- Status Filter -->
+<div class="relative min-w-[150px]">
+<select class="w-full appearance-none bg-surface-container-low text-on-surface font-body-md text-body-md px-3.5 py-2 pr-9 rounded-lg outline-none cursor-pointer focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="statusFilter" onchange="filterTable()">
+<option value="all">Semua Status</option>
+<option value="Aktif">Aktif</option>
+<option value="Nonaktif">Nonaktif</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Right Controls: Quick utilities -->
+<div class="flex items-center justify-end gap-2 shrink-0">
+<button class="p-2.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors flex items-center justify-center" data-app-utility="off" onclick="exportJurusanCsv()" title="Export Data" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+<button class="p-2.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors flex items-center justify-center" onclick="window.print()" title="Cetak Data">
+<span class="material-symbols-outlined text-[20px]">print</span>
+</button>
+<div class="h-6 w-px bg-surface-container-high mx-1 hidden sm:block"></div>
+<button class="p-2.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors flex items-center justify-center" onclick="resetFilters()" title="Muat Ulang Filter">
+<span class="material-symbols-outlined text-[20px]">refresh</span>
+</button>
+</div>
+</div>
+<!-- Data Table Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse" id="jurusanTable">
+<thead>
+<tr class="bg-surface-container-low/70 text-outline font-label-md text-label-md uppercase tracking-wider">
+<th class="py-3.5 px-4 font-semibold text-center w-14">No</th>
+<th class="py-3.5 px-4 font-semibold w-28">Kode</th>
+<th class="py-3.5 px-4 font-semibold">Nama Program Keahlian</th>
+<th class="py-3.5 px-4 font-semibold">Jumlah Kelas</th>
+<th class="py-3.5 px-4 font-semibold">Jumlah Siswa</th>
+<th class="py-3.5 px-4 font-semibold text-center w-28">Status</th>
+<th class="py-3.5 px-4 font-semibold text-center w-36">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low font-body-md text-body-md text-on-surface" id="jurusanTableBody">
+<tr>
+<td class="py-10 px-4 text-center text-outline" colspan="7">Memuat data program keahlian...</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination & Meta footer -->
+<div class="p-4 bg-surface-container-low/40 flex flex-col sm:flex-row items-center justify-between gap-3 text-on-surface-variant">
+<span class="font-body-sm text-body-sm" id="jurusanPaginationSummary">Menampilkan <strong class="text-on-surface font-semibold">0</strong> jurusan terdaftar</span>
+<div class="inline-flex items-center gap-1" data-custom-pagination="1" id="jurusanPaginationControls">
+<button class="p-1.5 rounded-lg text-outline-variant cursor-not-allowed flex items-center justify-center" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold flex items-center justify-center shadow-sm" type="button">
+          1
+        </button>
+<button class="p-1.5 rounded-lg text-outline-variant cursor-not-allowed flex items-center justify-center" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Educational Insight Banner -->
+<div class="mt-space-lg bg-surface-container-lowest p-5 rounded-xl shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold"></h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Seluruh program keahlian diselaraskan dengan standar  (Dunia Usaha &amp; Dunia Industri) serta sertifikasi .</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors self-end md:self-auto" href="data-jurusan.html">
+<span>Lihat Matriks Kompetensi</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- MODAL: Tambah Jurusan -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm hidden p-4" id="modal-tambah" onclick="if(event.target===this) closeModal('modal-tambah')">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl shadow-xl overflow-hidden flex flex-col transform transition-all">
+<div class="p-6 flex items-start justify-between bg-surface-container-low">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[18px]">post_add</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Tambah Jurusan Baru</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Masukkan rincian program keahlian baru ke dalam sistem SchoolPlanner.</p>
+</div>
+<button class="p-1 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container transition-colors" onclick="closeModal('modal-tambah')" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="p-6 space-y-4" id="formTambahJurusan" onsubmit="submitAddJurusan(event)">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="addKode">Kode Singkat Jurusan <span class="text-error">*</span></label>
+<input class="w-full px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all uppercase" id="addKode" maxlength="12" placeholder="misal: RPL, TKJ, atau DKV" required="" type="text"/>
+<span class="font-body-sm text-[11px] text-outline mt-1 block">Maksimal 12 karakter akronim resmi kejuruan.</span>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="addNama">Nama Program Keahlian <span class="text-error">*</span></label>
+<input class="w-full px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="addNama" placeholder="misal: Rekayasa Perangkat Lunak" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="addStatus">Status Aktif</label>
+<div class="relative">
+<select class="w-full appearance-none px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="addStatus">
+<option selected="" value="Aktif">Aktif</option>
+<option value="Nonaktif">Nonaktif</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="addRumpun">Rumpun Bidang</label>
+<div class="relative">
+<select class="w-full appearance-none px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="addRumpun">
+<option value="TIK">Teknologi Informasi &amp; Komunikasi</option>
+<option value="Bisnis">Bisnis &amp; Manajemen</option>
+<option value="Seni">Seni &amp; Ekonomi Kreatif</option>
+<option value="Teknik">Teknologi Rekayasa</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="addDeskripsi">Fokus Kompetensi &amp; Catatan</label>
+<textarea class="w-full px-3.5 py-2 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all resize-none" id="addDeskripsi" placeholder="Tuliskan spesialisasi atau konsentrasi keahlian..." rows="3"></textarea>
+</div>
+<div class="pt-4 flex items-center justify-end gap-3">
+<button class="px-4 py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal('modal-tambah')" type="button">
+            Batal
+          </button>
+<button class="px-5 py-2.5 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-all shadow-sm active:scale-[0.99]" type="submit">
+            Simpan Jurusan
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- MODAL: Detail Jurusan (Lihat) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm hidden p-4" id="modal-detail" onclick="if(event.target===this) closeModal('modal-detail')">
+<div class="bg-surface-container-lowest w-full max-w-2xl rounded-2xl shadow-xl overflow-hidden flex flex-col max-h-[921px]">
+<!-- Header -->
+<div class="p-6 flex items-start justify-between bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center font-headline-sm font-bold shadow-sm" id="detail-badge">
+            -
+          </div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline font-semibold uppercase" id="detail-rumpun">Detail Program Keahlian</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight" id="detail-title">-</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5" id="detail-sub">-</span>
+</div>
+</div>
+<button class="p-1 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container transition-colors" onclick="closeModal('modal-detail')" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Content Scroll -->
+<div class="p-6 overflow-y-auto space-y-6">
+<!-- Quick stats -->
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+<div class="p-3.5 rounded-xl bg-surface-container-low/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Total Rombel</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1" id="detail-rombel">0 Rombel</span>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-low/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Total Siswa</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1" id="detail-siswa">0 Siswa</span>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-low/60 flex flex-col col-span-2 sm:col-span-1">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Status Operasional</span>
+<span class="inline-flex items-center gap-1.5 text-tertiary-container font-label-md text-label-md font-bold mt-1.5" id="detail-status">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+              Aktif
+            </span>
+</div>
+</div>
+<!-- Daftar Kelas Associative List -->
+<div>
+<div class="flex items-center justify-between mb-3">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold uppercase tracking-wider">Daftar Rombongan Belajar Terdaftar</h4>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Tersinkron Database</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="detailKelasList">
+<div class="sm:col-span-2 p-4 rounded-lg bg-surface-container-low/40 text-center text-outline font-body-sm text-body-sm">Belum ada rombongan belajar terdaftar pada jurusan ini.</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="p-4 bg-surface-container-low flex justify-end">
+<button class="px-5 py-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-lg text-label-lg shadow-sm transition-colors" onclick="closeModal('modal-detail')" type="button">
+          Tutup
+        </button>
+</div>
+</div>
+</div>
+<!-- MODAL: Edit Jurusan -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm hidden p-4" id="modal-edit" onclick="if(event.target===this) closeModal('modal-edit')">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl shadow-xl overflow-hidden flex flex-col">
+<div class="p-6 flex items-start justify-between bg-surface-container-low">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-secondary-container text-on-secondary flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Edit Data Jurusan</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Perbarui konfigurasi data program keahlian yang dipilih.</p>
+</div>
+<button class="p-1 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container transition-colors" onclick="closeModal('modal-edit')" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="p-6 space-y-4" id="formEditJurusan" onsubmit="submitEditJurusan(event)">
+<input id="editJurusanId" type="hidden" value=""/>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="edit-kode">Kode Singkat Jurusan <span class="text-error">*</span></label>
+<input class="w-full px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all uppercase" id="edit-kode" maxlength="12" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="edit-nama">Nama Program Keahlian <span class="text-error">*</span></label>
+<input class="w-full px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="edit-nama" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="edit-desc">Deskripsi / Penjelasan Kompetensi</label>
+<textarea class="w-full px-3.5 py-2 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all resize-none" id="edit-desc" rows="3"></textarea>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="edit-status">Status Program</label>
+<div class="relative">
+<select class="w-full appearance-none px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="edit-status">
+<option value="Aktif">Aktif</option>
+<option value="Nonaktif">Nonaktif</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="edit-rumpun">Rumpun Bidang</label>
+<div class="relative">
+<select class="w-full appearance-none px-3.5 py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_rgba(37,99,235,0.2)] transition-all" id="edit-rumpun">
+<option value="TIK">Teknologi Informasi &amp; Komunikasi</option>
+<option value="Bisnis">Bisnis &amp; Manajemen</option>
+<option value="Seni">Seni &amp; Ekonomi Kreatif</option>
+<option value="Teknik">Teknologi Rekayasa</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-end gap-3">
+<button class="px-4 py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal('modal-edit')" type="button">
+            Batal
+          </button>
+<button class="px-5 py-2.5 rounded-lg bg-secondary hover:bg-secondary-container text-on-secondary font-label-lg text-label-lg transition-all shadow-sm active:scale-[0.99]" type="submit">
+            Simpan Perubahan
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- MODAL: Dialog Konfirmasi Hapus -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm hidden p-4" id="modal-delete" onclick="if(event.target===this) closeModal('modal-delete')">
+<div class="bg-surface-container-lowest w-full max-w-md rounded-2xl shadow-xl overflow-hidden flex flex-col p-6 text-center">
+<div class="w-14 h-14 rounded-full bg-error-container text-error flex items-center justify-center mx-auto mb-4">
+<span class="material-symbols-outlined text-[32px]">warning</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Hapus Jurusan Ini?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 leading-relaxed" id="delete-text">
+        Apakah Anda yakin ingin menghapus data jurusan ini?
+      </p>
+<div class="p-3 my-3 rounded-lg bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm text-left flex gap-2">
+<span class="material-symbols-outlined text-error text-[18px] shrink-0 mt-0.5">info</span>
+<span>Menghapus program keahlian akan berdampak pada relasi data kelas, kurikulum, dan siswa yang terkait. Tindakan ini tidak dapat dibatalkan.</span>
+</div>
+<div class="pt-3 flex items-center justify-center gap-3">
+<button class="w-1/2 py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal('modal-delete')" type="button">
+          Batal
+        </button>
+<button class="w-1/2 py-2.5 rounded-lg bg-error hover:bg-error-container hover:text-on-error-container text-on-error font-label-lg text-label-lg transition-all shadow-sm active:scale-[0.99]" onclick="confirmDelete()" type="button">
+          Ya, Hapus
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Vanilla Interactive Scripts -->
+</main>
+  <div id="app-toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <script src="../../assets/js/pages/admin-data-jurusan.js"></script>
+  <script src="../../assets/js/app.js"></script>
+</body>
+</html>

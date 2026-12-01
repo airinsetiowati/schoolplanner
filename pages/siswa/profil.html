@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kelola profil siswa, data akademik, dan keamanan akun.">
+  <meta name="theme-color" content="#004ac6">
+  <title>Profil Siswa — SchoolPlanner</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/app.css">
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased min-h-screen" data-role="siswa" data-page="profil">
+  <a class="app-skip-link" href="#main-content">Lewati ke konten</a>
+  
+<aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)] app-sidebar" id="app-sidebar">
+<div class="flex flex-col">
+<div class="h-16 px-space-md flex items-center justify-between bg-surface-container-low/50">
+<div class="flex items-center gap-space-sm">
+<img alt="Brand logo. - Primary color: #2563eb - Font: inter - Mode: light - Roundness: rounded-md" class="h-8 w-auto object-contain" src="../../assets/img/logo.svg"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-tight">SchoolPlanner</span>
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">SISWA</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">SMK Negeri Unggul</span>
+</div>
+</div>
+</div>
+<div class="px-space-md pt-space-md pb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Navigasi Siswa</span>
+</div>
+<nav class="px-space-sm space-y-1" data-active-classes="bg-primary-container text-on-primary font-label-lg shadow-sm">
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="dashboard.html">
+<span class="material-symbols-outlined text-[20px]">grid_view</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="jadwal-pelajaran" href="jadwal.html">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span>Jadwal Pelajaran</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tugas" href="tugas.html">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+<span>Tugas</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="ujian" href="ujian.html">
+<span class="material-symbols-outlined text-[20px]">school</span>
+<span>Ujian</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="kegiatan" href="kegiatan.html">
+<span class="material-symbols-outlined text-[20px]">event_upcoming</span>
+<span>Kegiatan</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg transition-colors bg-primary-container text-on-primary font-label-lg shadow-sm" data-path="profil" href="profil.html" aria-current="page">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span>Profil</span>
+</a>
+</nav>
+</div>
+<div class="p-space-sm space-y-space-sm">
+<a class="flex items-center gap-3 px-space-md py-2 rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors" data-path="keluar" href="../../index.html?logout=1">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Logout</span>
+</a>
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">SMK Negeri Unggul</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold">XI RPL 1</span>
+</div>
+
+</div>
+</div>
+</aside>
+<div class="app-backdrop" data-app-backdrop aria-hidden="true"></div>
+<header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)] app-header">
+<button type="button" class="app-menu-toggle" data-menu-toggle aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="app-sidebar"><span class="material-symbols-outlined text-[23px]">menu</span></button><a class="app-mobile-brand" href="dashboard.html" aria-label="SchoolPlanner — Dashboard"><img src="../../assets/img/logo.svg" alt=""><span>SchoolPlanner</span></a>
+<div class="flex items-center gap-space-md flex-1 max-w-xl">
+<div class="flex items-center gap-space-sm app-profile">
+<img alt="Brand logo. - Primary color: #2563eb - Font: inter - Mode: light - Roundness: rounded-md" class="h-8 w-auto object-contain" src="../../assets/img/logo.svg"/>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-bold tracking-wide uppercase">Portal Siswa</span>
+</div>
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-space-md py-2 rounded-lg bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" placeholder="Cari jadwal, tugas, materi, kegiatan..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-space-lg">
+<div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+
+</div>
+<button class="relative p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-error ring-2 ring-surface-container-lowest">
+</span>
+</button>
+<div class="flex items-center gap-3 pl-space-sm">
+<div class="flex flex-col text-right">
+<span class="font-label-lg text-label-lg text-on-surface leading-tight">Ahmad Pratama</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">XI RPL 1 • NISN: 0067829103</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+</div>
+</div>
+</div>
+</header>
+
+  <main class="w-full pt-16 bg-background min-h-screen px-8 py-6 app-main" id="main-content" tabindex="-1"><div class="flex flex-col w-full pb-16">
+<!-- Toast Notification System -->
+<div class="fixed bottom-6 right-6 z-50 flex items-center gap-3 px-4 py-3 rounded-xl bg-on-surface text-surface shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none" id="toastNotification">
+<span class="material-symbols-outlined text-tertiary-fixed text-[22px]">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-semibold text-surface" id="toastTitle">Berhasil Disimpan</span>
+<span class="font-body-sm text-body-sm text-surface-container-highest" id="toastMessage">Perubahan profil kamu telah diperbarui.</span>
+</div>
+</div>
+<!-- Breadcrumbs & Header Title Area -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+<div class="flex flex-col gap-1.5">
+<nav class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="dashboard.html">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Beranda</span>
+</a>
+<span class="text-outline-variant font-normal">/</span>
+<span class="text-on-surface-variant">Akun</span>
+<span class="text-outline-variant font-normal">/</span>
+<span class="text-primary font-semibold">Profil Saya</span>
+</nav>
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight">Profil Saya</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Kelola informasi data diri, akun siswa, dan pengaturan keamanan kata sandi kamu.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        Status Terverifikasi Kemdikbud
+      </span>
+</div>
+</div>
+<!-- 1. BANNER / HEADER KARTU PROFIL UTAMA -->
+<div class="relative w-full rounded-2xl bg-surface-container-lowest shadow-md overflow-hidden mb-8">
+<!-- Visual Ambient Glow Backdrop -->
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-gradient-to-br from-primary-fixed/40 to-secondary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/3 -bottom-12 w-64 h-64 rounded-full bg-primary/5 blur-2xl pointer-events-none"></div>
+<div class="relative p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+<!-- Avatar Wrapper -->
+<div class="relative">
+<div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-primary-container to-secondary flex items-center justify-center text-on-primary shadow-lg ring-4 ring-primary-fixed/50">
+<span class="font-display-md text-display-md tracking-wider">AP</span>
+</div>
+<span class="absolute -bottom-2 -right-2 px-2.5 py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm font-semibold shadow-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+            Aktif
+          </span>
+</div>
+<!-- Student Meta Snapshot -->
+<div class="flex flex-col gap-1.5">
+<div class="flex flex-wrap items-center gap-2.5">
+<h2 class="font-headline-lg text-headline-lg text-on-surface" id="bannerStudentName">-</h2>
+<span class="px-2.5 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">Siswa</span>
+<span class="px-2.5 py-0.5 rounded-md bg-surface-container-high text-primary font-label-sm text-label-sm font-medium">-</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">terminal</span>
+<span>-</span>
+</p>
+<div class="flex flex-wrap items-center gap-y-1 gap-x-4 pt-1 font-body-sm text-body-sm text-outline">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">badge</span>
+<span>NIS: <strong class="text-on-surface font-medium">-</strong></span>
+</span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">fingerprint</span>
+<span>NISN: <strong class="text-on-surface font-medium">-</strong></span>
+</span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">alternate_email</span>
+<span id="bannerEmail">-</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex sm:flex-row lg:flex-col xl:flex-row items-center gap-3 pt-4 sm:pt-0">
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2" onclick="openEditModal()">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Edit Profil</span>
+</button>
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-all flex items-center justify-center gap-2" onclick="openPasswordModal()">
+<span class="material-symbols-outlined text-[18px] text-secondary">lock_reset</span>
+<span>Ubah Password</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 2. DUA KARTU INFORMASI UTAMA (GRID 2 KOLOM) -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+<!-- CARD KIRI: INFORMASI PRIBADI -->
+<div class="flex flex-col justify-between rounded-2xl bg-surface-container-lowest p-6 sm:p-8 shadow-sm">
+<div>
+<div class="flex items-center justify-between pb-6 mb-6 border-b border-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">person</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Informasi Pribadi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Data identitas pribadi akun siswa</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-primary font-label-sm text-label-sm font-semibold">Data Diri</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1">
+<span class="font-body-md text-body-md text-on-surface-variant">Nama Lengkap</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="viewFullName">-</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1 border-t border-surface-container-low">
+<span class="font-body-md text-body-md text-on-surface-variant">NIS / NISN</span>
+<span class="font-label-lg text-label-lg text-on-surface font-medium flex items-center gap-2">
+<span>-</span>
+<span class="text-outline-variant">/</span>
+<span>-</span>
+<span class="material-symbols-outlined text-[16px] text-outline" title="Terkunci secara sistem">lock</span>
+</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1 border-t border-surface-container-low">
+<span class="font-body-md text-body-md text-on-surface-variant">Username Portal</span>
+<span class="font-label-lg text-label-lg text-on-surface font-mono" id="viewUsername">-</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1 border-t border-surface-container-low">
+<span class="font-body-md text-body-md text-on-surface-variant">Email Akun</span>
+<span class="font-label-lg text-label-lg text-on-surface" id="viewEmail">-</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1 border-t border-surface-container-low">
+<span class="font-body-md text-body-md text-on-surface-variant">Nomor Telepon / HP</span>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-medium" id="viewPhone">-</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-low flex items-start gap-2 text-outline">
+<span class="material-symbols-outlined text-[18px] text-outline shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm leading-relaxed">Untuk perubahan NISN resmi dari Kemdikbudristek, silakan hubungi bagian Tata Usaha sekolah.</p>
+</div>
+</div>
+<!-- CARD KANAN: INFORMASI SEKOLAH -->
+<div class="flex flex-col justify-between rounded-2xl bg-surface-container-lowest p-6 sm:p-8 shadow-sm">
+<div>
+<div class="flex items-center justify-between pb-6 mb-6 border-b border-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">school</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Informasi Sekolah</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rincian kurikulum dan kelas aktif</p>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold">Data Akademik</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1">
+<span class="font-body-md text-body-md text-on-surface-variant">Nama Sekolah</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">SMK Negeri Unggul</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1 border-t border-surface-container-low">
+<span class="font-body-md text-body-md text-on-surface-variant">Kelas</span>
+<span class="font-label-lg text-label-lg text-on-surface font-medium">-</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1 border-t border-surface-container-low">
+<span class="font-body-md text-body-md text-on-surface-variant">Program Keahlian</span>
+<span class="font-label-lg text-label-lg text-on-surface font-medium">-</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-2 gap-1 border-t border-surface-container-low">
+<span class="font-body-md text-body-md text-on-surface-variant">Status Siswa</span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed/40 text-tertiary font-label-sm text-label-sm font-semibold flex items-center gap-1 w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+              Siswa Aktif Terdaftar
+            </span>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-tertiary">verified</span>
+<span class="font-label-md text-label-md text-on-surface">Kartu Pelajar Digital</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm font-semibold">
+          Kartu Pelajar Terverifikasi
+        </span>
+</div>
+</div>
+</div>
+<!-- 3. SECTION KEAMANAN AKUN -->
+<div class="w-full rounded-2xl bg-surface-container-lowest p-6 sm:p-8 shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-surface-container-low">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">shield_lock</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-md text-headline-md text-on-surface">Keamanan Akun</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Perbarui kata sandi secara berkala untuk menjaga keamanan akses portal belajar kamu.</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-label-sm text-label-sm text-outline">Status Kredensial</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">history</span>
+<span>Kata Sandi Terakhir Diubah: <strong>45 hari yang lalu</strong></span>
+</span>
+</div>
+<button class="px-4 py-2.5 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:shadow transition-all flex items-center gap-2" id="toggleInlinePasswordBtn" onclick="togglePasswordForm()">
+<span class="material-symbols-outlined text-[18px]">key</span>
+<span>Ubah Password</span>
+</button>
+</div>
+</div>
+<!-- Inline Collapsible Password Form -->
+<div class="hidden pt-6" id="inlinePasswordSection">
+<form class="max-w-2xl flex flex-col gap-5" id="inlinePasswordForm" onsubmit="handlePasswordSubmit(event)">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="currentPassword">Password Lama</label>
+<div class="relative">
+<input class="w-full h-11 px-4 pr-11 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="currentPassword" placeholder="Masukkan kata sandi saat ini" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" onclick="toggleVisibility('currentPassword', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="newPassword">Password Baru</label>
+<div class="relative">
+<input class="w-full h-11 px-4 pr-11 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="newPassword" oninput="evaluatePasswordStrength(this.value)" placeholder="Minimal 8 karakter kombinasi huruf & angka" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" onclick="toggleVisibility('newPassword', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+<!-- Strength Meter Bar -->
+<div class="flex items-center gap-2 mt-1">
+<div class="flex-1 h-1.5 rounded-full bg-surface-container-high overflow-hidden flex gap-1">
+<div class="h-full w-1/3 bg-transparent transition-all" id="strengthBar1"></div>
+<div class="h-full w-1/3 bg-transparent transition-all" id="strengthBar2"></div>
+<div class="h-full w-1/3 bg-transparent transition-all" id="strengthBar3"></div>
+</div>
+<span class="font-label-sm text-label-sm text-outline" id="strengthLabel">Kekuatan: -</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="confirmPassword">Konfirmasi Password Baru</label>
+<div class="relative">
+<input class="w-full h-11 px-4 pr-11 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="confirmPassword" placeholder="Ulangi kata sandi baru" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" onclick="toggleVisibility('confirmPassword', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<button class="px-5 py-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg transition-colors" onclick="togglePasswordForm()" type="button">
+            Batal
+          </button>
+<button class="px-6 py-2.5 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Simpan Password Baru</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- 4. MODAL: EDIT PROFIL SISWA -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 px-4" id="editProfileModal">
+<div class="w-full max-w-lg rounded-2xl bg-surface-container-lowest shadow-2xl p-6 sm:p-8 transform scale-95 transition-transform duration-300">
+<div class="flex items-center justify-between pb-4 mb-5 border-b border-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">manage_accounts</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Edit Profil Siswa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Perbarui informasi kontak dan akun kamu</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:bg-surface-container-low hover:text-on-surface transition-colors" onclick="closeEditModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-4" id="editProfileForm" onsubmit="handleEditProfileSubmit(event)">
+<!-- Locked Meta Notice -->
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start gap-2.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">lock_clock</span>
+<p class="font-body-sm text-body-sm">
+            Data akademik resmi seperti <strong>NISN</strong> dan <strong>Kelas (XI RPL 1)</strong> telah dikunci oleh administrator sekolah.
+          </p>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="inputFullName">Nama Lengkap</label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="inputFullName" required="" type="text" value="Ahmad Pratama"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="inputUsername">Username</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-outline font-mono text-[13px]">@</span>
+<input class="w-full h-10 pl-8 pr-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-mono text-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="inputUsername" required="" type="text" value="ahmad_pratama"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="inputEmail">Email Siswa</label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="inputEmail" required="" type="email" value="ahmad.pratama@siswa.smk.belajar.id"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="inputPhone">Nomor Telepon / WhatsApp</label>
+<input class="w-full h-10 px-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="inputPhone" required="" type="tel" value="0812-3456-7890"/>
+</div>
+<div class="flex items-center justify-end gap-3 pt-4 border-t border-surface-container-low mt-2">
+<button class="px-5 py-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeEditModal()" type="button">
+            Batal
+          </button>
+<button class="px-6 py-2.5 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[18px]">check</span>
+<span>Simpan Perubahan</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- 5. MODAL: UBAH PASSWORD MODAL -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 px-4" id="passwordModal">
+<div class="w-full max-w-md rounded-2xl bg-surface-container-lowest shadow-2xl p-6 sm:p-8 transform scale-95 transition-transform duration-300">
+<div class="flex items-center justify-between pb-4 mb-5 border-b border-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">lock_reset</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ubah Kata Sandi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lindungi akses akun pembelajaran</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:bg-surface-container-low hover:text-on-surface transition-colors" onclick="closePasswordModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-4" id="modalPasswordForm" onsubmit="handleModalPasswordSubmit(event)">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="modalCurrentPass">Password Lama</label>
+<div class="relative">
+<input class="w-full h-10 px-3.5 pr-10 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="modalCurrentPass" placeholder="Kata sandi aktif" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" onclick="toggleVisibility('modalCurrentPass', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="modalNewPass">Password Baru</label>
+<div class="relative">
+<input class="w-full h-10 px-3.5 pr-10 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="modalNewPass" placeholder="Minimal 8 karakter" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" onclick="toggleVisibility('modalNewPass', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="modalConfirmPass">Konfirmasi Password Baru</label>
+<div class="relative">
+<input class="w-full h-10 px-3.5 pr-10 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all" id="modalConfirmPass" placeholder="Ulangi kata sandi baru" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" onclick="toggleVisibility('modalConfirmPass', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3 pt-4 border-t border-surface-container-low mt-2">
+<button class="px-5 py-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" onclick="closePasswordModal()" type="button">
+            Batal
+          </button>
+<button class="px-6 py-2.5 rounded-xl bg-secondary hover:bg-secondary-container text-on-secondary font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Simpan Password</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+
+</div></main>
+  <div id="app-toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <script src="../../assets/js/pages/siswa-profil.js"></script>
+  <script src="../../assets/js/app.js"></script>
+</body>
+</html>

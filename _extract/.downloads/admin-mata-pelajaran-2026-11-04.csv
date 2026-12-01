@@ -1,0 +1,8 @@
+﻿"NO","KODE","NAMA MATA PELAJARAN","GURU PENGAMPU","KELAS","STATUS","AKSI"
+"01","MP-RPL-01","Pemrograman Web & Perangkat Bergerak Kejuruan RPL • 6 JP / Pekan","BS Budi Santoso, S.Kom. NIP. 19820412 200801 1 012","XI RPL 1 XI RPL 2 XII RPL 1","Aktif","visibility edit delete"
+"02","MP-TKJ-03","Administrasi Infrastruktur Jaringan Kejuruan TKJ • 6 JP / Pekan","RH Rahmat Hidayat, M.T. NIP. 19780918 200501 1 003","XI TKJ 1 XI TKJ 2 XII TKJ 1","Aktif","visibility edit delete"
+"03","MP-DKV-02","Desain Komunikasi Visual & UI/UX Kejuruan DKV • 5 JP / Pekan","HW Hendra Wijaya, S.Ds. NIP. 19890214 201402 1 004","X DKV 1 XI DKV 1","Aktif","visibility edit delete"
+"04","MP-UM-01","Matematika Terapan & Statistika Wajib Umum • 4 JP / Pekan","SN Siti Nurhaliza, S.Pd. NIP. 19850520 201001 2 018","X RPL 1 X RPL 2 X TKJ 1 X DKV 1","Aktif","visibility edit delete"
+"05","MP-UM-04","Bahasa Inggris Bisnis & Komunikasi Wajib Umum • 3 JP / Pekan","MA Maya Anggraini, M.Pd. NIP. 19871103 201101 2 009","XI RPL 1 XI TKJ 1 XII DKV 1","Aktif","visibility edit delete"
+"06","MP-RPL-04","Pemodelan Perangkat Lunak (OOP & Database) Kejuruan RPL • 4 JP / Pekan","BS Budi Santoso, S.Kom. NIP. 19820412 200801 1 012","X RPL 1 X RPL 2","Aktif","visibility edit delete"
+"07","MP-ML-01","Bahasa Daerah / Muatan Lokal Muatan Lokal • 2 JP / Pekan","SW Dra. Sri Wahyuni NIP. 19690315 199412 2 001","X RPL 1 X RPL 2","Nonaktif","visibility edit delete"

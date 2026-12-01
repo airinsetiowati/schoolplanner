@@ -1,0 +1,1099 @@
+/* ==========================================================================
+   SchoolPlanner shared application chrome
+   Keeps the exported Stitch design intact while adding the responsive drawer,
+   header popovers, command palette, and toast system.
+   ========================================================================== */
+
+:root {
+  --sp-sidebar-width: 16rem;
+  --sp-header-height: 4rem;
+  --sp-primary: #004ac6;
+  --sp-primary-container: #2563eb;
+  --sp-surface: #faf8ff;
+  --sp-on-surface: #131b2e;
+  --sp-outline: #c3c6d7;
+}
+
+/* ---------- Page shell ---------------------------------------------------- */
+
+/* The login page uses oversized ambient glow circles that intentionally bleed
+   past the card. Clip only the horizontal overflow so no scrollbar appears. */
+body[data-page="login"] {
+  overflow-x: hidden;
+}
+
+.app-main {
+  margin-left: var(--sp-sidebar-width) !important;
+  /* The page shells use Tailwind's `w-full`; subtract the fixed sidebar so the
+     main column does not extend one sidebar-width past the viewport. */
+  flex: 1 1 auto;
+  width: calc(100% - var(--sp-sidebar-width)) !important;
+  max-width: none !important;
+  min-height: 100vh;
+  padding-left: clamp(1rem, 2.2vw, 2rem);
+  padding-right: clamp(1rem, 2.2vw, 2rem);
+  overflow-x: clip;
+}
+
+/* Ensure direct content wrappers and grids use the full available width
+   instead of being constrained by leftover max-width utilities. */
+.app-main > * {
+  width: 100%;
+  max-width: 100%;
+}
+
+.app-header {
+  transition: left 180ms ease, padding 180ms ease;
+}
+
+.app-sidebar {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.app-content {
+  min-height: 100vh;
+}
+
+/* Skip link for keyboard users */
+.app-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 200;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  color: var(--sp-primary);
+  padding: 0.65rem 1rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18);
+  transition: top 160ms ease;
+}
+.app-skip-link:focus {
+  top: 0.75rem;
+}
+
+/* ---------- Mobile menu button / brand ----------------------------------- */
+
+.app-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.625rem;
+  color: #434655;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(195, 198, 215, 0.6);
+  transition: background 150ms ease, color 150ms ease;
+}
+.app-menu-toggle:hover {
+  background: #f2f3ff;
+  color: var(--sp-primary);
+}
+
+.app-mobile-search {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.625rem;
+  color: #434655;
+  background: transparent;
+  transition: background 150ms ease, color 150ms ease;
+}
+.app-mobile-search:hover {
+  background: #f2f3ff;
+  color: var(--sp-primary);
+}
+.app-mobile-search .material-symbols-outlined {
+  font-size: 22px;
+}
+
+.app-mobile-brand {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  position: absolute;
+  left: 3.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  min-width: 0;
+  color: var(--sp-on-surface);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.app-mobile-brand img {
+  width: 1.75rem;
+  height: 1.75rem;
+  object-fit: contain;
+  flex: none;
+}
+
+/* ---------- Drawer backdrop ---------------------------------------------- */
+
+.app-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  display: block;
+  background: rgba(15, 23, 42, 0.48);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+  backdrop-filter: blur(2px);
+}
+.app-backdrop.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+body.app-drawer-open {
+  overflow: hidden;
+}
+
+/* ---------- Header popovers ---------------------------------------------- */
+
+.app-profile {
+  cursor: pointer;
+  border-radius: 0.75rem;
+  transition: background 150ms ease;
+}
+.app-profile:hover {
+  background: rgba(234, 237, 255, 0.72);
+}
+
+.app-popover {
+  position: fixed;
+  top: calc(var(--sp-header-height) + 0.5rem);
+  right: 1rem;
+  z-index: 80;
+  width: min(22rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 5.5rem);
+  overflow-y: auto;
+  border-radius: 0.9rem;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18), 0 1px 2px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(195, 198, 215, 0.55);
+  transform-origin: top right;
+  animation: app-pop 150ms ease both;
+}
+.app-popover[hidden] {
+  display: none !important;
+}
+@keyframes app-pop {
+  from { opacity: 0; transform: translateY(-6px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.app-popover-title {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid #eaedff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.app-popover-list {
+  padding: 0.4rem;
+}
+.app-popover-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.7rem 0.75rem;
+  border-radius: 0.6rem;
+  text-align: left;
+  color: #131b2e;
+  transition: background 140ms ease;
+}
+.app-popover-item:hover,
+.app-popover-item:focus-visible {
+  background: #f2f3ff;
+}
+.app-popover-item .material-symbols-outlined {
+  color: #2563eb;
+  font-size: 1.2rem;
+  margin-top: 0.05rem;
+}
+.app-popover-item small {
+  display: block;
+  color: #737686;
+  font-size: 0.72rem;
+  line-height: 1.25;
+  margin-top: 0.15rem;
+}
+.app-popover-item.is-danger .material-symbols-outlined {
+  color: #ba1a1a;
+}
+.app-popover-item.is-danger {
+  color: #ba1a1a;
+}
+.app-popover-footer {
+  padding: 0.55rem;
+  border-top: 1px solid #eaedff;
+}
+
+/* ---------- Command palette / global search ------------------------------ */
+
+.app-palette {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 10vh 1rem 2rem;
+  background: rgba(15, 23, 42, 0.42);
+  backdrop-filter: blur(3px);
+}
+.app-palette.is-open {
+  display: flex;
+}
+.app-palette-panel {
+  width: min(38rem, 100%);
+  max-height: min(34rem, 78vh);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #ffffff;
+  border: 1px solid rgba(195, 198, 215, 0.65);
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.32);
+  animation: app-pop 170ms ease both;
+}
+.app-palette-search {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid #eaedff;
+}
+.app-palette-search .material-symbols-outlined {
+  color: #2563eb;
+}
+.app-palette-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  font-size: 0.95rem;
+  color: #131b2e;
+  background: transparent;
+}
+.app-palette-hint {
+  font-size: 0.68rem;
+  color: #737686;
+  border: 1px solid #dae2fd;
+  background: #faf8ff;
+  border-radius: 0.35rem;
+  padding: 0.15rem 0.35rem;
+  white-space: nowrap;
+}
+.app-palette-results {
+  overflow-y: auto;
+  padding: 0.45rem;
+}
+.app-palette-section {
+  padding: 0.55rem 0.75rem 0.3rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #737686;
+}
+.app-palette-result {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.65rem 0.7rem;
+  border-radius: 0.6rem;
+  text-align: left;
+  color: #131b2e;
+}
+.app-palette-result:hover,
+.app-palette-result.is-active {
+  background: #eef2ff;
+}
+.app-palette-result .app-palette-icon {
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.55rem;
+  background: #f2f3ff;
+  color: #004ac6;
+}
+.app-palette-result .app-palette-icon .material-symbols-outlined {
+  font-size: 1.1rem;
+}
+.app-palette-result small {
+  display: block;
+  color: #737686;
+  font-size: 0.72rem;
+  line-height: 1.25;
+  margin-top: 0.1rem;
+}
+.app-palette-empty {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #737686;
+  font-size: 0.85rem;
+}
+.app-palette-footer {
+  border-top: 1px solid #eaedff;
+  padding: 0.55rem 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.7rem;
+  color: #737686;
+}
+
+/* ---------- Toasts ------------------------------------------------------- */
+
+#app-toast-stack {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 120;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  width: min(24rem, calc(100vw - 2rem));
+  pointer-events: none;
+}
+.app-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border-radius: 0.8rem;
+  background: #1f2937;
+  color: #f8fafc;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.28);
+  animation: app-toast-in 220ms ease both;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+.app-toast.is-leaving {
+  animation: app-toast-out 190ms ease both;
+}
+.app-toast .material-symbols-outlined {
+  font-size: 1.2rem;
+  color: #93c5fd;
+  flex: none;
+}
+.app-toast.is-error {
+  background: #7f1d1d;
+}
+.app-toast.is-error .material-symbols-outlined {
+  color: #fecaca;
+}
+.app-toast.is-success {
+  background: #064e3b;
+}
+.app-toast.is-success .material-symbols-outlined {
+  color: #6ee7b7;
+}
+.app-toast strong {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.1rem;
+}
+.app-toast button {
+  margin-left: auto;
+  color: inherit;
+  opacity: 0.65;
+  flex: none;
+}
+.app-toast button:hover {
+  opacity: 1;
+}
+@keyframes app-toast-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes app-toast-out {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(8px); }
+}
+
+/* ---------- Dialog modals ------------------------------------------------- */
+
+/* Exported dialogs are vertically centred without a height guard. On short
+   phones the panel can exceed the viewport, hiding the header or submit
+   buttons. Keep every dialog inside the viewport and let the panel scroll. */
+.app-main .fixed.inset-0 {
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.app-main .fixed.inset-0 > div:first-child {
+  max-height: calc(100vh - clamp(1.5rem, 6vw, 3rem));
+  max-height: calc(100dvh - clamp(1.5rem, 6vw, 3rem));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Pages that open a dialog set this class from app.js so the document behind
+   the dialog cannot scroll on touch devices. */
+body.app-modal-open {
+  overflow: hidden;
+}
+
+/* ---------- Responsive table helper ------------------------------------- */
+
+.app-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.app-table-scroll > table {
+  min-width: 44rem;
+}
+
+/* ---------- Guru activity calendar -------------------------------------- */
+
+.app-calendar {
+  margin-bottom: 2rem;
+  padding: clamp(1rem, 2.2vw, 1.5rem);
+  border: 1px solid rgba(195, 198, 215, 0.45);
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.app-calendar-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eaedff;
+}
+
+.app-calendar-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  min-width: 0;
+  flex: 1 1 22rem;
+}
+
+.app-calendar-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: none;
+  border-radius: 0.65rem;
+  color: #004ac6;
+  background: #dbe1ff;
+}
+.app-calendar-icon .material-symbols-outlined {
+  font-size: 1.35rem;
+}
+
+.app-calendar-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-bottom: 0.15rem;
+  color: #737686;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.app-calendar-eyebrow .material-symbols-outlined {
+  font-size: 0.9rem;
+  color: #004ac6;
+}
+
+.app-calendar-heading h2 {
+  letter-spacing: -0.02em;
+}
+
+.app-calendar-heading p {
+  margin-top: 0.15rem;
+}
+
+.app-calendar-monthbar {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex: none;
+  padding: 0.3rem;
+  border-radius: 0.75rem;
+  background: #f2f3ff;
+}
+
+.app-calendar-navbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 0.55rem;
+  color: #434655;
+  transition: background 140ms ease, color 140ms ease;
+}
+.app-calendar-navbtn:hover {
+  color: #004ac6;
+  background: #ffffff;
+}
+.app-calendar-navbtn .material-symbols-outlined {
+  font-size: 1.15rem;
+}
+
+.app-calendar-monthlabel {
+  min-width: 7.4rem;
+  padding: 0 0.35rem;
+  text-align: center;
+  line-height: 1.15;
+}
+.app-calendar-monthlabel strong {
+  display: block;
+  color: #131b2e;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.app-calendar-monthlabel span {
+  display: block;
+  margin-top: 0.1rem;
+  color: #737686;
+  font-size: 0.66rem;
+  font-weight: 500;
+}
+
+.app-calendar-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem 1rem;
+  padding: 0.8rem 0 0.9rem;
+  font-size: 0.7rem;
+  color: #434655;
+}
+.app-calendar-legend-label {
+  color: #737686;
+  font-weight: 600;
+}
+.app-calendar-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.app-calendar-legend-dot {
+  width: 0.48rem;
+  height: 0.48rem;
+  flex: none;
+  border-radius: 9999px;
+  background: var(--cal-event, #004ac6);
+}
+
+.app-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid #dae2fd;
+  border-radius: 0.65rem;
+  background: #dae2fd;
+}
+
+.app-calendar-weekday {
+  padding: 0.55rem 0.25rem;
+  background: #f2f3ff;
+  color: #434655;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.app-calendar-weekday.is-weekend {
+  color: #004ac6;
+  background: #eef2ff;
+}
+
+.app-calendar-day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+  min-height: 7.15rem;
+  padding: 0.4rem 0.35rem 0.45rem;
+  background: #ffffff;
+}
+.app-calendar-day.is-weekend {
+  background: #fcfbff;
+}
+.app-calendar-day.is-outside {
+  background: #faf8ff;
+}
+.app-calendar-day.is-today {
+  background: #f6f8ff;
+  box-shadow: inset 0 0 0 1px #b4c5ff;
+}
+
+.app-calendar-dayhead {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 1.65rem;
+}
+
+.app-calendar-daynum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  flex: none;
+  border-radius: 9999px;
+  color: #434655;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.app-calendar-day.is-today .app-calendar-daynum {
+  color: #ffffff;
+  background: #004ac6;
+}
+
+.app-calendar-today {
+  color: #004ac6;
+  font-size: 0.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.app-calendar-event {
+  --cal-event: #004ac6;
+  --cal-event-soft: #dbe1ff;
+  --cal-event-text: #00174b;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  width: 100%;
+  min-width: 0;
+  padding: 0.2rem 0.3rem;
+  border-left: 2px solid var(--cal-event);
+  border-radius: 0.25rem;
+  background: var(--cal-event-soft);
+  color: var(--cal-event-text);
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  transition: filter 140ms ease, transform 140ms ease;
+}
+.app-calendar-event:hover {
+  filter: brightness(0.96);
+  transform: translateY(-1px);
+}
+.app-calendar-event-dot {
+  width: 0.38rem;
+  height: 0.38rem;
+  flex: none;
+  border-radius: 9999px;
+  background: var(--cal-event);
+}
+.app-calendar-event-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-calendar-more {
+  padding-left: 0.1rem;
+  color: #737686;
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+
+.app-calendar-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  padding: 1.2rem 1rem;
+  border: 1px dashed #c3c6d7;
+  border-radius: 0.65rem;
+  background: #faf8ff;
+  text-align: center;
+}
+.app-calendar-empty > .material-symbols-outlined {
+  font-size: 1.9rem;
+  color: #737686;
+}
+.app-calendar-empty strong {
+  color: #131b2e;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+.app-calendar-empty p {
+  max-width: 32rem;
+  color: #434655;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+.app-calendar-empty-btn {
+  margin-top: 0.35rem;
+  padding: 0.48rem 0.9rem;
+  border-radius: 0.5rem;
+  color: #ffffff;
+  background: #004ac6;
+  font-size: 0.75rem;
+  font-weight: 700;
+  transition: background 140ms ease;
+}
+.app-calendar-empty-btn:hover {
+  background: #0053db;
+}
+
+.app-calendar-list {
+  display: none;
+}
+
+.app-calendar-list-title {
+  margin-bottom: 0.55rem;
+  color: #131b2e;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.app-calendar-list-item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #e2e7ff;
+  border-radius: 0.6rem;
+  background: #ffffff;
+  text-align: left;
+}
+.app-calendar-list-item + .app-calendar-list-item {
+  margin-top: 0.45rem;
+}
+.app-calendar-list-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  min-height: 2.8rem;
+  flex: none;
+  border-radius: 0.5rem;
+  color: #004ac6;
+  background: #f2f3ff;
+}
+.app-calendar-list-date strong {
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.app-calendar-list-date span {
+  margin-top: 0.1rem;
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.app-calendar-list-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+  flex: 1;
+}
+.app-calendar-list-tag {
+  color: var(--cal-event, #004ac6);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.app-calendar-list-content strong {
+  color: #131b2e;
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.app-calendar-list-content small {
+  color: #737686;
+  font-size: 0.66rem;
+  line-height: 1.3;
+}
+.app-calendar-list-chevron {
+  flex: none;
+  color: #737686;
+  font-size: 1.1rem;
+}
+
+.cat-workshop {
+  --cal-event: #004ac6;
+  --cal-event-soft: #dbe1ff;
+  --cal-event-text: #00174b;
+}
+.cat-akademik {
+  --cal-event: #712ae2;
+  --cal-event-soft: #eaddff;
+  --cal-event-text: #25005a;
+}
+.cat-seminar {
+  --cal-event: #006242;
+  --cal-event-soft: #d8f8e9;
+  --cal-event-text: #002113;
+}
+.cat-sekolah {
+  --cal-event: #434655;
+  --cal-event-soft: #e2e7ff;
+  --cal-event-text: #131b2e;
+}
+.cat-lain {
+  --cal-event: #737686;
+  --cal-event-soft: #eaedff;
+  --cal-event-text: #131b2e;
+}
+
+@media (max-width: 767.98px) {
+  .app-calendar {
+    padding: 0.9rem 0.75rem;
+  }
+
+  .app-calendar-heading {
+    flex-basis: 100%;
+    gap: 0.65rem;
+  }
+
+  .app-calendar-icon {
+    width: 2.35rem;
+    height: 2.35rem;
+  }
+
+  .app-calendar-heading h2 {
+    font-size: 1.05rem;
+    line-height: 1.3;
+  }
+
+  .app-calendar-monthbar {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .app-calendar-monthlabel {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .app-calendar-legend {
+    padding: 0.7rem 0 0.8rem;
+    gap: 0.35rem 0.7rem;
+  }
+
+  .app-calendar-legend-label {
+    display: none;
+  }
+
+  .app-calendar-weekday {
+    padding: 0.4rem 0.1rem;
+    font-size: 0.56rem;
+  }
+
+  .app-calendar-day {
+    gap: 0.12rem;
+    min-height: 4.35rem;
+    padding: 0.22rem 0.16rem;
+  }
+
+  .app-calendar-dayhead {
+    min-height: 1.45rem;
+    gap: 0.15rem;
+  }
+
+  .app-calendar-daynum {
+    width: 1.35rem;
+    height: 1.35rem;
+    font-size: 0.64rem;
+  }
+
+  .app-calendar-today {
+    display: none;
+  }
+
+  .app-calendar-event {
+    justify-content: center;
+    min-height: 0.8rem;
+    padding: 0.12rem;
+    border-left: 0;
+    background: transparent;
+  }
+
+  .app-calendar-event-dot {
+    width: 0.48rem;
+    height: 0.48rem;
+  }
+
+  .app-calendar-event-label {
+    display: none;
+  }
+
+  .app-calendar-more {
+    display: none;
+  }
+
+  .app-calendar-list {
+    display: block;
+    margin-top: 1rem;
+  }
+
+  .app-calendar-empty {
+    padding: 1rem 0.75rem;
+  }
+}
+
+/* Make native inputs comfortable on touch screens */
+@media (max-width: 640px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  .app-popover {
+    right: 0.65rem;
+    left: 0.65rem;
+    width: auto;
+  }
+
+  #app-toast-stack {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: calc(100vw - 1.5rem);
+  }
+
+  .app-palette {
+    padding: 5vh 0.65rem 1rem;
+  }
+
+  .app-palette-panel {
+    max-height: 88vh;
+  }
+}
+
+/* ---------- Tablet / mobile drawer -------------------------------------- */
+
+@media (max-width: 1023.98px) {
+  .app-sidebar {
+    width: min(18rem, 86vw) !important;
+    z-index: 70 !important;
+    transform: translateX(-102%);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .app-sidebar.is-open {
+    transform: translateX(0);
+    box-shadow: 18px 0 45px rgba(15, 23, 42, 0.2);
+  }
+
+  .app-header {
+    left: 0 !important;
+    padding-left: 3.75rem !important;
+    padding-right: 0.8rem !important;
+  }
+
+  .app-header > div:first-of-type {
+    display: none !important;
+  }
+
+  /* The date / academic-year pill and profile copy are hidden on phones so
+     the search, notification and avatar controls always fit. */
+  .app-header > div:last-child {
+    margin-left: auto;
+    gap: 0.65rem !important;
+  }
+
+  /* Hide the date / academic-year pill and profile copy on small screens */
+  .app-header > div:last-of-type > div:first-child {
+    display: none !important;
+  }
+  .app-header .flex-col {
+    display: none !important;
+  }
+
+  .app-main {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+
+  .app-menu-toggle {
+    display: inline-flex;
+    position: absolute;
+    left: 0.8rem;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .app-mobile-search {
+    display: inline-flex;
+  }
+
+  .app-mobile-brand {
+    display: flex;
+  }
+
+  body.app-drawer-open .app-header {
+    z-index: 65 !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-backdrop {
+    display: none;
+  }
+}
+
+/* ---------- Print -------------------------------------------------------- */
+
+@media print {
+  .app-sidebar,
+  .app-header,
+  .app-backdrop,
+  #app-toast-stack,
+  .app-palette,
+  .app-popover,
+  .app-menu-toggle,
+  .app-mobile-brand {
+    display: none !important;
+  }
+  .app-main {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body {
+    background: #fff !important;
+  }
+  .app-main section,
+  .app-main .shadow-sm,
+  .app-main .shadow-md,
+  .app-main .shadow-lg,
+  .app-main .shadow-xl {
+    box-shadow: none !important;
+  }
+}

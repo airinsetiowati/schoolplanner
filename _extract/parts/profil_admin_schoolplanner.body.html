@@ -1,0 +1,611 @@
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center justify-between gap-space-sm bg-surface-container-lowest"><div class="flex items-center gap-space-sm"><img alt="Brand logo. - Primary color: #2563eb
+- Font: inter
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XVsKpEIq-4A7XWtBmuNRewTYwloGpY0619tQrXYMWAJ4_puBtvaOKEJf5zXYVK3Lg46CXw0eV4xPRCulZPTUosyGyrBDCujKqwSzOAcpaEoQNvBCe4Daj9QkWtoCLrqqU1dgcqJw2Ch34g4iXBCF9HJ8oZiXblm__0NNJHhrq42X1qTUeEhCG3OxvNfyNL_qxCjTzaIG81biVy9fhcaAn4fr2MT8a1_UnWTLJAgPHarkFm3id0BGnRmCs"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight">SchoolPlanner</span></div></div><span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider">Admin</span></div><div class="px-space-md py-space-sm"><div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-sm mb-space-xs">Menu Akademik</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-label-lg rounded-xl shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-headline-sm">grid_view</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="data-siswa" href="#"><span class="material-symbols-outlined text-headline-sm">school</span><span>Data Siswa</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="data-guru" href="#"><span class="material-symbols-outlined text-headline-sm">person_outline</span><span>Data Guru</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="data-kelas" href="#"><span class="material-symbols-outlined text-headline-sm">meeting_room</span><span>Data Kelas</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="data-jurusan" href="#"><span class="material-symbols-outlined text-headline-sm">account_tree</span><span>Data Jurusan</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="mata-pelajaran" href="#"><span class="material-symbols-outlined text-headline-sm">menu_book</span><span>Mata Pelajaran</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="jadwal" href="#"><span class="material-symbols-outlined text-headline-sm">calendar_today</span><span>Jadwal</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="ujian" href="#"><span class="material-symbols-outlined text-headline-sm">assignment_turned_in</span><span>Ujian</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all font-body-md text-body-md" data-path="kegiatan" href="#"><span class="material-symbols-outlined text-headline-sm">event</span><span>Kegiatan</span></a></nav></div></div><div class="px-space-md pb-space-lg pt-space-xs"><div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-sm mb-space-xs">Pengaturan</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-label-lg rounded-xl shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]"><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-all bg-primary-container text-on-primary-container font-label-lg rounded-xl shadow-[0_1px_3px_0_rgba(15,23,42,0.05)]" data-path="profil" href="#"><span class="material-symbols-outlined text-headline-sm">account_circle</span><span>Profil</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-all font-body-md text-body-md" data-path="keluar" href="#"><span class="material-symbols-outlined text-headline-sm">logout</span><span>Keluar</span></a></nav></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin"><div class="flex items-center gap-space-md flex-1 max-w-lg"><div class="flex items-center gap-space-xs w-full bg-surface-container-low px-space-md py-2 rounded-lg"><span class="material-symbols-outlined text-outline text-headline-sm">search</span><input class="w-full bg-transparent border-none outline-none font-body-md text-body-md text-on-surface placeholder:text-outline" placeholder="Cari siswa, guru, kelas, atau mapel..." type="text"/></div></div><div class="flex items-center gap-space-lg"><div class="hidden xl:flex items-center gap-space-sm"><span class="font-body-sm text-body-sm text-on-surface-variant">Senin, 10 Maret 2025</span><span class="px-space-sm py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">TA 2024/2025 Genap</span></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors flex items-center justify-center"><span class="material-symbols-outlined text-headline-sm">notifications</span><span class="absolute top-1 right-1 flex items-center justify-center w-4 h-4 rounded-full bg-error text-on-error font-label-sm text-[10px] font-bold">3</span></button><div class="flex items-center gap-space-sm pl-space-sm"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WBnvhGUgISFGM0tDpXUof6e5VoOQ-Ggw6z032A0dwpN1C7ZzBk3eVkWxaFUVlNVxqsqEjmkVHgHNTYIwy_luk05AfrVP9lL9yKoM1lbE_GrfRCjTONcseaM0C04471n3N4K9o2GxCQ1atfMdfJfw13uphl3--86RqeStDOYbv6uut5vukndfkJFesDYgz_WntbWc5pSEWksFHDRU-YEzxpZ5o3iyxCrIAwKQ0Y0nOnj4JbWMUHe6VJXGA"/><div class="flex flex-col text-left"><span class="font-label-lg text-label-lg text-on-surface leading-tight">Drs. H. Mulyadi, M.Pd.</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Administrator Sekolah</span></div></div></div></header><main class="w-full pt-16 bg-background flex-1 px-margin py-margin"><div class="flex flex-col w-full">
+<!-- Toast Feedback Notification -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none flex items-center gap-space-sm bg-inverse-surface text-inverse-on-surface px-space-md py-3 rounded-xl shadow-xl max-w-sm" id="toastNotification">
+<span class="material-symbols-outlined text-tertiary-fixed text-headline-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg leading-tight" id="toastTitle">Berhasil Disimpan</span>
+<span class="font-body-sm text-body-sm text-surface-container-high truncate" id="toastMessage">Informasi profil berhasil diperbarui.</span>
+</div>
+</div>
+<!-- Header & Breadcrumbs Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">
+<span>Pengaturan</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary font-bold">Profil Admin</span>
+</div>
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight mt-1">Profil Admin</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Kelola informasi profil, data akun administrator, dan keamanan kredensial SchoolPlanner.
+      </p>
+</div>
+<!-- Quick Status Pill Banner -->
+<div class="inline-flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-2 rounded-xl shadow-sm self-start md:self-auto">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary"></span>
+</span>
+<span class="font-label-md text-label-md text-on-surface">Server Sinkron: <span class="text-tertiary font-bold">Terhubung</span></span>
+<span class="font-label-sm text-label-sm text-outline px-1.5 py-0.5 rounded bg-surface-container-low">v2.4.0</span>
+</div>
+</div>
+<!-- Main Grid Layout (Left: Summary & CTA, Right: Detailed Panels) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Profile Card & Actions (approx 4 of 12 columns) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Subdued Gradient Header Banner -->
+<div class="h-28 bg-gradient-to-r from-primary-container via-primary to-secondary relative flex items-start justify-end p-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-lowest/20 backdrop-blur-md text-on-primary font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">admin_panel_settings</span> ID #ADM-001
+          </span>
+</div>
+<!-- Avatar & Core Identity -->
+<div class="px-space-lg pb-space-lg pt-0 relative flex flex-col">
+<!-- Overlapping Avatar -->
+<div class="-mt-14 mb-space-sm relative self-start">
+<div class="relative w-24 h-24 rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md">
+<img alt="Foto Profil Admin" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WBnvhGUgISFGM0tDpXUof6e5VoOQ-Ggw6z032A0dwpN1C7ZzBk3eVkWxaFUVlNVxqsqEjmkVHgHNTYIwy_luk05AfrVP9lL9yKoM1lbE_GrfRCjTONcseaM0C04471n3N4K9o2GxCQ1atfMdfJfw13uphl3--86RqeStDOYbv6uut5vukndfkJFesDYgz_WntbWc5pSEWksFHDRU-YEzxpZ5o3iyxCrIAwKQ0Y0nOnj4JbWMUHe6VJXGA"/>
+</div>
+<!-- Online Status Dot -->
+<span class="absolute bottom-1 right-1 w-5 h-5 rounded-full bg-surface-container-lowest flex items-center justify-center shadow">
+<span class="w-3.5 h-3.5 rounded-full bg-tertiary-container block"></span>
+</span>
+</div>
+<!-- Name & Titles -->
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight" id="displayProfileName">Admin SchoolPlanner</h2>
+<span class="material-symbols-outlined text-primary text-headline-sm" style="font-variation-settings: 'FILL' 1;" title="Terverifikasi Resmi">verified</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">Drs. H. Mulyadi, M.Pd.</span>
+<span class="font-body-sm text-body-sm text-outline mt-0.5" id="displayProfileEmail">admin@schoolplanner</span>
+</div>
+<!-- Verified Role Badge -->
+<div class="mt-space-sm flex flex-wrap gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-md bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">security</span> Administrator
+            </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">stars</span> Super User
+            </span>
+</div>
+<!-- Quick Stats / Metadata Pills -->
+<div class="mt-space-lg flex flex-col gap-2.5 pt-space-md bg-surface-container-low/60 rounded-xl p-space-md">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[16px]">toggle_on</span> Status Akun
+              </span>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-tertiary-container/15 text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span> Aktif
+              </span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[16px]">badge</span> NIP / ID Admin
+              </span>
+<span class="font-mono text-on-surface text-label-sm font-semibold">19740512 199903 1 002</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[16px]">schedule</span> Terakhir Masuk
+              </span>
+<span class="text-on-surface font-label-md text-label-md">Hari ini, 08:42 WIB</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[16px]">vpn_key</span> Hak Akses
+              </span>
+<span class="text-primary font-label-sm text-label-sm font-bold">Full Control</span>
+</div>
+</div>
+<!-- Edit Profile Action Button -->
+<div class="mt-space-lg">
+<button class="w-full h-10 px-space-md rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-sm transition-all duration-150 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" id="openEditModalBtn" type="button">
+<span class="material-symbols-outlined text-headline-sm">edit</span>
+<span>Edit Profil</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Session Context Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-headline-sm">devices</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Sesi Aktif di Chrome (macOS)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">IP: 192.168.1.104 • Jakarta, ID</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Detail Cards (approx 8 of 12 columns) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Card 1: Informasi Pribadi -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col">
+<div class="flex items-center justify-between pb-space-md mb-space-md bg-surface-container-low/40 -mx-space-lg -mt-space-lg px-space-lg pt-space-lg rounded-t-xl">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-headline-sm">person</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Informasi Pribadi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rincian identitas kontak pengelola sistem.</p>
+</div>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Publik Internal</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-space-lg gap-y-space-md">
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container-low/50">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Nama Lengkap</span>
+<span class="font-body-lg text-body-lg text-on-surface font-medium" id="detailName">Admin SchoolPlanner</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container-low/50">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Email Resmi</span>
+<span class="font-body-lg text-body-lg text-on-surface font-medium" id="detailEmail">admin@schoolplanner</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container-low/50">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Username Pengguna</span>
+<span class="font-body-lg text-body-lg text-primary font-mono font-medium" id="detailUsername">admin</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container-low/50">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Nomor Telepon</span>
+<span class="font-body-lg text-body-lg text-on-surface font-medium">+62 812-3456-7890</span>
+</div>
+<div class="md:col-span-2 flex flex-col p-space-sm rounded-lg bg-surface-container-low/50">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Unit Kerja / Institusi</span>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-headline-sm">account_balance</span>
+<span class="font-body-lg text-body-lg text-on-surface font-medium">SMK Unggulan Terpadu - SchoolPlanner</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Informasi Akun & Hak Akses -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col">
+<div class="flex items-center justify-between pb-space-md mb-space-md bg-surface-container-low/40 -mx-space-lg -mt-space-lg px-space-lg pt-space-lg rounded-t-xl">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-headline-sm">shield</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Informasi Akun & Hak Akses</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Spesifikasi peran dan izin akses administrator.</p>
+</div>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-container/15 text-tertiary font-label-sm text-label-sm font-semibold">Tervalidasi</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex items-start gap-space-sm p-space-md rounded-xl bg-surface-container-low/50">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Role Pengguna</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold mt-0.5">Administrator</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Otoritas tertinggi pengelolaan modul akademik dan data master.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-md rounded-xl bg-surface-container-low/50">
+<div class="w-8 h-8 rounded-lg bg-tertiary-container/20 flex items-center justify-center text-tertiary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Status Akun</span>
+<span class="font-headline-sm text-headline-sm text-tertiary font-semibold mt-0.5">Aktif</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Kredensial valid tanpa riwayat pembatasan atau suspensi.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-md rounded-xl bg-surface-container-low/50">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">event_available</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Tanggal Registrasi</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-0.5">12 Januari 2023</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Terdaftar sejak inisiasi penerapan SchoolPlanner v1.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-md rounded-xl bg-surface-container-low/50">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">phonelink_lock</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Tipe Sesi</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-semibold mt-0.5">2FA Aktif</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">Dilindungi kode OTP autentikator di perangkat utama.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Keamanan Akun -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col">
+<div class="flex items-center justify-between pb-space-md mb-space-md bg-surface-container-low/40 -mx-space-lg -mt-space-lg px-space-lg pt-space-lg rounded-t-xl">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-headline-sm">lock_reset</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Keamanan Akun</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kelola proteksi kata sandi dan keamanan akun Anda.</p>
+</div>
+</div>
+</div>
+<!-- Password Row -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low/50">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-headline-sm">key</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-sm text-headline-sm tracking-widest text-on-surface font-mono">••••••••••••</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-container/15 text-tertiary font-label-sm text-label-sm font-semibold">Kuat</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Terakhir diperbarui 45 hari yang lalu</span>
+</div>
+</div>
+<!-- Ubah Password Modal Trigger -->
+<button class="h-10 px-space-md rounded-lg bg-surface-container-lowest hover:bg-surface-container-low text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-sm transition-all duration-150 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-primary" id="openPasswordModalBtn" type="button">
+<span class="material-symbols-outlined text-headline-sm text-primary">key</span>
+<span>Ubah Password</span>
+</button>
+</div>
+<!-- Security Best Practices Banner -->
+<div class="mt-space-md p-space-md rounded-xl bg-gradient-to-r from-primary-fixed/40 via-surface-container to-secondary-fixed/30 flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-headline-md shrink-0 mt-0.5">shield_with_heart</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-primary-fixed font-semibold">Praktik Terbaik Keamanan Administrator</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+              Gunakan minimal 8 karakter dengan kombinasi huruf besar, angka, dan karakter khusus (!@#$%). Jangan gunakan informasi pribadi seperti tanggal lahir, dan perbarui kata sandi secara berkala minimal 90 hari sekali demi melindungi database sekolah.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL 1: Edit Profil Admin -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-inverse-surface/40 backdrop-blur-sm opacity-0 pointer-events-none transition-all duration-200" id="editProfileModal">
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl w-full max-w-lg overflow-hidden transform scale-95 transition-all duration-200" id="editModalPanel">
+<!-- Modal Header -->
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Edit Profil Admin</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Perbarui informasi dasar profil dan kontak akun.</span>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container-high transition-colors" id="closeEditModalBtn" type="button">
+<span class="material-symbols-outlined text-headline-sm">close</span>
+</button>
+</div>
+<!-- Modal Form -->
+<form class="p-space-lg flex flex-col gap-space-md" id="editProfileForm">
+<!-- Field: Nama -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="inputNama">Nama Lengkap</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-outline material-symbols-outlined text-[20px]">badge</span>
+<input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="inputNama" required="" type="text" value="Admin SchoolPlanner"/>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Nama yang akan ditampilkan di seluruh log aktivitas dan surat resmi.</span>
+</div>
+<!-- Field: Email -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="inputEmail">Alamat Email</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-outline material-symbols-outlined text-[20px]">mail</span>
+<input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="inputEmail" required="" type="email" value="admin@schoolplanner"/>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Digunakan untuk menerima notifikasi sistem dan laporan mingguan.</span>
+</div>
+<!-- Field: Username -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="inputUsername">Username Pengguna</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-outline material-symbols-outlined text-[20px]">alternate_email</span>
+<input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="inputUsername" required="" type="text" value="admin"/>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Username login unik ke dashboard SchoolPlanner.</span>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-end gap-space-sm pt-space-sm mt-space-sm">
+<button class="h-10 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg transition-colors" id="cancelEditModalBtn" type="button">
+            Batal
+          </button>
+<button class="h-10 px-space-md rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg flex items-center gap-space-xs shadow-sm transition-all active:scale-[0.99]" type="submit">
+<span class="material-symbols-outlined text-headline-sm">check</span>
+<span>Simpan Perubahan</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- MODAL 2: Ubah Kata Sandi -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-inverse-surface/40 backdrop-blur-sm opacity-0 pointer-events-none transition-all duration-200" id="passwordModal">
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl w-full max-w-lg overflow-hidden transform scale-95 transition-all duration-200" id="passwordModalPanel">
+<!-- Modal Header -->
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">key</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ubah Kata Sandi</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pastikan menggunakan kata sandi yang kuat untuk menjaga keamanan sistem.</span>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container-high transition-colors" id="closePasswordModalBtn" type="button">
+<span class="material-symbols-outlined text-headline-sm">close</span>
+</button>
+</div>
+<!-- Modal Form -->
+<form class="p-space-lg flex flex-col gap-space-md" id="changePasswordForm">
+<!-- Password Lama -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="oldPassword">Kata Sandi Lama</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-outline material-symbols-outlined text-[20px]">lock</span>
+<input class="w-full h-10 pl-10 pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="oldPassword" placeholder="Masukkan kata sandi lama" required="" type="password"/>
+<button class="absolute right-2.5 top-2 text-outline hover:text-on-surface p-1" id="toggleOldPasswordBtn" type="button">
+<span class="material-symbols-outlined text-[18px]" id="oldEyeIcon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Password Baru -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="newPassword">Kata Sandi Baru</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-outline material-symbols-outlined text-[20px]">lock_clock</span>
+<input class="w-full h-10 pl-10 pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="newPassword" placeholder="Minimal 8 karakter" required="" type="password"/>
+<button class="absolute right-2.5 top-2 text-outline hover:text-on-surface p-1" id="toggleNewPasswordBtn" type="button">
+<span class="material-symbols-outlined text-[18px]" id="newEyeIcon">visibility</span>
+</button>
+</div>
+<!-- Password Strength Indicator -->
+<div class="flex flex-col gap-1 mt-1">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-outline">Kekuatan Kata Sandi:</span>
+<span class="font-semibold text-outline font-label-sm text-label-sm" id="strengthLabel">Belum terisi</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden flex">
+<div class="h-full w-0 transition-all duration-300 rounded-full bg-outline" id="strengthBar"></div>
+</div>
+</div>
+</div>
+<!-- Konfirmasi Password Baru -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface" for="confirmPassword">Konfirmasi Kata Sandi Baru</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-outline material-symbols-outlined text-[20px]">lock_reset</span>
+<input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="confirmPassword" placeholder="Ulangi kata sandi baru" required="" type="password"/>
+</div>
+<span class="hidden font-body-sm text-body-sm text-error" id="passwordMismatchHint">Kata sandi konfirmasi tidak cocok.</span>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-end gap-space-sm pt-space-sm mt-space-sm">
+<button class="h-10 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg transition-colors" id="cancelPasswordModalBtn" type="button">
+            Batal
+          </button>
+<button class="h-10 px-space-md rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg flex items-center gap-space-xs shadow-sm transition-all active:scale-[0.99]" type="submit">
+<span class="material-symbols-outlined text-headline-sm">lock</span>
+<span>Simpan Password</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- Interactive JavaScript Logic -->
+<script>
+    (function() {
+      // Elements: Modals & Panels
+      const editModal = document.getElementById('editProfileModal');
+      const editModalPanel = document.getElementById('editModalPanel');
+      const openEditModalBtn = document.getElementById('openEditModalBtn');
+      const closeEditModalBtn = document.getElementById('closeEditModalBtn');
+      const cancelEditModalBtn = document.getElementById('cancelEditModalBtn');
+      const editProfileForm = document.getElementById('editProfileForm');
+
+      const passwordModal = document.getElementById('passwordModal');
+      const passwordModalPanel = document.getElementById('passwordModalPanel');
+      const openPasswordModalBtn = document.getElementById('openPasswordModalBtn');
+      const closePasswordModalBtn = document.getElementById('closePasswordModalBtn');
+      const cancelPasswordModalBtn = document.getElementById('cancelPasswordModalBtn');
+      const changePasswordForm = document.getElementById('changePasswordForm');
+
+      // Elements: Data Display
+      const displayProfileName = document.getElementById('displayProfileName');
+      const displayProfileEmail = document.getElementById('displayProfileEmail');
+      const detailName = document.getElementById('detailName');
+      const detailEmail = document.getElementById('detailEmail');
+      const detailUsername = document.getElementById('detailUsername');
+
+      // Elements: Inputs
+      const inputNama = document.getElementById('inputNama');
+      const inputEmail = document.getElementById('inputEmail');
+      const inputUsername = document.getElementById('inputUsername');
+
+      // Elements: Toast
+      const toast = document.getElementById('toastNotification');
+      const toastTitle = document.getElementById('toastTitle');
+      const toastMessage = document.getElementById('toastMessage');
+
+      let toastTimeout = null;
+      function showToast(title, message) {
+        toastTitle.textContent = title;
+        toastMessage.textContent = message;
+        toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+        toast.classList.add('translate-y-0', 'opacity-100');
+
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+          toast.classList.remove('translate-y-0', 'opacity-100');
+        }, 3500);
+      }
+
+      // Modal Helper
+      function openModal(modalEl, panelEl) {
+        modalEl.classList.remove('opacity-0', 'pointer-events-none');
+        panelEl.classList.remove('scale-95');
+        panelEl.classList.add('scale-100');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal(modalEl, panelEl) {
+        modalEl.classList.add('opacity-0', 'pointer-events-none');
+        panelEl.classList.remove('scale-100');
+        panelEl.classList.add('scale-95');
+        document.body.style.overflow = '';
+      }
+
+      // Edit Profile Triggers
+      openEditModalBtn.addEventListener('click', () => {
+        inputNama.value = detailName.textContent.trim();
+        inputEmail.value = detailEmail.textContent.trim();
+        inputUsername.value = detailUsername.textContent.trim();
+        openModal(editModal, editModalPanel);
+      });
+
+      closeEditModalBtn.addEventListener('click', () => closeModal(editModal, editModalPanel));
+      cancelEditModalBtn.addEventListener('click', () => closeModal(editModal, editModalPanel));
+
+      editProfileForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const newName = inputNama.value.trim();
+        const newEmail = inputEmail.value.trim();
+        const newUsername = inputUsername.value.trim();
+
+        if (newName && newEmail && newUsername) {
+          displayProfileName.textContent = newName;
+          displayProfileEmail.textContent = newEmail;
+          detailName.textContent = newName;
+          detailEmail.textContent = newEmail;
+          detailUsername.textContent = newUsername;
+
+          closeModal(editModal, editModalPanel);
+          showToast('Profil Diperbarui', 'Data profil administrator berhasil disimpan.');
+        }
+      });
+
+      // Password Modal Triggers
+      openPasswordModalBtn.addEventListener('click', () => {
+        changePasswordForm.reset();
+        resetPasswordStrength();
+        document.getElementById('passwordMismatchHint').classList.add('hidden');
+        openModal(passwordModal, passwordModalPanel);
+      });
+
+      closePasswordModalBtn.addEventListener('click', () => closeModal(passwordModal, passwordModalPanel));
+      cancelPasswordModalBtn.addEventListener('click', () => closeModal(passwordModal, passwordModalPanel));
+
+      // Password Visibility Toggles
+      const oldPasswordInput = document.getElementById('oldPassword');
+      const toggleOldPasswordBtn = document.getElementById('toggleOldPasswordBtn');
+      const oldEyeIcon = document.getElementById('oldEyeIcon');
+
+      toggleOldPasswordBtn.addEventListener('click', () => {
+        const isPassword = oldPasswordInput.type === 'password';
+        oldPasswordInput.type = isPassword ? 'text' : 'password';
+        oldEyeIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+      });
+
+      const newPasswordInput = document.getElementById('newPassword');
+      const toggleNewPasswordBtn = document.getElementById('toggleNewPasswordBtn');
+      const newEyeIcon = document.getElementById('newEyeIcon');
+
+      toggleNewPasswordBtn.addEventListener('click', () => {
+        const isPassword = newPasswordInput.type === 'password';
+        newPasswordInput.type = isPassword ? 'text' : 'password';
+        newEyeIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+      });
+
+      // Password Strength Meter
+      const strengthBar = document.getElementById('strengthBar');
+      const strengthLabel = document.getElementById('strengthLabel');
+
+      function resetPasswordStrength() {
+        strengthBar.style.width = '0%';
+        strengthBar.className = 'h-full w-0 transition-all duration-300 rounded-full bg-outline';
+        strengthLabel.textContent = 'Belum terisi';
+        strengthLabel.className = 'font-semibold text-outline font-label-sm text-label-sm';
+      }
+
+      newPasswordInput.addEventListener('input', () => {
+        const val = newPasswordInput.value;
+        if (!val) {
+          resetPasswordStrength();
+          return;
+        }
+
+        let score = 0;
+        if (val.length >= 8) score++;
+        if (/[A-Z]/.test(val)) score++;
+        if (/[0-9]/.test(val)) score++;
+        if (/[^A-Za-z0-9]/.test(val)) score++;
+
+        if (score <= 1) {
+          strengthBar.style.width = '25%';
+          strengthBar.className = 'h-full transition-all duration-300 rounded-full bg-error';
+          strengthLabel.textContent = 'Sangat Lemah';
+          strengthLabel.className = 'font-semibold text-error font-label-sm text-label-sm';
+        } else if (score === 2) {
+          strengthBar.style.width = '50%';
+          strengthBar.className = 'h-full transition-all duration-300 rounded-full bg-secondary';
+          strengthLabel.textContent = 'Sedang';
+          strengthLabel.className = 'font-semibold text-secondary font-label-sm text-label-sm';
+        } else if (score === 3) {
+          strengthBar.style.width = '75%';
+          strengthBar.className = 'h-full transition-all duration-300 rounded-full bg-primary-container';
+          strengthLabel.textContent = 'Kuat';
+          strengthLabel.className = 'font-semibold text-primary font-label-sm text-label-sm';
+        } else {
+          strengthBar.style.width = '100%';
+          strengthBar.className = 'h-full transition-all duration-300 rounded-full bg-tertiary';
+          strengthLabel.textContent = 'Sangat Kuat';
+          strengthLabel.className = 'font-semibold text-tertiary font-label-sm text-label-sm';
+        }
+      });
+
+      // Submit Password Form
+      const confirmPasswordInput = document.getElementById('confirmPassword');
+      const passwordMismatchHint = document.getElementById('passwordMismatchHint');
+
+      changePasswordForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (newPasswordInput.value !== confirmPasswordInput.value) {
+          passwordMismatchHint.classList.remove('hidden');
+          return;
+        }
+
+        passwordMismatchHint.classList.add('hidden');
+        closeModal(passwordModal, passwordModalPanel);
+        showToast('Kata Sandi Diperbarui', 'Kata sandi akun administrator berhasil diganti.');
+      });
+
+      // Close modal on outside backdrop click
+      editModal.addEventListener('click', (e) => {
+        if (e.target === editModal) closeModal(editModal, editModalPanel);
+      });
+      passwordModal.addEventListener('click', (e) => {
+        if (e.target === passwordModal) closeModal(passwordModal, passwordModalPanel);
+      });
+
+      // Close modals on Esc key
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeModal(editModal, editModalPanel);
+          closeModal(passwordModal, passwordModalPanel);
+        }
+      });
+    })();
+  </script>
+</div></main></div>

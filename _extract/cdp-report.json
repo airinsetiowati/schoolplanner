@@ -1,0 +1,1896 @@
+{
+  "results": [
+    {
+      "rel": "index.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Masuk — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 1,
+        "buttonCount": 5,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": null,
+        "main": null,
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/dashboard.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Dashboard Admin — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 10,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-guru.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Data Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 28,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-jurusan.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Data Jurusan — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 26,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-kelas.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Data Kelas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 31,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-siswa.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Data Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 7,
+        "buttonCount": 27,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-ujian.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Data Ujian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 31,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/jadwal.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Jadwal Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 7,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/kegiatan.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 30,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/mata-pelajaran.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Mata Pelajaran — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 31,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/profil.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Profil Administrator — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 4,
+        "buttonCount": 11,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/dashboard.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Dashboard Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 4,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/jadwal.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Jadwal Mengajar — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 7,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/kegiatan.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 14,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/profil.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Profil Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 3,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/tugas.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Tugas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 20,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/ulangan-harian.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Ulangan Harian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 24,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/dashboard.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Dashboard Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 1,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/jadwal.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Jadwal Pelajaran — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 11,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/kegiatan.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 8,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/profil.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Profil Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 13,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/tugas.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Tugas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 12,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/ujian.html",
+      "label": "desktop",
+      "width": 1440,
+      "data": {
+        "title": "Ujian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 9,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": 0,
+          "right": 256,
+          "visible": true
+        },
+        "main": {
+          "left": 256,
+          "width": 1184
+        },
+        "viewport": 1440
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/dashboard.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Dashboard Admin — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 12,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-guru.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Data Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 30,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-jurusan.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Data Jurusan — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 28,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-kelas.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Data Kelas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 33,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-siswa.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Data Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 7,
+        "buttonCount": 29,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-ujian.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Data Ujian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 33,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/jadwal.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Jadwal Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 9,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/kegiatan.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 32,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/mata-pelajaran.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Mata Pelajaran — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 33,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/profil.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Profil Administrator — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 4,
+        "buttonCount": 13,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/dashboard.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Dashboard Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 6,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/jadwal.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Jadwal Mengajar — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 9,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/kegiatan.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 16,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/profil.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Profil Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 5,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/tugas.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Tugas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 22,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/ulangan-harian.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Ulangan Harian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 26,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/dashboard.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Dashboard Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 3,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/jadwal.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Jadwal Pelajaran — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 13,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/kegiatan.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 10,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/profil.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Profil Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 15,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/tugas.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Tugas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 14,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/ujian.html",
+      "label": "tablet",
+      "width": 768,
+      "data": {
+        "title": "Ujian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 11,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 768
+        },
+        "viewport": 768
+      },
+      "issues": []
+    },
+    {
+      "rel": "index.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Masuk — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 1,
+        "buttonCount": 5,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": null,
+        "main": null,
+        "viewport": 438
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/dashboard.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Dashboard Admin — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 12,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-guru.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Data Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 30,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-jurusan.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Data Jurusan — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 28,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-kelas.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Data Kelas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 33,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-siswa.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Data Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 7,
+        "buttonCount": 29,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/data-ujian.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Data Ujian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 33,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/jadwal.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Jadwal Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 9,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/kegiatan.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 32,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/mata-pelajaran.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Mata Pelajaran — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 33,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/admin/profil.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Profil Administrator — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 4,
+        "buttonCount": 13,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/dashboard.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Dashboard Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 6,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/jadwal.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Jadwal Mengajar — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 9,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/kegiatan.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 16,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/profil.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Profil Guru — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 5,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/tugas.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Tugas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 22,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/guru/ulangan-harian.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Ulangan Harian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 2,
+        "buttonCount": 26,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/dashboard.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Dashboard Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 3,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/jadwal.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Jadwal Pelajaran — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 13,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/kegiatan.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Kegiatan Sekolah — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 10,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/profil.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Profil Siswa — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 15,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/tugas.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Tugas — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 14,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    },
+    {
+      "rel": "pages/siswa/ujian.html",
+      "label": "mobile",
+      "width": 390,
+      "data": {
+        "title": "Ujian — SchoolPlanner",
+        "docOverflow": 0,
+        "bodyOverflow": 0,
+        "horizontalScroll": 0,
+        "brokenImages": [],
+        "imageCount": 3,
+        "buttonCount": 11,
+        "emptyHref": 0,
+        "sheets": 4,
+        "sidebar": {
+          "left": -294,
+          "right": -6,
+          "visible": false
+        },
+        "main": {
+          "left": 0,
+          "width": 390
+        },
+        "viewport": 390
+      },
+      "issues": []
+    }
+  ],
+  "interaction": [
+    {
+      "name": "mobile drawer opens/closes",
+      "ok": true,
+      "detail": {
+        "closed": "matrix(1, 0, 0, 1, -293.76, 0)",
+        "open": true,
+        "backdropVisible": true,
+        "closedAgain": true
+      }
+    },
+    {
+      "name": "global search opens, filters, closes",
+      "ok": true,
+      "detail": {
+        "visible": true,
+        "resultCount": 1,
+        "closed": true
+      }
+    },
+    {
+      "name": "notification + profile popovers",
+      "ok": true,
+      "detail": {
+        "notif": true,
+        "prof": true
+      }
+    },
+    {
+      "name": "admin student add modal + search filter",
+      "ok": true,
+      "detail": {
+        "addOpen": true,
+        "addClosed": true,
+        "visibleRows": 1
+      }
+    },
+    {
+      "name": "guru task modal opens",
+      "ok": true,
+      "detail": {
+        "modal": true
+      }
+    },
+    {
+      "name": "siswa activity filter",
+      "ok": true,
+      "detail": {
+        "before": 6,
+        "after": {
+          "text": true,
+          "count": 6
+        }
+      }
+    },
+    {
+      "name": "login page interactive",
+      "ok": true,
+      "detail": {
+        "roleSample": "Lewati ke konten\nSchoolPlanner\nPLATFORM AKADEMIK SMK\n\nSistem Informasi & Pengelola Kegiatan Sekolah terintegrasi. Mempermudah manajemen kurikulum, kehadiran ter"
+      }
+    },
+    {
+      "name": "export button shows feedback",
+      "ok": true,
+      "detail": {
+        "toast": 1
+      }
+    }
+  ]
+}

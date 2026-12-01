@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "error-container": "#ffdad6", "secondary-fixed-dim": "#d2bbff", "surface-tint": "#0053db", "error": "#ba1a1a", "on-primary-fixed": "#00174b", "surface-container-low": "#f2f3ff", "on-tertiary-container": "#bdffdb", "on-error-container": "#93000a", "primary-container": "#2563eb", "on-tertiary-fixed-variant": "#005236", "on-primary-container": "#eeefff", "primary-fixed-dim": "#b4c5ff", "background": "#faf8ff", "tertiary": "#006242", "on-surface": "#131b2e", "on-background": "#131b2e", "on-tertiary": "#ffffff", "surface-dim": "#d2d9f4", "on-error": "#ffffff", "on-surface-variant": "#434655", "on-secondary-container": "#fffbff", "on-secondary-fixed-variant": "#5a00c6", "surface-container-highest": "#dae2fd", "surface-container-lowest": "#ffffff", "tertiary-container": "#007d55", "on-tertiary-fixed": "#002113", "outline": "#737686", "secondary-fixed": "#eaddff", "inverse-on-surface": "#eef0ff", "on-primary-fixed-variant": "#003ea8", "on-secondary-fixed": "#25005a", "outline-variant": "#c3c6d7", "tertiary-fixed-dim": "#4edea3", "tertiary-fixed": "#6ffbbe", "surface-container": "#eaedff", "inverse-primary": "#b4c5ff", "secondary-container": "#8a4cfc", "inverse-surface": "#283044", "on-primary": "#ffffff", "primary-fixed": "#dbe1ff", "surface-container-high": "#e2e7ff", "surface": "#faf8ff", "on-secondary": "#ffffff", "primary": "#004ac6", "surface-bright": "#faf8ff", "surface-variant": "#dae2fd", "secondary": "#712ae2" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem", "margin-mobile": "1rem", "space-sm": "0.5rem", "margin": "2rem", "gutter-compact": "1rem", "gutter": "1.5rem" }, fontFamily: { "label-md": ["Inter"], "body-md": ["Inter"], "headline-md": ["Inter"], "label-sm": ["Inter"], "body-sm": ["Inter"], "headline-sm": ["Inter"], "label-lg": ["Inter"], "body-lg": ["Inter"], "display-md": ["Inter"], "headline-lg-mobile": ["Inter"], "headline-lg": ["Inter"], "display-lg": ["Inter"] }, fontSize: { "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.015em", fontWeight: "500" }], "body-md": ["14px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "400" }], "headline-md": ["20px", { lineHeight: "28px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.025em", fontWeight: "600" }], "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.005em", fontWeight: "400" }], "headline-sm": ["16px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "26px", letterSpacing: "-0.005em", fontWeight: "400" }], "display-md": ["30px", { lineHeight: "38px", letterSpacing: "-0.02em", fontWeight: "700" }], "headline-lg-mobile": ["20px", { lineHeight: "28px", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "600" }], "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.025em", fontWeight: "700" }] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col flex-1 overflow-y-auto"><div class="h-16 px-space-lg flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center border border-outline-variant/30 text-primary relative"><span class="material-symbols-outlined text-[22px]">edit_calendar</span><span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-secondary text-on-secondary flex items-center justify-center text-[10px] ring-2 ring-surface-container-lowest font-bold"><span class="material-symbols-outlined text-[10px]">check</span></span></div><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary leading-none">SchoolPlanner</span><span class="px-1.5 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold tracking-wide">GURU</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Menu Guru</div><nav class="flex flex-col gap-space-xs mt-space-xs" data-active-classes="bg-primary-container text-on-primary font-headline-sm shadow-sm"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="dashboard" href="#">Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="jadwal-mengajar" href="#">Jadwal Mengajar</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tugas" href="#">Tugas</a><a aria-current="page" class="flex items-center px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary font-headline-sm shadow-sm" data-path="ulangan-harian" href="#">Ulangan Harian</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="kegiatan" href="#">Kegiatan</a></nav></div><div class="px-space-md py-space-sm mt-space-sm"><div class="px-space-sm py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Pengaturan</div><nav class="flex flex-col gap-space-xs mt-space-xs" data-active-classes="bg-primary-container text-on-primary font-headline-sm shadow-sm"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="profil" href="#">Profil</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="keluar" href="#">Keluar</a></nav></div></div><div class="p-space-md m-space-md rounded-xl bg-surface-container-low"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center"><span class="material-symbols-outlined text-secondary text-[18px]">school</span></div><div><p class="font-label-sm text-label-sm text-on-surface font-semibold">SMK Negeri Unggul</p><p class="font-body-sm text-body-sm text-on-surface-variant">T.A. 2024/2025 Genap</p></div></div></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span><input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Cari ulangan, materi, atau kelas..." type="text"/></div><div class="hidden xl:flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-primary text-[16px]">schedule</span><span>Senin, 10 Maret 2025 • TA 2024/2025 Genap</span></div></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded-full transition-colors" type="button"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-1 right-1 w-2.5 h-2.5 bg-error rounded-full ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center gap-space-sm pl-space-md border-l border-surface-container-high"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-lg text-label-lg text-on-surface leading-tight">Budi Santoso, S.Kom.</span><span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Guru Produktif RPL</span></div></div></div></header><main class="w-full pt-16 flex-1 bg-background px-space-xl py-space-lg"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Status Hint -->
+<div class="flex flex-wrap items-center justify-between gap-y-space-xs pb-space-sm">
+<nav class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<span class="hover:text-primary transition-colors cursor-pointer">Beranda</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span>Asesmen &amp; Evaluasi</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="text-primary font-semibold">Ulangan Harian</span>
+</nav>
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]">badge</span>
+<span>Portal Guru: Khusus evaluasi formatif mata pelajaran diampu (Budi Santoso, S.Kom.)</span>
+</div>
+</div>
+<!-- Hero Header & High-Level Metric Tiles -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-stretch pt-space-xs pb-space-lg">
+<div class="xl:col-span-6 flex flex-col justify-center">
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight">Ulangan Harian</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1">Kelola jadwal ulangan untuk siswa dan pantau kesiapan evaluasi kompetensi kejuruan RPL.</p>
+<div class="flex items-center gap-space-sm mt-space-md">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-md bg-surface-container-high text-on-surface font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Konsentrasi Keahlian RPL
+        </span>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-md bg-surface-container-high text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-primary">event_available</span> Semester Genap 2024/2025
+        </span>
+</div>
+</div>
+<!-- 3 Quick KPI Stat Blocks -->
+<div class="xl:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Total Ulangan</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">assignment</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="font-display-md text-display-md text-on-surface leading-none">8</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Ulangan (Semester Genap)</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Ulangan Terdekat</span>
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="font-display-md text-display-md text-secondary leading-none">2</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Ulangan (Pekan Ini)</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Selesai Dinilai</span>
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="font-display-md text-display-md text-on-surface leading-none">6</div>
+<p class="font-label-sm text-label-sm text-tertiary font-semibold mt-1">75% Kelulusan KKM</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Control Panel & Filters -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md mb-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-space-md">
+<!-- Search Bar -->
+<div class="relative flex-1 max-w-lg">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" id="searchInput" placeholder="Cari nama ulangan, KD, atau materi..." type="text"/>
+</div>
+<!-- Action Cluster -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="h-10 px-space-md bg-surface-container-low hover:bg-surface-container-high text-on-surface rounded-lg font-label-lg text-label-lg inline-flex items-center gap-space-xs transition-colors" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span>Cetak</span>
+</button>
+<button class="h-10 px-space-md bg-surface-container-low hover:bg-surface-container-high text-on-surface rounded-lg font-label-lg text-label-lg inline-flex items-center gap-space-xs transition-colors" onclick="alert('Export daftar ulangan (PDF/Excel) sedang diunduh...')" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Ekspor Jadwal</span>
+</button>
+<button class="h-10 px-space-lg bg-primary-container hover:bg-primary text-on-primary rounded-lg font-label-lg text-label-lg inline-flex items-center gap-space-xs shadow-sm hover:shadow transition-all" onclick="openModal('modalTambah')" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Tambah Ulangan</span>
+</button>
+</div>
+</div>
+<!-- Dropdown Filter Toolbar -->
+<div class="pt-space-xs flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md pr-space-xs">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+<span>Filter:</span>
+</div>
+<!-- Filter Mapel -->
+<select class="h-9 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm outline-none focus:ring-2 focus:ring-primary/20 cursor-pointer" id="filterMapel">
+<option value="all">Semua Mata Pelajaran</option>
+<option value="Pemrograman Web">Pemrograman Web</option>
+<option value="Pemodelan Perangkat Lunak">Pemodelan Perangkat Lunak</option>
+<option value="Basis Data &amp; OOP">Basis Data &amp; OOP</option>
+<option value="Pemrograman Bergerak">Pemrograman Bergerak</option>
+</select>
+<!-- Filter Kelas -->
+<select class="h-9 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm outline-none focus:ring-2 focus:ring-primary/20 cursor-pointer" id="filterKelas">
+<option value="all">Semua Kelas</option>
+<option value="X RPL 1">X RPL 1</option>
+<option value="XI RPL 1">XI RPL 1</option>
+<option value="XI RPL 2">XI RPL 2</option>
+<option value="XII RPL 1">XII RPL 1</option>
+<option value="XII RPL 2">XII RPL 2</option>
+</select>
+<!-- Filter Status -->
+<select class="h-9 px-space-md rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm outline-none focus:ring-2 focus:ring-primary/20 cursor-pointer" id="filterStatus">
+<option value="all">Semua Status</option>
+<option value="Terjadwal">Terjadwal</option>
+<option value="Sedang Berlangsung">Sedang Berlangsung</option>
+<option value="Selesai">Selesai</option>
+</select>
+<button class="text-on-surface-variant hover:text-primary font-label-sm text-label-sm ml-auto px-space-sm py-1 rounded transition-colors flex items-center gap-1" onclick="resetFilters()" type="button">
+<span class="material-symbols-outlined text-[14px]">refresh</span> Reset Filter
+      </button>
+</div>
+</div>
+<!-- Table Card Wrapper -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse min-w-[900px]">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">
+<th class="py-space-md px-space-md text-center w-12">No</th>
+<th class="py-space-md px-space-md">Nama Ulangan</th>
+<th class="py-space-md px-space-md">Mata Pelajaran</th>
+<th class="py-space-md px-space-md">Kelas</th>
+<th class="py-space-md px-space-md">Tanggal</th>
+<th class="py-space-md px-space-md">Waktu Pelaksanaan</th>
+<th class="py-space-md px-space-md text-center">Status</th>
+<th class="py-space-md px-space-md text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface divide-y divide-surface-container-low" id="examTableBody">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md text-center font-label-sm text-label-sm text-on-surface-variant font-semibold">01</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Ulangan Harian 2 - Normalisasi &amp; DDL/DML Basis Data</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-primary">topic</span> KD 3.6 Merancang basis data relasional tingkat 3NF
+              </div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md text-on-surface">Basis Data &amp; OOP</div>
+<span class="inline-block px-1.5 py-0.5 mt-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">MP-RPL-03</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm font-semibold bg-surface-container-high text-on-surface">XI RPL 1</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+<span>12 Mar 2025</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-body-sm text-body-sm font-medium">08.00 - 09.30 WIB</div>
+<div class="font-label-sm text-label-sm text-outline">Durasi: 90 Menit</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Terjadwal
+              </span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" onclick="openDetailModal('Ulangan Harian 2 - Normalisasi &amp; DDL/DML Basis Data', 'Basis Data &amp; OOP (MP-RPL-03)', 'XI RPL 1 (36 Siswa)', '12 Maret 2025 • 08.00 - 09.30 WIB (90 Menit)', 'Ruang CBT Lab Komputer 2. Format ujian kombinasi 25 PG &amp; 5 kueri SQL live terminal. Siswa dilarang membuka dokumentasi eksternal.')" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" onclick="openEditModal('Ulangan Harian 2 - Normalisasi &amp; DDL/DML Basis Data', 'Basis Data &amp; OOP', 'XI RPL 1', '2025-03-12', '08:00', '09:30', 'Merancang basis data relasional 3NF, pembuatan skema DDL dan manipulasi DML kueri majemuk.')" title="Edit Ulangan">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" onclick="openDeleteModal('Ulangan Harian 2 - Normalisasi &amp; DDL/DML Basis Data')" title="Hapus Ulangan">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md text-center font-label-sm text-label-sm text-on-surface-variant font-semibold">02</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Kuis Teori Pemrograman Web Berbasis Komponen</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-primary">topic</span> KD 3.12 Menerapkan komponen reactivity dan lifecycle hooks
+              </div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md text-on-surface">Pemrograman Web</div>
+<span class="inline-block px-1.5 py-0.5 mt-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">MP-RPL-01</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm font-semibold bg-surface-container-high text-on-surface">XII RPL 1</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+<span>14 Mar 2025</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-body-sm text-body-sm font-medium">10.15 - 11.45 WIB</div>
+<div class="font-label-sm text-label-sm text-outline">Durasi: 90 Menit</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Terjadwal
+              </span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" onclick="openDetailModal('Kuis Teori Pemrograman Web Berbasis Komponen', 'Pemrograman Web (MP-RPL-01)', 'XII RPL 1 (34 Siswa)', '14 Maret 2025 • 10.15 - 11.45 WIB (90 Menit)', 'Dilaksanakan via Computer-Based Test lokal. Fokus materi props passing, state management Pinia, dan SSR dasar.')" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" onclick="openEditModal('Kuis Teori Pemrograman Web Berbasis Komponen', 'Pemrograman Web', 'XII RPL 1', '2025-03-14', '10:15', '11:45', 'Materi seputar arsitektur komponen modern dan lifecycle method.')" title="Edit Ulangan">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" onclick="openDeleteModal('Kuis Teori Pemrograman Web Berbasis Komponen')" title="Hapus Ulangan">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 (Sedang Berlangsung) -->
+<tr class="bg-tertiary-container/5 hover:bg-tertiary-container/10 transition-colors">
+<td class="py-space-md px-space-md text-center font-label-sm text-label-sm text-on-surface-variant font-semibold">03</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Ulangan Harian 1 - Sintaks Dasar Dart &amp; Flutter</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-tertiary">topic</span> KD 3.2 Memahami variabel, asynchronous future, &amp; widget tree
+              </div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md text-on-surface">Pemrograman Bergerak</div>
+<span class="inline-block px-1.5 py-0.5 mt-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">MP-RPL-04</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm font-semibold bg-surface-container-high text-on-surface">XI RPL 2</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-tertiary font-medium">
+<span class="material-symbols-outlined text-[16px] text-tertiary">calendar_today</span>
+<span>10 Mar 2025</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-body-sm text-body-sm font-semibold text-tertiary">07.30 - 09.00 WIB</div>
+<div class="font-label-sm text-label-sm text-tertiary">Sedang aktif berjalan</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-bold animate-pulse">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Sedang Berlangsung
+              </span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" onclick="openDetailModal('Ulangan Harian 1 - Sintaks Dasar Dart &amp; Flutter', 'Pemrograman Bergerak (MP-RPL-04)', 'XI RPL 2 (35 Siswa)', '10 Maret 2025 • 07.30 - 09.00 WIB (90 Menit)', 'Sedang berlangsung di Lab Mobile RPL. Ujian praktik coding langsung membuat kalkulator fungsi dasar Dart &amp; Stateful Widget layout.')" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" onclick="openEditModal('Ulangan Harian 1 - Sintaks Dasar Dart &amp; Flutter', 'Pemrograman Bergerak', 'XI RPL 2', '2025-03-10', '07:30', '09:00', 'Sintaks dasar Dart, type inference, async/await, dan pembuatan aplikasi counter Flutter.')" title="Edit Ulangan">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" onclick="openDeleteModal('Ulangan Harian 1 - Sintaks Dasar Dart &amp; Flutter')" title="Hapus Ulangan">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md text-center font-label-sm text-label-sm text-on-surface-variant font-semibold">04</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Ulangan Harian 1 - Arsitektur MVC Laravel &amp; Routing</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-outline">topic</span> KD 3.8 Memahami konsep Model-View-Controller &amp; Eloquent ORM
+              </div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md text-on-surface">Pemrograman Web</div>
+<span class="inline-block px-1.5 py-0.5 mt-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">MP-RPL-01</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm font-semibold bg-surface-container-high text-on-surface">XII RPL 2</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>03 Mar 2025</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-body-sm text-body-sm text-on-surface-variant">08.00 - 09.30 WIB</div>
+<div class="font-label-sm text-label-sm text-outline">Durasi: 90 Menit</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Selesai
+              </span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" onclick="openDetailModal('Ulangan Harian 1 - Arsitektur MVC Laravel &amp; Routing', 'Pemrograman Web (MP-RPL-01)', 'XII RPL 2 (36 Siswa)', '03 Maret 2025 • 08.00 - 09.30 WIB (90 Menit)', 'Ulangan telah selesai dievaluasi. Rata-rata nilai kelas 83.2 (KKM 75). 3 siswa dijadwalkan remedial pekan depan.')" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" onclick="openEditModal('Ulangan Harian 1 - Arsitektur MVC Laravel &amp; Routing', 'Pemrograman Web', 'XII RPL 2', '2025-03-03', '08:00', '09:30', 'Studi arsitektur MVC, database migration, dan implementasi relasi one-to-many Eloquent.')" title="Edit Ulangan">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" onclick="openDeleteModal('Ulangan Harian 1 - Arsitektur MVC Laravel &amp; Routing')" title="Hapus Ulangan">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-md text-center font-label-sm text-label-sm text-on-surface-variant font-semibold">05</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Ulangan Harian 1 - Pemodelan Data &amp; Class Diagram UML</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-outline">topic</span> KD 3.4 Menyusun diagram use case, activity, dan class model
+              </div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-label-md text-label-md text-on-surface">Pemodelan Perangkat Lunak</div>
+<span class="inline-block px-1.5 py-0.5 mt-1 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">MP-RPL-02</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm font-semibold bg-surface-container-high text-on-surface">X RPL 1</span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>28 Feb 2025</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="font-body-sm text-body-sm text-on-surface-variant">13.00 - 14.30 WIB</div>
+<div class="font-label-sm text-label-sm text-outline">Durasi: 90 Menit</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Selesai
+              </span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors" onclick="openDetailModal('Ulangan Harian 1 - Pemodelan Data &amp; Class Diagram UML', 'Pemodelan Perangkat Lunak (MP-RPL-02)', 'X RPL 1 (36 Siswa)', '28 Februari 2025 • 13.00 - 14.30 WIB (90 Menit)', 'Dilaksanakan di Lab RPL 3. Penilaian mencakup ketepatan relasi asosiasi, agregasi, inheritance antar-class, dan penyusunan use case scenario.')" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" onclick="openEditModal('Ulangan Harian 1 - Pemodelan Data &amp; Class Diagram UML', 'Pemodelan Perangkat Lunak', 'X RPL 1', '2025-02-28', '13:00', '14:30', 'Spesifikasi requirement sistem, notasi UML 2.5, dan perancangan use case diagram.')" title="Edit Ulangan">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" onclick="openDeleteModal('Ulangan Harian 1 - Pemodelan Data &amp; Class Diagram UML')" title="Hapus Ulangan">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer with Showing info and Pagination -->
+<div class="p-space-md bg-surface-container-lowest flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Menampilkan <strong class="text-on-surface font-semibold">5</strong> dari <strong class="text-on-surface font-semibold">8</strong> ulangan terdaftar</span>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold">1</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors">2</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Guidance / Note Container -->
+<div class="mt-space-lg p-space-md rounded-xl bg-surface-container-low flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">info</span>
+</div>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-on-surface">Standar Pelaksanaan Ulangan Formatif RPL</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Input kisi-kisi dan alokasi durasi minimal 3 hari sebelum waktu ulangan agar siswa dapat mempersiapkan modul praktik.</p>
+</div>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold hover:underline inline-flex items-center gap-1 shrink-0" href="#">
+      Lihat Buku Panduan Guru <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- ==================== MODAL 1: TAMBAH ULANGAN ==================== -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm flex items-center justify-center p-space-md hidden" id="modalTambah">
+<div class="bg-surface-container-lowest rounded-xl max-w-xl w-full max-h-[921px] overflow-y-auto shadow-2xl p-space-lg flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Tambah Ulangan Harian</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Jadwalkan ulangan harian formatif untuk siswa kelas yang diampu.</p>
+</div>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container-low text-on-surface-variant flex items-center justify-center" onclick="closeModal('modalTambah')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-md mt-space-xs" onsubmit="handleFormSubmit(event, 'Tambah Ulangan berhasil disimpan!')">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Nama Ulangan</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20" placeholder="Contoh: Ulangan Harian 3 - RESTful API Security" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Mata Pelajaran</label>
+<select class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" required="">
+<option value="">Pilih Mata Pelajaran</option>
+<option value="Pemrograman Web">Pemrograman Web</option>
+<option value="Pemodelan Perangkat Lunak">Pemodelan Perangkat Lunak</option>
+<option value="Basis Data &amp; OOP">Basis Data &amp; OOP</option>
+<option value="Pemrograman Bergerak">Pemrograman Bergerak</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Kelas</label>
+<select class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" required="">
+<option value="">Pilih Kelas</option>
+<option value="X RPL 1">X RPL 1</option>
+<option value="XI RPL 1">XI RPL 1</option>
+<option value="XI RPL 2">XI RPL 2</option>
+<option value="XII RPL 1">XII RPL 1</option>
+<option value="XII RPL 2">XII RPL 2</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Tanggal</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" required="" type="date" value="2025-03-20"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Jam Mulai</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" required="" type="time" value="08:00"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Jam Selesai</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" required="" type="time" value="09:30"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Deskripsi / Kisi-kisi Singkat</label>
+<textarea class="w-full p-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20" placeholder="Mencakup materi otentikasi token JWT, validasi input middleware, dan penanganan error 400/500." rows="3"></textarea>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="h-10 px-space-lg rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal('modalTambah')" type="button">Batal</button>
+<button class="h-10 px-space-lg rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-colors" type="submit">Simpan Ulangan</button>
+</div>
+</form>
+</div>
+</div>
+<!-- ==================== MODAL 2: DETAIL ULANGAN ==================== -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm flex items-center justify-center p-space-md hidden" id="modalDetail">
+<div class="bg-surface-container-lowest rounded-xl max-w-lg w-full max-h-[921px] overflow-y-auto shadow-2xl p-space-lg flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold mb-1">Informasi Evaluasi Siswa</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Detail Ulangan Harian</h3>
+</div>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container-low text-on-surface-variant flex items-center justify-center" onclick="closeModal('modalDetail')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Nama Ulangan</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-1" id="detNama">-</p>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Mata Pelajaran</span>
+<p class="font-label-lg text-label-lg text-on-surface font-semibold mt-1" id="detMapel">-</p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Kelas &amp; Peserta</span>
+<p class="font-label-lg text-label-lg text-on-surface font-semibold mt-1" id="detKelas">-</p>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Jadwal Pelaksanaan</span>
+<div class="flex items-center gap-space-xs text-primary font-label-lg text-label-lg font-semibold mt-1">
+<span class="material-symbols-outlined text-[18px]">event</span>
+<span id="detWaktu">-</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Kisi-kisi &amp; Petunjuk Pengerjaan</span>
+<p class="font-body-md text-body-md text-on-surface mt-1 leading-relaxed" id="detInfo">-</p>
+</div>
+</div>
+<div class="flex justify-end pt-space-xs">
+<button class="h-10 px-space-lg rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal('modalDetail')" type="button">Tutup Detail</button>
+</div>
+</div>
+</div>
+<!-- ==================== MODAL 3: EDIT ULANGAN ==================== -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm flex items-center justify-center p-space-md hidden" id="modalEdit">
+<div class="bg-surface-container-lowest rounded-xl max-w-xl w-full max-h-[921px] overflow-y-auto shadow-2xl p-space-lg flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Edit Ulangan Harian</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Perbarui rincian jadwal, materi, atau kelas pelaksanaan.</p>
+</div>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container-low text-on-surface-variant flex items-center justify-center" onclick="closeModal('modalEdit')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-md mt-space-xs" onsubmit="handleFormSubmit(event, 'Perubahan ulangan berhasil diperbarui!')">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Nama Ulangan</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20" id="editNama" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Mata Pelajaran</label>
+<select class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" id="editMapel" required="">
+<option value="Pemrograman Web">Pemrograman Web</option>
+<option value="Pemodelan Perangkat Lunak">Pemodelan Perangkat Lunak</option>
+<option value="Basis Data &amp; OOP">Basis Data &amp; OOP</option>
+<option value="Pemrograman Bergerak">Pemrograman Bergerak</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Kelas</label>
+<select class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" id="editKelas" required="">
+<option value="X RPL 1">X RPL 1</option>
+<option value="XI RPL 1">XI RPL 1</option>
+<option value="XI RPL 2">XI RPL 2</option>
+<option value="XII RPL 1">XII RPL 1</option>
+<option value="XII RPL 2">XII RPL 2</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Tanggal</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" id="editTanggal" required="" type="date"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Jam Mulai</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" id="editMulai" required="" type="time"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Jam Selesai</label>
+<input class="w-full h-10 px-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:ring-2 focus:ring-primary/20" id="editSelesai" required="" type="time"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5">Deskripsi / Kisi-kisi Singkat</label>
+<textarea class="w-full p-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20" id="editDeskripsi" rows="3"></textarea>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="h-10 px-space-lg rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal('modalEdit')" type="button">Batal</button>
+<button class="h-10 px-space-lg rounded-lg bg-secondary hover:bg-secondary/90 text-on-secondary font-label-lg text-label-lg transition-colors" type="submit">Simpan Perubahan</button>
+</div>
+</form>
+</div>
+</div>
+<!-- ==================== MODAL 4: KONFIRMASI HAPUS ==================== -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm flex items-center justify-center p-space-md hidden" id="modalHapus">
+<div class="bg-surface-container-lowest rounded-xl max-w-md w-full shadow-2xl p-space-lg flex flex-col gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-error-container text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">warning</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Konfirmasi Hapus Ulangan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Apakah Anda yakin ingin menghapus jadwal ulangan <strong class="text-on-surface" id="hapusNamaTarget"></strong>? Tindakan ini tidak dapat dibatalkan.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="h-10 px-space-lg rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg transition-colors" onclick="closeModal('modalHapus')" type="button">Batal</button>
+<button class="h-10 px-space-lg rounded-lg bg-error text-on-error font-label-lg text-label-lg hover:bg-error/90 transition-colors" onclick="confirmDeleteAction()" type="button">Hapus Ulangan</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function openModal(id) {
+    const el = document.getElementById(id);
+    if (el) el.classList.remove('hidden');
+  }
+
+  function closeModal(id) {
+    const el = document.getElementById(id);
+    if (el) el.classList.add('hidden');
+  }
+
+  function openDetailModal(nama, mapel, kelas, waktu, info) {
+    document.getElementById('detNama').innerText = nama;
+    document.getElementById('detMapel').innerText = mapel;
+    document.getElementById('detKelas').innerText = kelas;
+    document.getElementById('detWaktu').innerText = waktu;
+    document.getElementById('detInfo').innerText = info;
+    openModal('modalDetail');
+  }
+
+  function openEditModal(nama, mapel, kelas, tgl, mulai, selesai, deskripsi) {
+    document.getElementById('editNama').value = nama;
+    document.getElementById('editMapel').value = mapel;
+    document.getElementById('editKelas').value = kelas;
+    document.getElementById('editTanggal').value = tgl;
+    document.getElementById('editMulai').value = mulai;
+    document.getElementById('editSelesai').value = selesai;
+    document.getElementById('editDeskripsi').value = deskripsi;
+    openModal('modalEdit');
+  }
+
+  let itemNameToDelete = '';
+  function openDeleteModal(nama) {
+    itemNameToDelete = nama;
+    document.getElementById('hapusNamaTarget').innerText = '"' + nama + '"';
+    openModal('modalHapus');
+  }
+
+  function confirmDeleteAction() {
+    closeModal('modalHapus');
+    alert('Jadwal ulangan ' + itemNameToDelete + ' berhasil dihapus dari sistem.');
+  }
+
+  function handleFormSubmit(e, message) {
+    e.preventDefault();
+    alert(message);
+    closeModal('modalTambah');
+    closeModal('modalEdit');
+  }
+
+  function resetFilters() {
+    document.getElementById('filterMapel').value = 'all';
+    document.getElementById('filterKelas').value = 'all';
+    document.getElementById('filterStatus').value = 'all';
+    document.getElementById('searchInput').value = '';
+    filterTable();
+  }
+
+  // Filter & Search table handler
+  function filterTable() {
+    const searchVal = document.getElementById('searchInput').value.toLowerCase();
+    const mapelVal = document.getElementById('filterMapel').value.toLowerCase();
+    const kelasVal = document.getElementById('filterKelas').value.toLowerCase();
+    const statusVal = document.getElementById('filterStatus').value.toLowerCase();
+
+    const rows = document.querySelectorAll('#examTableBody tr');
+    rows.forEach(row => {
+      const text = row.innerText.toLowerCase();
+      const matchSearch = text.includes(searchVal);
+      const matchMapel = mapelVal === 'all' || text.includes(mapelVal);
+      const matchKelas = kelasVal === 'all' || text.includes(kelasVal);
+      const matchStatus = statusVal === 'all' || text.includes(statusVal);
+
+      if (matchSearch && matchMapel && matchKelas && matchStatus) {
+        row.style.display = '';
+      } else {
+        row.style.display = 'none';
+      }
+    });
+  }
+
+  document.getElementById('searchInput')?.addEventListener('input', filterTable);
+  document.getElementById('filterMapel')?.addEventListener('change', filterTable);
+  document.getElementById('filterKelas')?.addEventListener('change', filterTable);
+  document.getElementById('filterStatus')?.addEventListener('change', filterTable);
+</script></main></div></body></html>

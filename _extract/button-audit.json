@@ -1,0 +1,398 @@
+[
+  {
+    "rel": "pages/admin/data-guru.html",
+    "button": {
+      "index": 21,
+      "label": "chevron_left Prev",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/data-jurusan.html",
+    "button": {
+      "index": 3,
+      "label": "refresh",
+      "type": "submit",
+      "title": "Muat Ulang Filter",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/data-jurusan.html",
+    "button": {
+      "index": 22,
+      "label": "chevron_left",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/data-jurusan.html",
+    "button": {
+      "index": 24,
+      "label": "chevron_right",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/data-siswa.html",
+    "button": {
+      "index": 20,
+      "label": "chevron_left Prev",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/data-ujian.html",
+    "button": {
+      "index": 24,
+      "label": "Sebelumnya",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/jadwal.html",
+    "button": {
+      "index": 0,
+      "label": "table_rows Tampilan Tabel",
+      "type": "button",
+      "title": "",
+      "id": "tabTableBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/jadwal.html",
+    "button": {
+      "index": 3,
+      "label": "restart_alt Reset Filter",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/kegiatan.html",
+    "button": {
+      "index": 3,
+      "label": "grid_view",
+      "type": "button",
+      "title": "Tampilan Kartu",
+      "id": "btn-view-grid"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/kegiatan.html",
+    "button": {
+      "index": 29,
+      "label": "Sebelumnya",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/profil.html",
+    "button": {
+      "index": 0,
+      "label": "edit Edit Profil",
+      "type": "button",
+      "title": "",
+      "id": "openEditModalBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/profil.html",
+    "button": {
+      "index": 1,
+      "label": "key Ubah Password",
+      "type": "button",
+      "title": "",
+      "id": "openPasswordModalBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/profil.html",
+    "button": {
+      "index": 2,
+      "label": "close",
+      "type": "button",
+      "title": "",
+      "id": "closeEditModalBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/profil.html",
+    "button": {
+      "index": 3,
+      "label": "Batal",
+      "type": "button",
+      "title": "",
+      "id": "cancelEditModalBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/profil.html",
+    "button": {
+      "index": 5,
+      "label": "close",
+      "type": "button",
+      "title": "",
+      "id": "closePasswordModalBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/profil.html",
+    "button": {
+      "index": 8,
+      "label": "Batal",
+      "type": "button",
+      "title": "",
+      "id": "cancelPasswordModalBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/admin/profil.html",
+    "button": {
+      "index": 9,
+      "label": "lock Simpan Password",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/jadwal.html",
+    "button": {
+      "index": 0,
+      "label": "table_rows Tampilan Tabel",
+      "type": "button",
+      "title": "",
+      "id": "tabTableBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/jadwal.html",
+    "button": {
+      "index": 3,
+      "label": "restart_alt Reset Filter",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/kegiatan.html",
+    "button": {
+      "index": 0,
+      "label": "grid_view Grid",
+      "type": "submit",
+      "title": "",
+      "id": "view-grid-btn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/kegiatan.html",
+    "button": {
+      "index": 2,
+      "label": "Semua",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/tugas.html",
+    "button": {
+      "index": 0,
+      "label": "format_list_bulleted Lihat Tugas yang Diberikan",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/tugas.html",
+    "button": {
+      "index": 17,
+      "label": "chevron_left",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/ulangan-harian.html",
+    "button": {
+      "index": 3,
+      "label": "refresh Reset Filter",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/guru/ulangan-harian.html",
+    "button": {
+      "index": 19,
+      "label": "chevron_left",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/jadwal.html",
+    "button": {
+      "index": 2,
+      "label": "Semua Hari",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/jadwal.html",
+    "button": {
+      "index": 8,
+      "label": "table_chart Tampilan Tabel",
+      "type": "button",
+      "title": "",
+      "id": "viewToggleTable"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/kegiatan.html",
+    "button": {
+      "index": 0,
+      "label": "restart_alt Reset",
+      "type": "submit",
+      "title": "Reset Semua Filter",
+      "id": "btnResetFilter"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/profil.html",
+    "button": {
+      "index": 0,
+      "label": "edit Edit Profil",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/profil.html",
+    "button": {
+      "index": 1,
+      "label": "lock_reset Ubah Password",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/profil.html",
+    "button": {
+      "index": 8,
+      "label": "close",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/profil.html",
+    "button": {
+      "index": 9,
+      "label": "Batal",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/profil.html",
+    "button": {
+      "index": 16,
+      "label": "lock Simpan Password",
+      "type": "submit",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/tugas.html",
+    "button": {
+      "index": 0,
+      "label": "restart_alt Reset",
+      "type": "button",
+      "title": "",
+      "id": "resetFilterBtn"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/tugas.html",
+    "button": {
+      "index": 1,
+      "label": "table_rows Tabel",
+      "type": "button",
+      "title": "",
+      "id": "btnViewTable"
+    },
+    "issue": "no visible change/toast/navigation"
+  },
+  {
+    "rel": "pages/siswa/ujian.html",
+    "button": {
+      "index": 0,
+      "label": "Semua (12)",
+      "type": "button",
+      "title": "",
+      "id": ""
+    },
+    "issue": "no visible change/toast/navigation"
+  }
+]

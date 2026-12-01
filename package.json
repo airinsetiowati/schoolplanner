@@ -1,0 +1,19 @@
+{
+  "name": "schoolplanner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed-admin.js",
+    "test": "node --test tests/auth.test.js tests/academic.test.js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3"
+  }
+}

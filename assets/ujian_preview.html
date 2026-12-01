@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jadwal ujian, ruang, pengawas, dan informasi asesmen.">
+  <meta name="theme-color" content="#004ac6">
+  <title>Ujian — SchoolPlanner</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/app.css">
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased min-h-screen" data-role="siswa" data-page="ujian">
+  <a class="app-skip-link" href="#main-content">Lewati ke konten</a>
+  
+<aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)] app-sidebar" id="app-sidebar">
+<div class="flex flex-col">
+<div class="h-16 px-space-md flex items-center justify-between bg-surface-container-low/50">
+<div class="flex items-center gap-space-sm">
+<img alt="Brand logo. - Primary color: #2563eb - Font: inter - Mode: light - Roundness: rounded-md" class="h-8 w-auto object-contain" src="../../assets/img/logo.svg"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-tight">SchoolPlanner</span>
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">SISWA</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">SMK Negeri Unggul</span>
+</div>
+</div>
+</div>
+<div class="px-space-md pt-space-md pb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Navigasi Siswa</span>
+</div>
+<nav class="px-space-sm space-y-1" data-active-classes="bg-primary-container text-on-primary font-label-lg shadow-sm">
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="dashboard.html">
+<span class="material-symbols-outlined text-[20px]">grid_view</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="jadwal-pelajaran" href="jadwal.html">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span>Jadwal Pelajaran</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tugas" href="tugas.html">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+<span>Tugas</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="ujian" href="ujian.html" aria-current="page">
+<span class="material-symbols-outlined text-[20px]">school</span>
+<span>Ujian</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="kegiatan" href="kegiatan.html">
+<span class="material-symbols-outlined text-[20px]">event_upcoming</span>
+<span>Kegiatan</span>
+</a>
+<a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="profil" href="profil.html">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span>Profil</span>
+</a>
+</nav>
+</div>
+<div class="p-space-sm space-y-space-sm">
+<a class="flex items-center gap-3 px-space-md py-2 rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors" data-path="keluar" href="../../index.html?logout=1">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Logout</span>
+</a>
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">SMK Negeri Unggul</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold">XI RPL 1</span>
+</div>
+
+</div>
+</div>
+</aside>
+<div class="app-backdrop" data-app-backdrop aria-hidden="true"></div>
+<header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)] app-header">
+<button type="button" class="app-menu-toggle" data-menu-toggle aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="app-sidebar"><span class="material-symbols-outlined text-[23px]">menu</span></button><a class="app-mobile-brand" href="dashboard.html" aria-label="SchoolPlanner — Dashboard"><img src="../../assets/img/logo.svg" alt=""><span>SchoolPlanner</span></a>
+<div class="flex items-center gap-space-md flex-1 max-w-xl">
+<div class="flex items-center gap-space-sm app-profile">
+<img alt="Brand logo. - Primary color: #2563eb - Font: inter - Mode: light - Roundness: rounded-md" class="h-8 w-auto object-contain" src="../../assets/img/logo.svg"/>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-bold tracking-wide uppercase">Portal Siswa</span>
+</div>
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-space-md py-2 rounded-lg bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" placeholder="Cari jadwal, tugas, materi, kegiatan..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-space-lg">
+<div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+
+</div>
+<button class="relative p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-error ring-2 ring-surface-container-lowest">
+</span>
+</button>
+<div class="flex items-center gap-3 pl-space-sm">
+<div class="flex flex-col text-right">
+<span class="font-label-lg text-label-lg text-on-surface leading-tight">Ahmad Pratama</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none">XI RPL 1 • NISN: 0067829103</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+</div>
+</div>
+</div>
+</header>
+
+  <main class="w-full pt-16 bg-background min-h-screen app-main" id="main-content" tabindex="-1" style="width:calc(100% - 16rem);max-width:none;"><div class="w-full max-w-none px-4 sm:px-6 lg:px-8 py-6 space-y-6" style="width:100%;max-width:none;">
+<!-- Top Banner Alert -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-4 sm:p-5 shadow-sm">
+<div class="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-primary/5 pointer-events-none"></div>
+<div class="flex flex-col md:flex-row md:items-center justify-between relative z-10">
+<div class="flex items-start sm:items-center gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[22px]">campaign</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface">Pemberitahuan Resmi Asesmen</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold tracking-wide">
+                Semester Genap 
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              Informasi Resmi Ujian Semester & Ulangan Harian • Pastikan hadir 15 menit sebelum ujian dimulai dan membawa kartu peserta serta perlengkapan yang ditentukan.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0 pl-12 md:pl-0">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>Verifikasi Kartu: <strong>Valid (X RPL 1)</strong></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Page Title & Micro Context -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+<div>
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight">Ujian</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Lihat jadwal lengkap, tata tertib ruang, dan rincian asesmen kurikulum kamu.</p>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md self-start sm:self-auto bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">verified_user</span>
+<span>Akses Siswa: Terotentikasi NISN 0072918231</span>
+</div>
+</div>
+<!-- Empty State -->
+<div class="flex flex-col items-center py-12" id="siswaUjianEmpty">
+<span class="material-symbols-outlined text-[48px] text-outline mb-4">school</span>
+<h2 class="font-headline-sm text-headline-sm font-bold mb-2">Belum ada informasi ujian yang tersedia.</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm mb-4">Tidak ada informasi ujian yang tersedia untuk akun Anda. Informasi ujian akan muncul di sini setelah Admin atau Guru membuat dan memublikasikan jadwal ujian.</p>
+<a class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-all" href="dashboard.html">
+Lihat Dashboard
+</a>
+</div>
+<!-- Summary Cards (Ringkasan) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- Card 1: Ujian Terdekat -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between group">
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+<div>
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Ujian Terdekat</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold" id="siswaUjianTerdekatBadge">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+               -
+            </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1" id="siswaUjianTerdekatNama">Belum ada ujian terjadwal</h3>
+<p class="font-body-md text-body-md text-primary font-medium mb-3" id="siswaUjianTerdekatMapel">-</p>
+<div class="space-y-2 bg-surface-container-low p-3 rounded-lg">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-outline">event</span>
+<span class="font-medium text-on-surface" id="siswaUjianTerdekatTanggal">-</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span id="siswaUjianTerdekatWaktu">-</span>
+</span>
+<span class="flex items-center gap-1.5 text-on-surface font-medium">
+<span class="material-symbols-outlined text-[18px] text-outline">meeting_room</span>
+<span id="siswaUjianTerdekatRuang">-</span>
+</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-medium" id="siswaUjianTerdekatJenis">Kategori: -</span>
+<span class="text-primary font-semibold" id="siswaUjianTerdekatStatus">Status: -</span>
+</div>
+</div>
+<!-- Card 2: Jumlah Ujian -->
+<div class="rounded-xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Jumlah Ujian</span>
+<span class="p-1.5 rounded-lg bg-surface-container-low text-primary">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface leading-none" id="siswaUjianTotal">0</span>
+<span class="font-headline-sm text-headline-sm text-on-surface-variant">Ujian Terjadwal</span>
+</div>
+<p class="font-label-sm text-label-sm text-outline mt-1 mb-4">Periode Semester Genap 2024/2025</p>
+<div class="grid grid-cols-2 gap-2">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ulangan Harian</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface" id="siswaUjianJenisUlangan">0</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">PTS Genap</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface" id="siswaUjianJenisPts">0</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">PAS Genap</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface" id="siswaUjianJenisPas">0</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Praktik/Kejuruan</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface" id="siswaUjianJenisPraktik">0</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+<span>Semua terdaftar otomatis oleh Kurikulum</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Ujian Bulan Ini -->
+<div class="rounded-xl bg-surface-container-lowest p-5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Ujian Bulan Ini</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold" id="siswaUjianBulanLabel">-</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface leading-none" id="siswaUjianBulanIni">0</span>
+<span class="font-headline-sm text-headline-sm text-on-surface-variant">Asesmen Aktif</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-4">Persiapkan materi modul praktikum & latihan logika.</p>
+<div class="space-y-2">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Progres Pelaksanaan</span>
+<span class="font-bold text-on-surface" id="siswaUjianProgresText">0 dari 0 Selesai (0%)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" id="siswaUjianProgresBar" style="width: 0%"></div>
+</div>
+<div class="flex items-center justify-between pt-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span id="siswaUjianSelesai">0</span>&nbsp;Selesai
+</span>
+<span class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span id="siswaUjianBelum">0</span>&nbsp;Belum Dilaksanakan
+</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-low px-3 py-2 rounded-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Saran Belajar:</span>
+<span class="font-label-sm text-label-sm font-semibold text-primary" id="siswaUjianSaran">-</span>
+</div>
+</div>
+</div>
+<!-- Filter Section & Quick Pills -->
+<div class="rounded-xl bg-surface-container-lowest p-5 shadow-sm space-y-4 w-full" style="width:100%;max-width:none;">
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center gap-3">
+<!-- Search Input -->
+<div class="relative flex-1 min-w-0">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full h-10 pl-10 pr-4 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="searchInput" placeholder="Cari nama ujian, mata pelajaran, guru, atau ruang..." type="search"/>
+</div>
+<!-- Controls -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2 lg:w-auto">
+<!-- Jenis Ujian -->
+<div class="relative">
+<select class="w-full h-10 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md focus:outline-none focus:ring-2 focus:ring-primary appearance-none cursor-pointer" id="filterTypeSelect">
+<option value="ALL">Semua Jenis</option>
+<option value="Ulangan Harian">Ulangan Harian</option>
+<option value="PTS">PTS</option>
+<option value="PAS">PAS</option>
+<option value="Ujian Semester">Ujian Semester / Praktik</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Status -->
+<div class="relative">
+<select class="w-full h-10 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md focus:outline-none focus:ring-2 focus:ring-primary appearance-none cursor-pointer" id="filterStatusSelect">
+<option value="ALL">Semua Status</option>
+<option value="Terjadwal">Terjadwal</option>
+<option value="Berlangsung">Berlangsung</option>
+<option value="Selesai">Selesai</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Urutan -->
+<div class="relative">
+<select class="w-full h-10 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md focus:outline-none focus:ring-2 focus:ring-primary appearance-none cursor-pointer" id="sortOrderSelect">
+<option value="asc">Tanggal Terdekat</option>
+<option value="desc">Tanggal Terjauh</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Main Schedule Table Panel -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden flex flex-col w-full" style="width:100%;max-width:none;">
+<div class="px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-surface-container-lowest">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Jadwal Pelaksanaan Ujian Siswa</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Menampilkan jadwal resmi yang diverifikasi oleh Bagian Kurikulum & Guru Mata Pelajaran</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">event_available</span>
+<span id="resultCount">Menampilkan 0 Ujian</span>
+</span>
+</div>
+</div>
+<!-- Empty State for Exam Table -->
+<div class="p-8 text-center text-on-surface-variant hidden" id="noExamFound">
+<div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-[32px] text-outline">search_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Tidak ada ujian ditemukan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm mt-1 mb-4">
+            Tidak ada data ujian yang sesuai dengan kata kunci pencarian atau filter yang dipilih.
+          </p>
+<button class="px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold transition-colors" id="btnResetExamFilters" type="button">
+            Reset Filter
+          </button>
+</div>
+<!-- Table Container -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left min-w-[760px]" id="examTable">
+<thead class="bg-surface-container-low font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">
+<tr>
+<th class="py-3 px-4 w-12" scope="col">No.</th>
+<th class="py-3 px-4" scope="col">Ujian & Mata Pelajaran</th>
+<th class="py-3 px-4" scope="col">Jenis Ujian</th>
+<th class="py-3 px-4" scope="col">Tanggal</th>
+<th class="py-3 px-4" scope="col">Waktu</th>
+<th class="py-3 px-4" scope="col">Guru Pengajar</th>
+<th class="py-3 px-4" scope="col">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high text-on-surface font-body-sm text-body-sm" id="examTableBody">
+<!-- Rows rendered by siswa-ujian.js from /api/siswa/ujians -->
+</tbody>
+</table>
+</div>
+<!-- Table Footer Note -->
+<div class="px-5 py-3.5 bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">info</span>
+<span>Perubahan jadwal hanya dapat dilakukan oleh Panitia Asesmen dan Wali Kurikulum.</span>
+</div>
+<div class="flex items-center gap-1 text-outline">
+<span>Sinkronisasi Terakhir: Hari ini, 07:15 WIB</span>
+</div>
+</div>
+<!-- Student Exam Guidelines Card (Read-Only) -->
+<div class="rounded-xl bg-surface-container-lowest p-5 shadow-sm space-y-3">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-[22px]">policy</span>
+<h3 class="font-headline-sm text-headline-sm">Tata Tertib Peserta Ujian SMK Negeri Unggul</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+<div class="p-3 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">schedule</span>
+<div>
+<span class="font-label-md text-label-md font-semibold text-on-surface block">Kehadiran Tepat Waktu</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Siswa wajib hadir di ruang ujian selambat-lambatnya 15 menit sebelum bel masuk berbunyi.</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">badge</span>
+<div>
+<span class="font-label-md text-label-md font-semibold text-on-surface block">Kartu Ujian & Identitas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kartu Peserta Ujian wajib diletakkan di sudut kiri atas meja masing-masing peserta.</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">phonelink_erase</span>
+<div>
+<span class="font-label-md text-label-md font-semibold text-on-surface block">Integritas Akademik</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dilarang membawa alat komunikasi, catatan, atau perangkat pintar lain tanpa izin pengawas.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Detail Ujian Modal (Read-Only) -->
+<div aria-labelledby="modalExamTitle" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-on-surface/40 backdrop-blur-sm transition-opacity" id="examModal" role="dialog">
+<div class="relative w-full max-w-2xl bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden flex flex-col max-h-[921px]" onclick="event.stopPropagation()">
+<!-- Modal Header -->
+<div class="px-6 py-4.5 bg-surface-container-lowest flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">quiz</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface" id="modalExamTitle">Detail Informasi Ujian</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Portal Siswa • Data Resmi Terverifikasi</span>
+</div>
+</div>
+<button aria-label="Tutup modal" class="closeExamModal p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body Content (Scrollable) -->
+<div class="px-6 py-5 overflow-y-auto space-y-5">
+<!-- Primary Exam Header Block -->
+<div class="p-4 rounded-xl bg-surface-container-low space-y-2">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="px-2.5 py-0.5 rounded-md bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold" id="modalExamTypeBadge">
+              Ujian
+            </span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-medium" id="modalExamStatusBadge">
+              Akan Datang
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="modalSubjectCode">MP-RPL-03</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface" id="modalExamName">
+            -
+          </h2>
+<p class="font-body-md text-body-md text-primary font-medium" id="modalExamSubject">
+            -
+          </p>
+</div>
+<!-- Schedule & Location Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start gap-3">
+<div class="p-2 rounded-lg bg-surface-container-lowest text-primary">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold block">Tanggal Pelaksanaan</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface" id="modalExamDate">-</span>
+</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start gap-3">
+<div class="p-2 rounded-lg bg-surface-container-lowest text-primary">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold block">Waktu & Durasi</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface" id="modalExamTime">-</span>
+</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start gap-3">
+<div class="p-2 rounded-lg bg-surface-container-lowest text-primary">
+<span class="material-symbols-outlined text-[20px]">meeting_room</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold block">Ruang Ujian</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface" id="modalExamRoom">-</span>
+</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-low flex items-start gap-3">
+<div class="p-2 rounded-lg bg-surface-container-lowest text-primary">
+<span class="material-symbols-outlined text-[20px]">airline_seat_recline_normal</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold block">Nomor Kursi & Peserta</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface" id="modalExamSeat">Sesuai Kartu Peserta</span>
+</div>
+</div>
+</div>
+<!-- Additional Information Sections -->
+<div class="space-y-3">
+<h4 class="font-label-md text-label-md text-on-surface font-semibold uppercase tracking-wider">Informasi Penyelenggara & Soal</h4>
+<div class="p-3.5 rounded-xl bg-surface-container-low space-y-2 text-on-surface font-body-sm text-body-sm">
+<div class="flex flex-col sm:flex-row sm:justify-between py-1">
+<span class="text-on-surface-variant font-medium">Pengawas / Penyelenggara:</span>
+<span class="font-semibold text-on-surface" id="modalExamProctor">Ditentukan oleh Panitia Ujian Sekolah</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:justify-between py-1">
+<span class="text-on-surface-variant font-medium">Format Soal:</span>
+<span class="font-semibold text-on-surface" id="modalExamFormat">Pilihan Ganda & Analisis</span>
+</div>
+</div>
+</div>
+<!-- Student Instructions / Notes -->
+<div class="p-4 rounded-xl bg-surface-container-high/60 space-y-2">
+<div class="flex items-center gap-2 text-on-surface font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Ketentuan & Tata Tertib Siswa</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" id="modalExamNotes">
+            Patuhi seluruh tata tertib ujian sekolah.
+          </p>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="px-6 py-4 bg-surface-container-lowest flex items-center justify-between gap-3">
+<span class="font-label-sm text-label-sm text-outline hidden sm:inline-block">Status Akses: Read-Only (Portal Siswa)</span>
+<button class="closeExamModal w-full sm:w-auto px-5 py-2 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface font-label-md text-label-md font-semibold transition-colors" type="button">
+           Tutup
+         </button>
+</div>
+</div>
+<!-- Inline Script for Filtering, Pills Sync & Modal Interaction -->
+
+</div></main>
+  <div id="app-toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <script src="../../assets/js/pages/siswa-ujian.js"></script>
+  <script src="../../assets/js/app.js"></script>
+</body>
+</html>

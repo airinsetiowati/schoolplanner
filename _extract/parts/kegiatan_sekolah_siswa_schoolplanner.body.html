@@ -1,0 +1,786 @@
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm"><img alt="Brand logo. - Primary color: #2563eb
+- Font: inter
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XVsKpEIq-4A7XWtBmuNRewTYwloGpY0619tQrXYMWAJ4_puBtvaOKEJf5zXYVK3Lg46CXw0eV4xPRCulZPTUosyGyrBDCujKqwSzOAcpaEoQNvBCe4Daj9QkWtoCLrqqU1dgcqJw2Ch34g4iXBCF9HJ8oZiXblm__0NNJHhrq42X1qTUeEhCG3OxvNfyNL_qxCjTzaIG81biVy9fhcaAn4fr2MT8a1_UnWTLJAgPHarkFm3id0BGnRmCs"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight">SchoolPlanner</span><span class="font-label-sm text-label-sm text-primary">SMK Negeri Unggul</span></div></div><div class="px-space-lg pt-space-md pb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Menu Siswa</span></div><nav class="flex flex-col gap-space-xs px-space-sm" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm shadow-[0_1px_3px_rgba(15,23,42,0.05)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-label-lg text-label-lg">Dashboard</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="jadwal-pelajaran" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span class="font-label-lg text-label-lg">Jadwal Pelajaran</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="tugas" href="#"><span class="material-symbols-outlined text-[20px]">assignment</span><span class="font-label-lg text-label-lg">Tugas</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="ujian" href="#"><span class="material-symbols-outlined text-[20px]">quiz</span><span class="font-label-lg text-label-lg">Ujian</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-headline-sm shadow-[0_1px_3px_rgba(15,23,42,0.05)]" data-path="kegiatan" href="#"><span class="material-symbols-outlined text-[20px]">event_available</span><span class="font-label-lg text-label-lg">Kegiatan</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="profil" href="#"><span class="material-symbols-outlined text-[20px]">person</span><span class="font-label-lg text-label-lg">Profil</span></a></nav></div><div class="p-space-md flex flex-col gap-space-sm"><div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-space-xs"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">school</span><span class="font-label-sm text-label-sm text-on-surface font-semibold">SMK Negeri Unggul</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">T.A. 2024/2025 Genap</span></div><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors" data-path="login" href="#"><span class="material-symbols-outlined text-[20px]">logout</span><span class="font-label-lg text-label-lg">Keluar</span></a></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs"><span class="font-label-sm text-label-sm px-space-sm py-space-xs bg-surface-container-high text-on-surface rounded-full font-semibold">Portal Siswa</span></div><div class="relative w-80 lg:w-96"><span class="material-symbols-outlined absolute left-space-sm top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span><input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="Cari jadwal, tugas, kegiatan..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden lg:flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs rounded-full"><span class="material-symbols-outlined text-secondary text-[16px]">schedule</span><span class="font-label-sm text-label-sm text-on-surface-variant">Senin, 10 Maret 2025 • TA 2024/2025 Genap</span></div><button class="relative p-space-sm rounded-lg hover:bg-surface-container transition-colors text-on-surface-variant"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold">Dimas Pratama</span><span class="font-label-sm text-label-sm text-on-surface-variant">NISN: 0072918231 • X RPL 1</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-margin py-space-lg flex flex-col gap-space-lg max-w-[1600px] w-full mx-auto">
+<!-- Header Halaman & Breadcrumb -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<!-- Breadcrumb -->
+<nav class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="hover:text-primary transition-colors cursor-pointer">Beranda</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="hover:text-primary transition-colors cursor-pointer">Informasi Sekolah</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="text-on-surface font-semibold">Kegiatan Sekolah</span>
+</nav>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight">Kegiatan Sekolah</h1>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Portal Siswa • Hak Akses Tinjauan (Read-Only)</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Lihat informasi agenda resmi, kompetisi, dan kegiatan yang berlangsung di SMK Negeri Unggul.</p>
+</div>
+<!-- Quick Calendar Indicator Card -->
+<div class="flex items-center gap-space-md p-space-sm pl-space-md rounded-xl bg-surface-container-lowest shadow-sm self-start lg:self-auto">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">event_note</span>
+</div>
+<div class="flex flex-col pr-space-md">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Semester Aktif</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Genap 2024 / 2025</span>
+</div>
+</div>
+</div>
+<!-- Ringkasan / Overview Singkat (3 Mini Stats Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Total Kegiatan -->
+<div class="relative overflow-hidden p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-1 z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Total Agenda Semester Ini</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface font-bold">8</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Kegiatan</span>
+</div>
+<span class="font-body-sm text-body-sm text-primary flex items-center gap-1 pt-1">
+<span class="material-symbols-outlined text-[14px]">checklist</span> Terjadwal resmi
+          </span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[30px]">event_available</span>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 rounded-full bg-primary/5 pointer-events-none"></div>
+</div>
+<!-- Kegiatan Akan Datang -->
+<div class="relative overflow-hidden p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-1 z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Kegiatan Akan Datang</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface font-bold">5</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Kegiatan</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-1 pt-1">
+<span class="material-symbols-outlined text-[14px]">upcoming</span> Periode Maret - Mei 2025
+          </span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[30px]">schedule_send</span>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 rounded-full bg-secondary/5 pointer-events-none"></div>
+</div>
+<!-- Sedang Berlangsung Hari Ini -->
+<div class="relative overflow-hidden p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between group hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-1 z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Berlangsung Hari Ini</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-tertiary font-bold">1</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Sedang Aktif</span>
+</div>
+<span class="font-body-sm text-body-sm text-tertiary flex items-center gap-1 pt-1 font-medium">
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span> Expo & Bazar Karya Siswa
+          </span>
+</div>
+<div class="w-14 h-14 rounded-xl bg-surface-container-low flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[30px]">bolt</span>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 rounded-full bg-tertiary/5 pointer-events-none"></div>
+</div>
+</div>
+<!-- Filter & Bar Pencarian Interaktif -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col lg:flex-row gap-space-sm items-stretch lg:items-center justify-between">
+<!-- Search Input -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full h-11 pl-11 pr-space-md rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest transition-all" id="searchInput" placeholder="Cari nama kegiatan atau lokasi..." type="text"/>
+</div>
+<!-- Dropdown Filters Group -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Filter Bulan -->
+<div class="relative min-w-[140px] flex-1 sm:flex-initial">
+<select class="w-full h-11 pl-space-md pr-8 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface appearance-none focus:outline-none cursor-pointer" id="monthFilter">
+<option value="all">Semua Bulan</option>
+<option value="maret">Maret 2025</option>
+<option value="april">April 2025</option>
+<option value="mei">Mei 2025</option>
+<option value="juni">Juni 2025</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-sm top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Filter Jenis -->
+<div class="relative min-w-[170px] flex-1 sm:flex-initial">
+<select class="w-full h-11 pl-space-md pr-8 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface appearance-none focus:outline-none cursor-pointer" id="typeFilter">
+<option value="all">Semua Jenis Kegiatan</option>
+<option value="workshop">Workshop & Industri</option>
+<option value="kompetisi">Lomba & Kompetisi</option>
+<option value="akademik">Akademik & Seminar</option>
+<option value="ekstrakurikuler">Ekstrakurikuler & Seni</option>
+<option value="upacara">Upacara & Hari Besar</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-sm top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Filter Status -->
+<div class="relative min-w-[150px] flex-1 sm:flex-initial">
+<select class="w-full h-11 pl-space-md pr-8 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface appearance-none focus:outline-none cursor-pointer" id="statusFilter">
+<option value="all">Semua Status</option>
+<option value="ongoing">Sedang Berlangsung</option>
+<option value="upcoming">Akan Datang</option>
+<option value="completed">Selesai</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-sm top-1/2 -translate-y-1/2 text-outline text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Reset Button -->
+<button class="h-11 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-md text-label-md flex items-center justify-center gap-1 transition-colors" id="btnResetFilter" title="Reset Semua Filter">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset</span>
+</button>
+</div>
+</div>
+<!-- Active Filter Status Indicator & Count -->
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm px-space-xs">
+<div class="flex items-center gap-2">
+<span>Menampilkan <strong class="text-on-surface" id="itemCountDisplay">6</strong> agenda kegiatan</span>
+<span class="hidden sm:inline">•</span>
+<span class="hidden sm:inline text-outline">Pembaruan berkala dari Kesiswaan</span>
+</div>
+<div class="flex items-center gap-space-xs text-outline">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>Klik kartu untuk rincian pelaksanaan</span>
+</div>
+</div>
+<!-- Grid Daftar Kegiatan (3 Kolom Responsive) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter" id="eventsGrid">
+<!-- Card 1: Sedang Berlangsung (Bazar Expo) -->
+<div class="event-card flex flex-col justify-between rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden cursor-pointer group" data-id="1" data-location="Lapangan Indoor & Plaza SMKN Unggul" data-month="maret" data-status="ongoing" data-title="Bazar Kewirausahaan & Expo Karya Siswa 2025" data-type="ekstrakurikuler" onclick="openEventModal(1)" style="">
+<div class="p-space-lg flex flex-col gap-space-sm">
+<!-- Top Badges -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-secondary">
+              Ekstrakurikuler & Seni
+            </span>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-surface-container-high text-tertiary font-label-sm text-label-sm font-bold">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+              Sedang Berlangsung
+            </span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+            Bazar Kewirausahaan & Expo Karya Siswa 2025
+          </h3>
+<!-- Metadata List -->
+<div class="flex flex-col gap-1.5 pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>10 - 12 Maret 2025</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>08.00 - 15.30 WIB</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Lapangan Indoor & Plaza Utama</span>
+</div>
+</div>
+<!-- Short Description -->
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 pt-1">
+            Pameran produk kewirausahaan siswa seluruh jurusan, demo project software, dan pentas apresiasi minat bakat siswa SMK Negeri Unggul.
+          </p>
+</div>
+<!-- Card Footer -->
+<div class="px-space-lg py-space-sm bg-surface-container-low flex items-center justify-between group-hover:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Penyelenggara: Pokja PKK & OSIS</span>
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-0.5 transition-transform" type="button">
+            Lihat Detail
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Akan Datang (Workshop AI) -->
+<div class="event-card flex flex-col justify-between rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden cursor-pointer group" data-id="2" data-location="Lab Software Engineering (Gedung B Lt. 3)" data-month="maret" data-status="upcoming" data-title="Workshop AI & Mobile Development 2025" data-type="workshop" onclick="openEventModal(2)" style="">
+<div class="p-space-lg flex flex-col gap-space-sm">
+<!-- Top Badges -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-primary">
+              Workshop Industri
+            </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold">
+              Akan Datang
+            </span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+            Workshop AI & Mobile Development 2025
+          </h3>
+<!-- Metadata List -->
+<div class="flex flex-col gap-1.5 pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>18 Maret 2025</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>08.30 - 15.00 WIB</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Lab Software Engineering (Gedung B Lt. 3)</span>
+</div>
+</div>
+<!-- Short Description -->
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 pt-1">
+            Pelatihan mendalam implementasi Generative AI dalam ekosistem aplikasi Flutter bersama praktisi industri dari Google Developer Expert Indonesia.
+          </p>
+</div>
+<!-- Card Footer -->
+<div class="px-space-lg py-space-sm bg-surface-container-low flex items-center justify-between group-hover:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Narasumber: PT Solusi Cloud</span>
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-0.5 transition-transform" type="button">
+            Lihat Detail
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Akan Datang (LKS Kota) -->
+<div class="event-card flex flex-col justify-between rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden cursor-pointer group" data-id="3" data-location="Pusat Sumber Belajar SMKN Unggul" data-month="maret" data-status="upcoming" data-title="Lomba Keterampilan Siswa (LKS) Tingkat Kota 2025" data-type="kompetisi" onclick="openEventModal(3)" style="">
+<div class="p-space-lg flex flex-col gap-space-sm">
+<!-- Top Badges -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-secondary">
+              Lomba & Kompetisi
+            </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold">
+              Akan Datang
+            </span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+            Lomba Keterampilan Siswa (LKS) Tingkat Kota 2025
+          </h3>
+<!-- Metadata List -->
+<div class="flex flex-col gap-1.5 pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>25 - 27 Maret 2025</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>08.00 - 16.00 WIB</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Pusat Sumber Belajar & Aula Kampus Barat</span>
+</div>
+</div>
+<!-- Short Description -->
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 pt-1">
+            Penyelenggaraan seleksi LKS SMK tingkat kota bidang Web Technologies, IT Software Solutions, Cyber Security, dan Graphic Design Technology.
+          </p>
+</div>
+<!-- Card Footer -->
+<div class="px-space-lg py-space-sm bg-surface-container-low flex items-center justify-between group-hover:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Penyelenggara: Dinas Pendidikan</span>
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-0.5 transition-transform" type="button">
+            Lihat Detail
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Akan Datang (Kunjungan Industri) -->
+<div class="event-card flex flex-col justify-between rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden cursor-pointer group" data-id="4" data-location="Kantor Pusat PT Digital Solusindo & Data Center" data-month="april" data-status="upcoming" data-title="Kunjungan Industri PT Digital Solusindo Nusantara" data-type="workshop" onclick="openEventModal(4)" style="">
+<div class="p-space-lg flex flex-col gap-space-sm">
+<!-- Top Badges -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-primary">
+              Kunjungan Industri
+            </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold">
+              Akan Datang
+            </span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+            Kunjungan Industri PT Digital Solusindo Nusantara
+          </h3>
+<!-- Metadata List -->
+<div class="flex flex-col gap-1.5 pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>17 April 2025</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>07.00 - 16.00 WIB</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Kawasan Industri Cyber Park, Jakarta</span>
+</div>
+</div>
+<!-- Short Description -->
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 pt-1">
+            Program pengenalan budaya kerja korporasi IT, arsitektur server tingkat enterprise, dan interaksi langsung bersama engineer profesional.
+          </p>
+</div>
+<!-- Card Footer -->
+<div class="px-space-lg py-space-sm bg-surface-container-low flex items-center justify-between group-hover:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Penyelenggara: BKK Hubin SMKN</span>
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-0.5 transition-transform" type="button">
+            Lihat Detail
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 5: Akan Datang (Hardiknas) -->
+<div class="event-card flex flex-col justify-between rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden cursor-pointer group" data-id="5" data-location="Lapangan Utama Upacara SMKN Unggul" data-month="mei" data-status="upcoming" data-title="Upacara Peringatan Hari Pendidikan Nasional" data-type="upacara" onclick="openEventModal(5)" style="">
+<div class="p-space-lg flex flex-col gap-space-sm">
+<!-- Top Badges -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-tertiary">
+              Upacara & Hari Besar
+            </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold">
+              Akan Datang
+            </span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+            Upacara Peringatan Hari Pendidikan Nasional
+          </h3>
+<!-- Metadata List -->
+<div class="flex flex-col gap-1.5 pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>02 Mei 2025</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>06.45 - 08.45 WIB</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Lapangan Utama Upacara</span>
+</div>
+</div>
+<!-- Short Description -->
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 pt-1">
+            Upacara bendera serentak mengenakan pakaian adat nusantara serta penyerahan apresiasi penghargaan bagi guru dan siswa berprestasi.
+          </p>
+</div>
+<!-- Card Footer -->
+<div class="px-space-lg py-space-sm bg-surface-container-low flex items-center justify-between group-hover:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Penyelenggara: Kesiswaan & Paskibra</span>
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-0.5 transition-transform" type="button">
+            Lihat Detail
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 6: Selesai (Seminar Literasi Digital) -->
+<div class="event-card flex flex-col justify-between rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden cursor-pointer group" data-id="6" data-location="Aula Graha Wiyata SMKN Unggul" data-month="maret" data-status="completed" data-title="Seminar Kebangsaan & Etika Digital Siswa" data-type="akademik" onclick="openEventModal(6)" style="">
+<div class="p-space-lg flex flex-col gap-space-sm">
+<!-- Top Badges -->
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-outline">
+              Akademik & Seminar
+            </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+              Selesai
+            </span>
+</div>
+<!-- Title -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+            Seminar Kebangsaan & Etika Digital Siswa
+          </h3>
+<!-- Metadata List -->
+<div class="flex flex-col gap-1.5 pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span>03 Maret 2025</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+<span>09.00 - 12.00 WIB</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span class="truncate">Aula Graha Wiyata</span>
+</div>
+</div>
+<!-- Short Description -->
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 pt-1">
+            Edukasi literasi digital, pencegahan cyberbullying, dan kesadaran hukum penggunaan media sosial bagi generasi muda SMK.
+          </p>
+</div>
+<!-- Card Footer -->
+<div class="px-space-lg py-space-sm bg-surface-container-low flex items-center justify-between group-hover:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Penyelenggara: Tim BK & Kesiswaan</span>
+<button class="inline-flex items-center gap-1 font-label-md text-label-md text-on-surface-variant font-semibold group-hover:translate-x-0.5 transition-transform" type="button">
+            Lihat Arsip
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty State (Hidden by default, shown when filters yield 0 results) -->
+<div class="hidden flex flex-col items-center justify-center p-space-xl rounded-xl bg-surface-container-lowest text-center" id="noResultsState">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-outline mb-space-sm">
+<span class="material-symbols-outlined text-[36px]">event_busy</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Tidak Ada Kegiatan yang Sesuai</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-1 mb-space-md">
+        Kriteria pencarian atau filter yang Anda terapkan tidak menghasilkan agenda kegiatan apapun.
+      </p>
+<button class="h-10 px-space-md rounded-lg bg-primary text-on-primary font-label-md text-label-md flex items-center gap-2 hover:bg-primary/90 transition-colors" onclick="resetAllFilters()">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+        Kembalikan Semua Filter
+      </button>
+</div>
+<!-- Visual Informative Banner / School Notice -->
+<div class="rounded-xl bg-surface-container-low p-space-md lg:p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]">notifications_active</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Kebijakan Kehadiran Kegiatan</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Siswa diwajibkan selalu mengenakan seragam harian resmi / wearpack sesuai ketentuan tiap kegiatan dan hadir 15 menit sebelum agenda dimulai.</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-primary font-label-md text-label-md flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Terverifikasi Kurikulum & Kesiswaan</span>
+</div>
+</div>
+</div>
+<!-- MODAL DETAIL KEGIATAN (Interactive Dialog) -->
+<div class="fixed inset-0 z-50 hidden flex items-center justify-center p-space-md bg-inverse-surface/40 backdrop-blur-sm transition-opacity duration-200" id="eventDetailModal">
+<div class="bg-surface-container-lowest rounded-xl max-w-2xl w-full max-h-[921px] flex flex-col shadow-xl overflow-hidden animate-in fade-in zoom-in-95 duration-150" onclick="event.stopPropagation()">
+<!-- Modal Header -->
+<div class="p-space-lg flex items-start justify-between gap-space-md bg-surface-container-lowest">
+<div class="flex flex-col gap-1.5 flex-1 pr-2">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm font-semibold text-primary" id="modalTypeBadge">
+              Workshop Industri
+            </span>
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold" id="modalStatusBadge">
+              Akan Datang
+            </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight" id="modalTitle">
+            Judul Kegiatan Sekolah
+          </h2>
+</div>
+<button class="w-9 h-9 rounded-lg flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors" onclick="closeEventModal()" title="Tutup Modal" type="button">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+<!-- Modal Body (Scrollable) -->
+<div class="p-space-lg pt-0 overflow-y-auto flex flex-col gap-space-lg">
+<!-- Spesifikasi Jadwal & Tempat Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm p-space-md rounded-xl bg-surface-container-low">
+<!-- Tanggal -->
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tanggal Pelaksanaan</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="modalDate">Senin, 10 Maret 2025</span>
+</div>
+</div>
+<!-- Waktu -->
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Waktu Kegiatan</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="modalTime">08.00 - 15.30 WIB</span>
+</div>
+</div>
+<!-- Lokasi -->
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">pin_drop</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lokasi / Tempat</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="modalLocation">Aula Utama SMKN Unggul</span>
+</div>
+</div>
+<!-- Sasaran Peserta -->
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-tertiary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">groups</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sasaran Peserta</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="modalAudience">Seluruh Siswa Jurusan RPL</span>
+</div>
+</div>
+</div>
+<!-- Penyelenggara Metadata -->
+<div class="flex items-center gap-space-sm px-space-xs">
+<span class="material-symbols-outlined text-[20px] text-outline">apartment</span>
+<span class="font-body-md text-body-md text-on-surface-variant">
+            Penyelenggara / Penanggung Jawab: <strong class="text-on-surface" id="modalOrganizer">Kesiswaan & OSIS</strong>
+</span>
+</div>
+<!-- Deskripsi Lengkap -->
+<div class="flex flex-col gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Deskripsi & Agenda Acara</h4>
+<div class="font-body-md text-body-md text-on-surface-variant leading-relaxed flex flex-col gap-3" id="modalDescription">
+<!-- Dynamic Paragraphs -->
+</div>
+</div>
+<!-- Ketentuan Pakaian & Syarat Tambahan -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[18px]">checkroom</span>
+<span>Ketentuan Seragam & Kehadiran:</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="modalDresscode">
+            Seragam Kejuruan Lengkap / Wearpack resmi sekolah. Membawa ID card siswa dan perlengkapan laptop bagi peserta workshop.
+          </p>
+</div>
+<!-- Notice Banner -->
+<div class="p-space-sm rounded-lg bg-surface-container-high flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">info</span>
+<span>Pemberitahuan: Seluruh jadwal kegiatan dikelola dan diperbarui langsung oleh Panitia & Admin Sekolah. Siswa diharapkan hadir tepat waktu di lokasi yang tertera.</span>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="p-space-md px-space-lg bg-surface-container-low flex items-center justify-end">
+<button class="h-10 px-space-lg rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary/90 transition-colors" onclick="closeEventModal()" type="button">
+          Tutup
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Client-side Script -->
+<script>
+  // Data Master Detail Kegiatan
+  const eventDetailsData = {
+    1: {
+      title: "Bazar Kewirausahaan & Expo Karya Siswa 2025",
+      type: "Ekstrakurikuler & Seni",
+      typeClass: "bg-surface-container text-secondary",
+      status: "Sedang Berlangsung",
+      statusClass: "bg-surface-container-high text-tertiary",
+      date: "Senin - Rabu, 10 - 12 Maret 2025",
+      time: "08.00 - 15.30 WIB",
+      location: "Lapangan Indoor & Plaza Utama SMKN Unggul",
+      audience: "Seluruh Siswa, Dewan Guru & Tamu Undangan",
+      organizer: "Pokja PKK Kewirausahaan, OSIS & Ekstrakurikuler",
+      description: `
+        <p>Bazar Kewirausahaan & Expo Karya Siswa merupakan agenda tahunan sekolah yang menampilkan inovasi produk dari mata pelajaran Produk Kreatif dan Kewirausahaan (PKK) serta karya digital dari masing-masing konsentrasi keahlian.</p>
+        <p>Pengunjung dapat menyaksikan demo live project perangkat lunak dari RPL, instalasi jaringan komputer dari TKJ, serta instalasi robotika dan IoT. Acara ini juga dimeriahkan dengan panggung pentas seni minat bakat siswa dan bazar kuliner binaan siswa kelas XI.</p>
+      `,
+      dresscode: "Seragam batik sekolah untuk peserta bazar harian, pakaian olahraga/seni khusus pengisi panggung apresiasi."
+    },
+    2: {
+      title: "Workshop AI & Mobile Development 2025",
+      type: "Workshop Industri",
+      typeClass: "bg-surface-container text-primary",
+      status: "Akan Datang",
+      statusClass: "bg-primary-container text-on-primary-container",
+      date: "Selasa, 18 Maret 2025",
+      time: "08.30 - 15.00 WIB",
+      location: "Lab Software Engineering (Gedung B Lt. 3)",
+      audience: "Siswa Jurusan Rekayasa Perangkat Lunak (Kelas X & XI)",
+      organizer: "Kompetensi Keahlian RPL bekerjasama dengan PT Solusi Cloud Indonesia",
+      description: `
+        <p>Workshop intensif yang dirancang untuk memperluas wawasan kejuruan siswa di bidang kecerdasan buatan dan mobile application stack terkini. Siswa akan mempelajari integrasi API Large Language Model (LLM) ke dalam aplikasi Flutter dan Node.js.</p>
+        <p>Agenda utama meliputi sesi presentasi industri, live coding implementasi backend microservice, serta review portofolio GitHub siswa oleh tim Lead Software Architect dari industri mitra.</p>
+      `,
+      dresscode: "Wearpack Jurusan RPL rapi lengkap, membawa laptop pribadi dengan charger dan software editor VS Code yang telah terinstal."
+    },
+    3: {
+      title: "Lomba Keterampilan Siswa (LKS) Tingkat Kota 2025",
+      type: "Lomba & Kompetisi",
+      typeClass: "bg-surface-container text-secondary",
+      status: "Akan Datang",
+      statusClass: "bg-primary-container text-on-primary-container",
+      date: "Selasa - Kamis, 25 - 27 Maret 2025",
+      time: "08.00 - 16.00 WIB",
+      location: "Pusat Sumber Belajar & Aula Kampus Barat SMKN Unggul",
+      audience: "Kontingen Perwakilan Siswa Terpilih & Tim Pendamping",
+      organizer: "Musyawarah Kerja Kepala Sekolah (MKKS) & Dinas Pendidikan Wilayah",
+      description: `
+        <p>Kompetisi bergengsi tahunan antar-SMK se-kota madya untuk menjaring bakat terbaik menuju seleksi tingkat provinsi. SMKN Unggul ditunjuk sebagai tuan rumah untuk bidang IT Network System, Web Technologies, dan Cyber Security.</p>
+        <p>Seluruh kontingen siswa perwakilan sekolah yang telah terdaftar wajib mengikuti sesi briefing teknis dan uji coba perangkat pada H-1 pelaksanaan lomba.</p>
+      `,
+      dresscode: "Seragam identitas resmi kontingen lomba SMKN Unggul, kartu peserta LKS wajib digantungkan selama berada di arena uji."
+    },
+    4: {
+      title: "Kunjungan Industri PT Digital Solusindo Nusantara",
+      type: "Kunjungan Industri",
+      typeClass: "bg-surface-container text-primary",
+      status: "Akan Datang",
+      statusClass: "bg-primary-container text-on-primary-container",
+      date: "Kamis, 17 April 2025",
+      time: "07.00 - 16.00 WIB (Kumpul di Lapangan Pukul 06.30 WIB)",
+      location: "Kawasan Industri Cyber Park Kavling 4, Jakarta",
+      audience: "Seluruh Siswa Kelas X Semua Konsentrasi Keahlian",
+      organizer: "Bursa Kerja Khusus (BKK) & Hubungan Industri SMKN Unggul",
+      description: `
+        <p>Kunjungan industri bertujuan memberikan gambaran riil lingkungan kerja korporasi teknologi skala internasional. Siswa akan diajak mengunjungi server farm enterprise, pusat operasional keamanan siber, dan ruang kolaborasi tim pengembangan sistem agile.</p>
+        <p>Keberangkatan menggunakan armada bus resmi sekolah secara terkoordinir dengan pendampingan wali kelas dan guru kejuruan.</p>
+      `,
+      dresscode: "Seragam seremonial putih abu-abu lengkap dengan dasi, sepatu hitam standar sekolah, membawa buku jurnal catatan kunjungan industri."
+    },
+    5: {
+      title: "Upacara Peringatan Hari Pendidikan Nasional",
+      type: "Upacara & Hari Besar",
+      typeClass: "bg-surface-container text-tertiary",
+      status: "Akan Datang",
+      statusClass: "bg-primary-container text-on-primary-container",
+      date: "Jumat, 02 Mei 2025",
+      time: "06.45 - 08.45 WIB",
+      location: "Lapangan Utama Upacara SMKN Unggul",
+      audience: "Seluruh Siswa, Guru, Tenaga Kependidikan & Komite Sekolah",
+      organizer: "Wakil Kepala Sekolah Bidang Kesiswaan & Pasukan Pengibar Bendera (Paskibra)",
+      description: `
+        <p>Upacara peringatan Hari Pendidikan Nasional tahun 2025 mengusung tema penguatan pendidikan vokasi dan profil pelajar Pancasila. Acara diawali dengan apel khidmat peringatan Hardiknas dan pengibaran bendera merah putih oleh pasukan gabungan Paskibra sekolah.</p>
+        <p>Setelah prosesi upacara, akan dilangsungkan seremoni penganugerahan piagam penghargaan bagi siswa berprestasi di tingkat regional maupun nasional.</p>
+      `,
+      dresscode: "Pakaian Adat Tradisional Nusantara sopan atau seragam batik formal sekolah sesuai pembagian kelas oleh wali kelas masing-masing."
+    },
+    6: {
+      title: "Seminar Kebangsaan & Etika Digital Siswa",
+      type: "Akademik & Seminar",
+      typeClass: "bg-surface-container text-outline",
+      status: "Selesai",
+      statusClass: "bg-surface-container-high text-on-surface-variant",
+      date: "Senin, 03 Maret 2025",
+      time: "09.00 - 12.00 WIB",
+      location: "Aula Graha Wiyata SMKN Unggul",
+      audience: "Siswa Kelas X & Pengurus OSIS / MPK",
+      organizer: "Bimbingan Konseling (BK) SMKN Unggul bekerjasama dengan Kepolisian Resor",
+      description: `
+        <p>Sosialisasi dan edukasi hukum terkait Undang-Undang ITE, pencegahan perundungan siber (cyberbullying), serta pedoman bermedia sosial yang santun dan produktif bagi pelajar vokasi.</p>
+        <p>Kegiatan ini telah selesai terlaksana dengan dokumentasi materi serta e-sertifikat yang telah diarsipkan ke dalam basis data akademik kesiswaan.</p>
+      `,
+      dresscode: "Seragam putih abu-abu lengkap hari Senin."
+    }
+  };
+
+  // DOM Elements
+  const searchInput = document.getElementById('searchInput');
+  const monthFilter = document.getElementById('monthFilter');
+  const typeFilter = document.getElementById('typeFilter');
+  const statusFilter = document.getElementById('statusFilter');
+  const btnReset = document.getElementById('btnResetFilter');
+  const eventsGrid = document.getElementById('eventsGrid');
+  const noResultsState = document.getElementById('noResultsState');
+  const itemCountDisplay = document.getElementById('itemCountDisplay');
+  const modal = document.getElementById('eventDetailModal');
+
+  // Filter Handler
+  function filterEvents() {
+    const searchTerm = (searchInput.value || '').toLowerCase().trim();
+    const selectedMonth = monthFilter.value;
+    const selectedType = typeFilter.value;
+    const selectedStatus = statusFilter.value;
+
+    const cards = document.querySelectorAll('.event-card');
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const title = card.getAttribute('data-title').toLowerCase();
+      const location = card.getAttribute('data-location').toLowerCase();
+      const cardMonth = card.getAttribute('data-month');
+      const cardType = card.getAttribute('data-type');
+      const cardStatus = card.getAttribute('data-status');
+
+      const matchSearch = !searchTerm || title.includes(searchTerm) || location.includes(searchTerm);
+      const matchMonth = selectedMonth === 'all' || cardMonth === selectedMonth;
+      const matchType = selectedType === 'all' || cardType === selectedType;
+      const matchStatus = selectedStatus === 'all' || cardStatus === selectedStatus;
+
+      if (matchSearch && matchMonth && matchType && matchStatus) {
+        card.classList.remove('hidden');
+        card.classList.add('flex');
+        visibleCount++;
+      } else {
+        card.classList.remove('flex');
+        card.classList.add('hidden');
+      }
+    });
+
+    itemCountDisplay.textContent = visibleCount;
+
+    if (visibleCount === 0) {
+      eventsGrid.classList.add('hidden');
+      noResultsState.classList.remove('hidden');
+    } else {
+      eventsGrid.classList.remove('hidden');
+      noResultsState.classList.add('hidden');
+    }
+  }
+
+  // Reset Function
+  function resetAllFilters() {
+    searchInput.value = '';
+    monthFilter.value = 'all';
+    typeFilter.value = 'all';
+    statusFilter.value = 'all';
+    filterEvents();
+  }
+
+  // Event Listeners for Filters
+  searchInput.addEventListener('input', filterEvents);
+  monthFilter.addEventListener('change', filterEvents);
+  typeFilter.addEventListener('change', filterEvents);
+  statusFilter.addEventListener('change', filterEvents);
+  btnReset.addEventListener('click', resetAllFilters);
+
+  // Modal Functions
+  function openEventModal(eventId) {
+    const data = eventDetailsData[eventId];
+    if (!data) return;
+
+    document.getElementById('modalTitle').textContent = data.title;
+    document.getElementById('modalDate').textContent = data.date;
+    document.getElementById('modalTime').textContent = data.time;
+    document.getElementById('modalLocation').textContent = data.location;
+    document.getElementById('modalAudience').textContent = data.audience;
+    document.getElementById('modalOrganizer').textContent = data.organizer;
+    document.getElementById('modalDescription').innerHTML = data.description;
+    document.getElementById('modalDresscode').textContent = data.dresscode;
+
+    const typeBadge = document.getElementById('modalTypeBadge');
+    typeBadge.className = `px-space-sm py-0.5 rounded-full font-label-sm text-label-sm font-semibold ${data.typeClass}`;
+    typeBadge.textContent = data.type;
+
+    const statusBadge = document.getElementById('modalStatusBadge');
+    statusBadge.className = `px-space-sm py-0.5 rounded-full font-label-sm text-label-sm font-semibold ${data.statusClass}`;
+    statusBadge.textContent = data.status;
+
+    modal.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeEventModal() {
+    modal.classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+
+  // Close modal when clicking backdrop
+  modal.addEventListener('click', function(e) {
+    if (e.target === modal) {
+      closeEventModal();
+    }
+  });
+
+  // Close modal on Escape key
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+      closeEventModal();
+    }
+  });
+</script></main></div>

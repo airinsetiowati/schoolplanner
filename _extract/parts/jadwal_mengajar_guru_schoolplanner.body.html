@@ -1,0 +1,939 @@
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-gutter flex items-center gap-space-sm bg-surface-container-lowest"><img alt="Brand logo. - Primary color: #2563eb
+- Font: inter
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XVsKpEIq-4A7XWtBmuNRewTYwloGpY0619tQrXYMWAJ4_puBtvaOKEJf5zXYVK3Lg46CXw0eV4xPRCulZPTUosyGyrBDCujKqwSzOAcpaEoQNvBCe4Daj9QkWtoCLrqqU1dgcqJw2Ch34g4iXBCF9HJ8oZiXblm__0NNJHhrq42X1qTUeEhCG3OxvNfyNL_qxCjTzaIG81biVy9fhcaAn4fr2MT8a1_UnWTLJAgPHarkFm3id0BGnRmCs"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface">SchoolPlanner</span><span class="px-1.5 py-0.5 rounded text-[10px] font-label-sm tracking-wider uppercase bg-primary-fixed text-on-primary-fixed font-bold">GURU</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">SMK Portal Akademik</span></div></div><div class="px-gutter pt-space-lg"><div class="px-3 pb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Menu Utama</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-label-lg shadow-sm"><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span>Dashboard</a><a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors bg-primary-container text-on-primary-container font-label-lg shadow-sm" data-path="jadwal-mengajar" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span>Jadwal Mengajar</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tugas" href="#"><span class="material-symbols-outlined text-[20px]">assignment</span>Tugas</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="ulangan-harian" href="#"><span class="material-symbols-outlined text-[20px]">fact_check</span>Ulangan Harian</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="kegiatan" href="#"><span class="material-symbols-outlined text-[20px]">event_note</span>Kegiatan</a></nav></div></div><div class="px-gutter pb-space-lg"><div class="px-3 pb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Pengaturan</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-label-lg shadow-sm"><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="profil" href="#"><span class="material-symbols-outlined text-[20px]">person</span>Profil</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors font-label-lg text-label-lg" data-path="keluar" href="#"><span class="material-symbols-outlined text-[20px]">logout</span>Keluar</a></nav></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-gutter"><div class="h-full w-full flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md flex-1 max-w-lg"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span><input class="w-full h-10 pl-10 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="Cari jadwal, kelas, mapel..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-[16px] text-primary">calendar_month</span><span>Senin, 10 Maret 2025 • TA 2024/2025 Genap</span></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-4 h-4 bg-error text-on-error rounded-full text-[10px] font-bold flex items-center justify-center leading-none">2</span></button><div class="flex items-center gap-3 pl-2"><div class="text-right hidden sm:block"><p class="font-label-lg text-label-lg text-on-surface leading-tight">Budi Santoso, S.Kom.</p><p class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Guru Produktif RPL</p><p class="font-label-sm text-[10px] text-outline leading-tight">NIP: 19820412 200801 1 012</p></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="relative pt-16 w-full px-gutter bg-surface min-h-screen"><div class="flex flex-col w-full pb-16">
+<!-- Top Academic Notification Banner -->
+<div class="mb-6 flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl bg-primary/10 text-on-surface shadow-sm">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[22px]">info</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+<span class="font-semibold text-primary">Kebijakan Jadwal Resmi:</span> Hak akses Guru bersifat <span class="font-bold underline decoration-primary/40 underline-offset-2">Hanya Lihat (Read-Only)</span>. Penyesuaian shift, tukar jam, atau dispensasi ruang dikoordinasikan terpusat via Bidang Kurikulum.
+      </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface text-primary font-label-sm text-label-sm shadow-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        Data Terverifikasi Kurikulum
+      </span>
+</div>
+</div>
+<!-- Breadcrumbs & Header Section -->
+<div class="flex flex-col gap-1 mb-8">
+<nav class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="hover:text-primary transition-colors cursor-pointer">Beranda</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Pembelajaran</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Jadwal Mengajar</span>
+</nav>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mt-2">
+<div>
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight">Jadwal Mengajar</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Lihat jadwal pembelajaran yang harus dilakukan oleh Guru secara akurat dan terstruktur.</p>
+</div>
+<!-- Teacher Identity Stamp -->
+<div class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary font-bold text-base">
+          BS
+        </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface">Budi Santoso, S.Kom.</span>
+<span class="px-2 py-0.5 rounded text-[10px] font-label-sm bg-primary/10 text-primary font-bold">PRODUKTIF RPL</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Semester Genap TA 2024/2025</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Top Summary Stats Bento (2 Stat Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+<!-- Stat Card 1 -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-6 shadow-sm flex flex-col justify-between">
+<div class="absolute -right-4 -bottom-4 w-32 h-32 rounded-full bg-primary/5 pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Beban Mengajar Aktif</span>
+<div class="mt-2 flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-on-surface font-extrabold tracking-tight">24 JP</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ Minggu</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[24px]">school</span>
+</div>
+</div>
+<div class="mt-5 pt-4 bg-surface-container-low/60 -mx-6 -mb-6 px-6 py-3.5 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">timelapse</span>
+          12 Sesi Pertemuan
+        </span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">date_range</span>
+          Tersebar di 5 Hari Kerja
+        </span>
+</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-primary to-primary-container text-on-primary p-6 shadow-md flex flex-col justify-between">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-primary-container font-semibold">Jadwal Hari Ini</span>
+<span class="px-2 py-0.5 rounded-full bg-white/20 text-white font-label-sm text-label-sm font-bold tracking-wide">SENIN</span>
+</div>
+<div class="mt-2 flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-white font-extrabold tracking-tight">2 Sesi</span>
+<span class="font-label-md text-label-md text-on-primary-container">(5 Jam Pelajaran)</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-white/15 backdrop-blur-md text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">schedule</span>
+</div>
+</div>
+<div class="mt-5 pt-4 bg-black/15 -mx-6 -mb-6 px-6 py-3.5 flex items-center justify-between text-on-primary-container font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5 text-white font-medium">
+<span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+          Sesi Berikutnya: Pukul 07.00 WIB
+        </span>
+<span class="inline-flex items-center gap-1 text-white bg-white/20 px-2.5 py-1 rounded-md font-semibold">
+<span class="material-symbols-outlined text-[14px]">desktop_windows</span>
+          Lab Komputer 1
+        </span>
+</div>
+</div>
+</div>
+<!-- Toolbar & Controls -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm mb-6 flex flex-col gap-4">
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+<!-- Search Input -->
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full h-11 pl-11 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/30 transition-all" id="scheduleSearch" placeholder="Cari jadwal, mata pelajaran, kelas, atau ruang..." type="text"/>
+</div>
+<!-- Actions & Switchers -->
+<div class="flex flex-wrap items-center gap-3">
+<!-- View Switcher -->
+<div class="flex items-center p-1 rounded-lg bg-surface-container-low text-on-surface-variant font-label-md">
+<button class="flex items-center gap-2 px-3.5 py-2 rounded-md font-semibold text-label-md transition-all bg-primary text-on-primary shadow-xs" id="tabTableBtn" onclick="switchView('table')" type="button">
+<span class="material-symbols-outlined text-[18px]">table_rows</span>
+<span>Tampilan Tabel</span>
+</button>
+<button class="flex items-center gap-2 px-3.5 py-2 rounded-md font-semibold text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-lowest" id="tabGridBtn" onclick="switchView('grid')" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_view_week</span>
+<span>Jadwal Mingguan</span>
+</button>
+</div>
+<!-- Print Action Button (Read-only workflow) -->
+<button class="h-11 px-4 rounded-lg bg-surface-container text-primary hover:bg-primary-fixed transition-colors flex items-center gap-2 font-label-lg text-label-lg" onclick="window.print()" title="Cetak Jadwal Pelajaran" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span class="hidden sm:inline">Cetak Jadwal</span>
+</button>
+</div>
+</div>
+<!-- Filter Pills Row -->
+<div class="flex flex-wrap items-center gap-3 pt-2 text-label-sm">
+<div class="flex items-center gap-2 text-on-surface-variant font-semibold">
+<span class="material-symbols-outlined text-[18px] text-outline">tune</span>
+<span>Filter Cepat:</span>
+</div>
+<!-- Filter Hari -->
+<select class="h-9 px-3 rounded-lg bg-surface-container-low text-on-surface font-label-sm border-0 focus:outline-none focus:ring-2 focus:ring-primary/20" id="filterDay" onchange="filterSchedule()">
+<option value="all">Semua Hari</option>
+<option value="Senin">Senin</option>
+<option value="Selasa">Selasa</option>
+<option value="Rabu">Rabu</option>
+<option value="Kamis">Kamis</option>
+<option value="Jumat">Jumat</option>
+</select>
+<!-- Filter Kelas -->
+<select class="h-9 px-3 rounded-lg bg-surface-container-low text-on-surface font-label-sm border-0 focus:outline-none focus:ring-2 focus:ring-primary/20" id="filterClass" onchange="filterSchedule()">
+<option value="all">Semua Kelas</option>
+<option value="X RPL 1">X RPL 1</option>
+<option value="X RPL 2">X RPL 2</option>
+<option value="XI RPL 1">XI RPL 1</option>
+<option value="XI RPL 2">XI RPL 2</option>
+<option value="XII RPL 1">XII RPL 1</option>
+</select>
+<!-- Filter Mapel -->
+<select class="h-9 px-3 rounded-lg bg-surface-container-low text-on-surface font-label-sm border-0 focus:outline-none focus:ring-2 focus:ring-primary/20 max-w-[260px] truncate" id="filterSubject" onchange="filterSchedule()">
+<option value="all">Semua Mata Pelajaran</option>
+<option value="Pemrograman Web">Pemrograman Web & Perangkat Bergerak</option>
+<option value="Pemodelan Perangkat">Pemodelan Perangkat Lunak</option>
+<option value="Basis Data">Basis Data & OOP</option>
+</select>
+<button class="h-9 px-2.5 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container-low transition-colors ml-auto flex items-center gap-1 font-label-sm" onclick="resetFilters()" type="button">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+        Reset Filter
+      </button>
+</div>
+</div>
+<!-- SECTION 1: TAMPILAN TABEL (Primary View) -->
+<div class="flex flex-col" id="tableViewContainer">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3.5 px-4 w-12 text-center">NO</th>
+<th class="py-3.5 px-4">HARI</th>
+<th class="py-3.5 px-4">JAM / WAKTU</th>
+<th class="py-3.5 px-6">MATA PELAJARAN</th>
+<th class="py-3.5 px-4">KELAS</th>
+<th class="py-3.5 px-4">RUANG</th>
+<th class="py-3.5 px-4">STATUS</th>
+<th class="py-3.5 px-4">KETERANGAN</th>
+<th class="py-3.5 px-4 text-center">DETAIL</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low font-body-md text-body-md text-on-surface" id="scheduleTableBody">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Senin', '07.00 - 08.30 (2 JP)', 'Pemrograman Web & Perangkat Bergerak', 'RPL-WPB-10', 'X RPL 1', 'Lab Komputer 1', 'Berlangsung', 'Sesi Teori & Praktik HTML/CSS Semantik')">
+<td class="py-4 px-4 text-center font-label-md text-outline">1</td>
+<td class="py-4 px-4 font-semibold text-primary">Senin</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">07.00 - 08.30</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Pemrograman Web & Perangkat Bergerak</span>
+<span class="font-label-sm text-label-sm text-outline">Komp. Keahlian RPL • Semester 2</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed">
+                  X RPL 1
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-primary">pin_drop</span>
+                  Lab Komputer 1
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                  Berlangsung
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                Sesi Teori & Praktik HTML/CSS
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Senin', '08.45 - 11.00 (3 JP)', 'Pemrograman Web & Perangkat Bergerak', 'RPL-WPB-11', 'XI RPL 1', 'Lab RPL Studio', 'Akan Datang', 'Framework Laravel & Routing Controller')">
+<td class="py-4 px-4 text-center font-label-md text-outline">2</td>
+<td class="py-4 px-4 font-semibold text-primary">Senin</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">08.45 - 11.00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Pemrograman Web & Perangkat Bergerak</span>
+<span class="font-label-sm text-label-sm text-outline">Komp. Keahlian RPL • Semester 4</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed">
+                  XI RPL 1
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-primary">pin_drop</span>
+                  Lab RPL Studio
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+                  Akan Datang
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                Framework Laravel & Routing
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Selasa', '07.00 - 09.15 (3 JP)', 'Pemodelan Perangkat Lunak (OOP)', 'RPL-PPL-10', 'X RPL 2', 'Ruang Teori 204', 'Terjadwal', 'Use Case Diagram, Activity Diagram & UML Basic')">
+<td class="py-4 px-4 text-center font-label-md text-outline">3</td>
+<td class="py-4 px-4 font-semibold text-on-surface">Selasa</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">07.00 - 09.15</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Pemodelan Perangkat Lunak (OOP)</span>
+<span class="font-label-sm text-label-sm text-outline">Dasar Rekayasa • Semester 2</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed">
+                  X RPL 2
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-outline">pin_drop</span>
+                  Ruang Teori 204
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                  Terjadwal
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                Use Case Diagram & UML
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Selasa', '10.00 - 12.15 (3 JP)', 'Basis Data & SQL Terapan', 'RPL-BD-11', 'XI RPL 2', 'Lab Basis Data', 'Terjadwal', 'Normalisasi Database 1NF, 2NF, 3NF MySQL Engine')">
+<td class="py-4 px-4 text-center font-label-md text-outline">4</td>
+<td class="py-4 px-4 font-semibold text-on-surface">Selasa</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">10.00 - 12.15</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Basis Data & SQL Terapan</span>
+<span class="font-label-sm text-label-sm text-outline">Database Management • Semester 4</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed">
+                  XI RPL 2
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-outline">pin_drop</span>
+                  Lab Basis Data
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                  Terjadwal
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                Normalisasi Database MySQL
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Rabu', '08.00 - 10.15 (3 JP)', 'Pemrograman Web & Perangkat Bergerak', 'RPL-WPB-12', 'XII RPL 1', 'Lab Komputer 2', 'Terjadwal', 'Fullstack API Integration & Token Auth (Sanctum)')">
+<td class="py-4 px-4 text-center font-label-md text-outline">5</td>
+<td class="py-4 px-4 font-semibold text-on-surface">Rabu</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">08.00 - 10.15</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Pemrograman Web & Perangkat Bergerak</span>
+<span class="font-label-sm text-label-sm text-outline">Lanjutan Proyek Akhir • Semester 6</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-surface-container-highest text-on-surface">
+                  XII RPL 1
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-outline">pin_drop</span>
+                  Lab Komputer 2
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                  Terjadwal
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                Fullstack API Integration
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Kamis', '07.00 - 10.00 (4 JP)', 'Pemrograman Bergerak (Mobile Flutter)', 'RPL-MOB-11', 'XI RPL 1', 'Lab Komputer 1', 'Terjadwal', 'State Management Provider & Bloc, UI Widget Responsive')">
+<td class="py-4 px-4 text-center font-label-md text-outline">6</td>
+<td class="py-4 px-4 font-semibold text-on-surface">Kamis</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">07.00 - 10.00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Pemrograman Bergerak (Mobile Flutter)</span>
+<span class="font-label-sm text-label-sm text-outline">Pengembangan Aplikasi Mobile • Semester 4</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed">
+                  XI RPL 1
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-outline">pin_drop</span>
+                  Lab Komputer 1
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                  Terjadwal
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                State Management & UI Widget
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+<!-- Row 7 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Jumat', '07.30 - 09.45 (3 JP)', 'Basis Data & OOP', 'RPL-BD-10', 'X RPL 1', 'Lab RPL Studio', 'Terjadwal', 'Query Joins, View Table, & Basic Stored Procedures')">
+<td class="py-4 px-4 text-center font-label-md text-outline">7</td>
+<td class="py-4 px-4 font-semibold text-on-surface">Jumat</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">07.30 - 09.45</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Basis Data & OOP</span>
+<span class="font-label-sm text-label-sm text-outline">Fondasi Database • Semester 2</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed">
+                  X RPL 1
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-outline">pin_drop</span>
+                  Lab RPL Studio
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                  Terjadwal
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                Query Joins & Stored Procedures
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+<!-- Row 8 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors cursor-pointer group" onclick="openDetailModal('Jumat', '10.00 - 11.30 (2 JP)', 'Pemodelan Perangkat Lunak', 'RPL-PPL-11', 'XI RPL 2', 'Ruang Teori 205', 'Terjadwal', 'Review Modul Arsitektur Sistem & Asistensi Laporan')">
+<td class="py-4 px-4 text-center font-label-md text-outline">8</td>
+<td class="py-4 px-4 font-semibold text-on-surface">Jumat</td>
+<td class="py-4 px-4">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">10.00 - 11.30</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Jam Pelajaran</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">Pemodelan Perangkat Lunak</span>
+<span class="font-label-sm text-label-sm text-outline">Analisis Sistem • Semester 4</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md font-semibold font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed">
+                  XI RPL 2
+                </span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px] text-outline">pin_drop</span>
+                  Ruang Teori 205
+                </div>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                  Terjadwal
+                </span>
+</td>
+<td class="py-4 px-4 text-on-surface-variant text-body-sm font-body-sm max-w-xs truncate">
+                Review Modul & Asistensi
+              </td>
+<td class="py-4 px-4 text-center">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary transition-transform group-hover:scale-110">visibility</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer Summary -->
+<div class="px-6 py-4 bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">verified</span>
+<span>Menampilkan <strong>8 sesi jadwal aktif</strong> (Total akumulasi <strong>24 Jam Pelajaran</strong>)</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:text-primary text-label-sm font-semibold transition-colors flex items-center gap-1.5 shadow-xs" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[16px]">print</span>
+            Cetak Daftar
+          </button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:text-primary text-label-sm font-semibold transition-colors flex items-center gap-1.5 shadow-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+            Unduh PDF
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 2: TAMPILAN JADWAL MINGGUAN (Calendar Grid View) -->
+<div class="hidden flex-col" id="gridViewContainer">
+<!-- Visual Weekly Schedule Grid -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-4 overflow-x-auto">
+<div class="min-w-[900px]">
+<!-- Days Header -->
+<div class="grid grid-cols-6 gap-3 pb-3 mb-3 border-b border-surface-container-low text-center">
+<div class="font-label-md text-label-md text-outline uppercase tracking-wider flex items-center justify-center">
+            Waktu (WIB)
+          </div>
+<!-- Senin (Highlighted as Current Day) -->
+<div class="p-2.5 rounded-lg bg-primary-fixed/60 text-primary">
+<div class="flex items-center justify-center gap-1.5 font-headline-sm text-headline-sm font-bold">
+<span>Senin</span>
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+</div>
+<span class="font-label-sm text-label-sm opacity-80">Hari Ini • 2 Sesi</span>
+</div>
+<!-- Selasa -->
+<div class="p-2.5 rounded-lg bg-surface-container-low text-on-surface">
+<span class="font-headline-sm text-headline-sm font-bold block">Selasa</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Sesi (6 JP)</span>
+</div>
+<!-- Rabu -->
+<div class="p-2.5 rounded-lg bg-surface-container-low text-on-surface">
+<span class="font-headline-sm text-headline-sm font-bold block">Rabu</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 Sesi (3 JP)</span>
+</div>
+<!-- Kamis -->
+<div class="p-2.5 rounded-lg bg-surface-container-low text-on-surface">
+<span class="font-headline-sm text-headline-sm font-bold block">Kamis</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 Sesi (4 JP)</span>
+</div>
+<!-- Jumat -->
+<div class="p-2.5 rounded-lg bg-surface-container-low text-on-surface">
+<span class="font-headline-sm text-headline-sm font-bold block">Jumat</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Sesi (5 JP)</span>
+</div>
+</div>
+<!-- Timetable Matrix Slots -->
+<div class="flex flex-col gap-3">
+<!-- Slot 1: 07.00 - 08.30 -->
+<div class="grid grid-cols-6 gap-3 items-stretch">
+<div class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface-container-low text-on-surface-variant">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">07.00 - 08.30</span>
+<span class="font-label-sm text-label-sm text-outline">Sesi 1 (2 JP)</span>
+</div>
+<!-- Senin Slot 1 (Active Class) -->
+<div class="p-3.5 rounded-xl bg-emerald-50 hover:bg-emerald-100/70 border-l-4 border-emerald-600 transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Senin', '07.00 - 08.30 (2 JP)', 'Pemrograman Web & Perangkat Bergerak', 'RPL-WPB-10', 'X RPL 1', 'Lab Komputer 1', 'Berlangsung', 'Sesi Teori & Praktik HTML/CSS Semantik')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-emerald-600 text-white">X RPL 1</span>
+<span class="text-[10px] uppercase font-bold text-emerald-700 bg-white px-1.5 py-0.5 rounded">Sedang Sesi</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Pemrograman Web & Bergerak</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-emerald-900 font-label-sm text-label-sm">
+<span class="flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[15px]">desktop_windows</span>
+                  Lab Komputer 1
+                </span>
+<span class="text-outline">2 JP</span>
+</div>
+</div>
+<!-- Selasa Slot 1 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high border-l-4 border-secondary transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Selasa', '07.00 - 09.15 (3 JP)', 'Pemodelan Perangkat Lunak (OOP)', 'RPL-PPL-10', 'X RPL 2', 'Ruang Teori 204', 'Terjadwal', 'Use Case Diagram & UML Basic')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-secondary-fixed text-on-secondary-fixed">X RPL 2</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Pemodelan Perangkat Lunak</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">meeting_room</span>
+                  R. Teori 204
+                </span>
+<span>3 JP</span>
+</div>
+</div>
+<!-- Rabu Slot 1: Empty -->
+<div class="p-3 rounded-xl bg-surface-container-low/30 border border-dashed border-outline-variant/30 flex items-center justify-center text-outline font-label-sm">
+<span>Kosong</span>
+</div>
+<!-- Kamis Slot 1 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high border-l-4 border-primary transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Kamis', '07.00 - 10.00 (4 JP)', 'Pemrograman Bergerak (Mobile Flutter)', 'RPL-MOB-11', 'XI RPL 1', 'Lab Komputer 1', 'Terjadwal', 'State Management & UI Widget Responsive')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-primary-fixed text-on-primary-fixed">XI RPL 1</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Pemrograman Mobile (Flutter)</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">desktop_windows</span>
+                  Lab Komputer 1
+                </span>
+<span>4 JP</span>
+</div>
+</div>
+<!-- Jumat Slot 1 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high border-l-4 border-primary-container transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Jumat', '07.30 - 09.45 (3 JP)', 'Basis Data & OOP', 'RPL-BD-10', 'X RPL 1', 'Lab RPL Studio', 'Terjadwal', 'Query Joins & Stored Procedures')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-primary-fixed text-on-primary-fixed">X RPL 1</span>
+<span class="text-[10px] text-outline">Mulai 07.30</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Basis Data & OOP</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">terminal</span>
+                  Lab RPL Studio
+                </span>
+<span>3 JP</span>
+</div>
+</div>
+</div>
+<!-- Slot 2: 08.45 - 10.15 / 11.00 -->
+<div class="grid grid-cols-6 gap-3 items-stretch">
+<div class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface-container-low text-on-surface-variant">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">08.45 - 10.15</span>
+<span class="font-label-sm text-label-sm text-outline">Sesi 2</span>
+</div>
+<!-- Senin Slot 2 -->
+<div class="p-3.5 rounded-xl bg-blue-50/80 hover:bg-blue-100/70 border-l-4 border-primary transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Senin', '08.45 - 11.00 (3 JP)', 'Pemrograman Web & Perangkat Bergerak', 'RPL-WPB-11', 'XI RPL 1', 'Lab RPL Studio', 'Akan Datang', 'Framework Laravel & Routing Controller')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-blue-600 text-white">XI RPL 1</span>
+<span class="text-[10px] uppercase font-bold text-blue-700 bg-white px-1.5 py-0.5 rounded">08.45 - 11.00</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Pemrograman Web & Bergerak</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-blue-900 font-label-sm text-label-sm">
+<span class="flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[15px]">terminal</span>
+                  Lab RPL Studio
+                </span>
+<span class="text-outline">3 JP</span>
+</div>
+</div>
+<!-- Selasa Slot 2: Break / Kosong until 10.00 -->
+<div class="p-3 rounded-xl bg-surface-container-low/30 border border-dashed border-outline-variant/30 flex items-center justify-center text-outline font-label-sm">
+<span>Sela / Istirahat</span>
+</div>
+<!-- Rabu Slot 2 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high border-l-4 border-primary transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Rabu', '08.00 - 10.15 (3 JP)', 'Pemrograman Web & Perangkat Bergerak', 'RPL-WPB-12', 'XII RPL 1', 'Lab Komputer 2', 'Terjadwal', 'Fullstack API Integration & Token Auth')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-surface-container-highest text-on-surface">XII RPL 1</span>
+<span class="text-[10px] text-outline">08.00 - 10.15</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Pemrograman Web & Bergerak</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">desktop_windows</span>
+                  Lab Komputer 2
+                </span>
+<span>3 JP</span>
+</div>
+</div>
+<!-- Kamis Slot 2: (Lanjutan Praktik Flutter) -->
+<div class="p-3 rounded-xl bg-surface-container-low/40 flex items-center justify-center text-on-surface-variant font-label-sm border-l-4 border-primary/40">
+<span class="italic text-center">Lanjutan Praktik Mobile (s.d 10.00)</span>
+</div>
+<!-- Jumat Slot 2 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high border-l-4 border-secondary transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Jumat', '10.00 - 11.30 (2 JP)', 'Pemodelan Perangkat Lunak', 'RPL-PPL-11', 'XI RPL 2', 'Ruang Teori 205', 'Terjadwal', 'Review Modul Arsitektur Sistem & Asistensi Laporan')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-secondary-fixed text-on-secondary-fixed">XI RPL 2</span>
+<span class="text-[10px] text-outline">10.00 - 11.30</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Pemodelan Perangkat Lunak</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">meeting_room</span>
+                  R. Teori 205
+                </span>
+<span>2 JP</span>
+</div>
+</div>
+</div>
+<!-- Slot 3: 10.00 - 12.15 -->
+<div class="grid grid-cols-6 gap-3 items-stretch">
+<div class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface-container-low text-on-surface-variant">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">10.00 - 12.15</span>
+<span class="font-label-sm text-label-sm text-outline">Sesi 3</span>
+</div>
+<!-- Senin Slot 3: Selesai -->
+<div class="p-3 rounded-xl bg-surface-container-low/30 border border-dashed border-outline-variant/30 flex items-center justify-center text-outline font-label-sm">
+<span>Tidak Ada Jadwal</span>
+</div>
+<!-- Selasa Slot 3 -->
+<div class="p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container-high border-l-4 border-primary-container transition-all cursor-pointer flex flex-col justify-between shadow-xs" onclick="openDetailModal('Selasa', '10.00 - 12.15 (3 JP)', 'Basis Data & SQL Terapan', 'RPL-BD-11', 'XI RPL 2', 'Lab Basis Data', 'Terjadwal', 'Normalisasi Database MySQL')">
+<div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm font-bold bg-primary-fixed text-on-primary-fixed">XI RPL 2</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">Basis Data & SQL Terapan</h4>
+</div>
+<div class="mt-3 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-outline">storage</span>
+                  Lab Basis Data
+                </span>
+<span>3 JP</span>
+</div>
+</div>
+<!-- Rabu Slot 3: Selesai -->
+<div class="p-3 rounded-xl bg-surface-container-low/30 border border-dashed border-outline-variant/30 flex items-center justify-center text-outline font-label-sm">
+<span>Tidak Ada Jadwal</span>
+</div>
+<!-- Kamis Slot 3: Selesai -->
+<div class="p-3 rounded-xl bg-surface-container-low/30 border border-dashed border-outline-variant/30 flex items-center justify-center text-outline font-label-sm">
+<span>Tidak Ada Jadwal</span>
+</div>
+<!-- Jumat Slot 3: Sholat Jumat -->
+<div class="p-3 rounded-xl bg-surface-container-low text-on-surface-variant flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-[20px] text-primary mb-1">mosque</span>
+<span class="font-label-sm text-label-sm font-semibold">Persiapan Sholat Jumat</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL: DETAIL JADWAL MENGAJAR (Strict Read-Only) -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center p-4" id="detailModal">
+<!-- Backdrop -->
+<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs transition-opacity" onclick="closeDetailModal()"></div>
+<!-- Modal Content -->
+<div class="relative bg-surface-container-lowest rounded-2xl max-w-xl w-full shadow-2xl overflow-hidden z-10 animate-in fade-in zoom-in-95 duration-200">
+<!-- Modal Header -->
+<div class="px-6 py-5 bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[22px]">calendar_month</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Detail Sesi Mengajar</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Informasi teknis jadwal resmi kurikulum</p>
+</div>
+</div>
+<button class="p-2 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container transition-colors" onclick="closeDetailModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-6 flex flex-col gap-5">
+<!-- Subject Banner Card -->
+<div class="p-4 rounded-xl bg-surface-container-low/70 flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold text-primary tracking-wider uppercase" id="modalSubjectCode">RPL-WPB-10</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-sm text-label-sm font-semibold" id="modalStatusBadge">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              Berlangsung
+            </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold" id="modalSubjectTitle">Pemrograman Web & Perangkat Bergerak</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kompetensi Keahlian Rekayasa Perangkat Lunak (SMK Pusat Keunggulan)</p>
+</div>
+<!-- Detail Metrics Grid -->
+<div class="grid grid-cols-2 gap-4">
+<div class="p-3 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline block">Hari & Alokasi Waktu</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="modalTime">Senin, 07.00 - 08.30 (2 JP)</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline block">Kelas / Rombongan Belajar</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[18px] text-primary">groups</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="modalClass">X RPL 1</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline block">Ruang / Laboratorium</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[18px] text-primary">meeting_room</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="modalRoom">Lab Komputer 1</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-outline block">Guru Pengampu</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[18px] text-primary">person</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Budi Santoso, S.Kom.</span>
+</div>
+</div>
+</div>
+<!-- Kompetensi Dasar / Materi -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Materi Pokok / Agenda Pembelajaran</span>
+<div class="p-3.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-xs">
+<p id="modalTopic">Sesi Teori & Praktik HTML/CSS Semantik dan Responsiveness Grid System.</p>
+</div>
+</div>
+<!-- Strict Read-Only Policy Warning -->
+<div class="p-3.5 rounded-xl bg-amber-50 text-amber-900 flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-amber-700 shrink-0 mt-0.5">lock</span>
+<div class="flex flex-col font-body-sm text-body-sm">
+<span class="font-semibold text-amber-900">Perhatian Guru:</span>
+<span class="text-amber-800 leading-relaxed">Pengaturan jam mengajar dikunci oleh sistem kurikulum. Guru tidak diizinkan mengubah waktu atau memindahkan kelas secara mandiri tanpa persetujuan Admin Kurikulum.</span>
+</div>
+</div>
+</div>
+<!-- Modal Footer (Only Close button - NO Add/Edit/Delete) -->
+<div class="px-6 py-4 bg-surface-container-low flex items-center justify-end">
+<button class="h-10 px-6 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm transition-all" onclick="closeDetailModal()" type="button">
+          Tutup
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline Interaction Logic -->
+<script>
+  function switchView(mode) {
+    const tableContainer = document.getElementById('tableViewContainer');
+    const gridContainer = document.getElementById('gridViewContainer');
+    const tabTableBtn = document.getElementById('tabTableBtn');
+    const tabGridBtn = document.getElementById('tabGridBtn');
+
+    if (mode === 'table') {
+      tableContainer.classList.remove('hidden');
+      gridContainer.classList.add('hidden');
+
+      tabTableBtn.className = "flex items-center gap-2 px-3.5 py-2 rounded-md font-semibold text-label-md transition-all bg-primary text-on-primary shadow-xs";
+      tabGridBtn.className = "flex items-center gap-2 px-3.5 py-2 rounded-md font-semibold text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-lowest";
+    } else {
+      tableContainer.classList.add('hidden');
+      gridContainer.classList.remove('hidden');
+
+      tabGridBtn.className = "flex items-center gap-2 px-3.5 py-2 rounded-md font-semibold text-label-md transition-all bg-primary text-on-primary shadow-xs";
+      tabTableBtn.className = "flex items-center gap-2 px-3.5 py-2 rounded-md font-semibold text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-lowest";
+    }
+  }
+
+  function filterSchedule() {
+    const searchVal = document.getElementById('scheduleSearch').value.toLowerCase();
+    const dayVal = document.getElementById('filterDay').value.toLowerCase();
+    const classVal = document.getElementById('filterClass').value.toLowerCase();
+    const subjectVal = document.getElementById('filterSubject').value.toLowerCase();
+
+    const rows = document.querySelectorAll('#scheduleTableBody tr');
+
+    rows.forEach(row => {
+      const rowText = row.innerText.toLowerCase();
+      const matchSearch = searchVal === '' || rowText.includes(searchVal);
+      const matchDay = dayVal === 'all' || rowText.includes(dayVal);
+      const matchClass = classVal === 'all' || rowText.includes(classVal);
+      const matchSubject = subjectVal === 'all' || rowText.includes(subjectVal);
+
+      if (matchSearch && matchDay && matchClass && matchSubject) {
+        row.style.display = '';
+      } else {
+        row.style.display = 'none';
+      }
+    });
+  }
+
+  document.getElementById('scheduleSearch').addEventListener('input', filterSchedule);
+
+  function resetFilters() {
+    document.getElementById('scheduleSearch').value = '';
+    document.getElementById('filterDay').value = 'all';
+    document.getElementById('filterClass').value = 'all';
+    document.getElementById('filterSubject').value = 'all';
+    filterSchedule();
+  }
+
+  function openDetailModal(hari, waktu, mapel, kode, kelas, ruang, status, materi) {
+    document.getElementById('modalSubjectTitle').innerText = mapel;
+    document.getElementById('modalSubjectCode').innerText = kode;
+    document.getElementById('modalTime').innerText = hari + ', ' + waktu;
+    document.getElementById('modalClass').innerText = kelas;
+    document.getElementById('modalRoom').innerText = ruang;
+    document.getElementById('modalTopic').innerText = materi;
+
+    const badgeEl = document.getElementById('modalStatusBadge');
+    if (status === 'Berlangsung') {
+      badgeEl.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-label-sm text-label-sm font-semibold";
+      badgeEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>' + status;
+    } else if (status === 'Akan Datang') {
+      badgeEl.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 font-label-sm text-label-sm font-semibold";
+      badgeEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>' + status;
+    } else {
+      badgeEl.className = "inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 font-label-sm text-label-sm font-semibold";
+      badgeEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>' + status;
+    }
+
+    const modal = document.getElementById('detailModal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  }
+
+  function closeDetailModal() {
+    const modal = document.getElementById('detailModal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+  }
+</script></main></div>

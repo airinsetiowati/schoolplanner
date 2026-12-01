@@ -1,0 +1,348 @@
+<aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between shadow-[0_1px_3px_rgba(15,23,42,0.05)]"><div class="flex items-center gap-space-sm"><img alt="SchoolPlanner Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WFdGHdowg_tw4VToyQNWzZJQb-K7UM4IjlM-4yFBb1HMgy_9-xYDb02C8NmW0He51Jfy2GCcyC_YStP7S-T8AWFQ_KsHlY0O_pHle4AgtjJofkujDYueK39eHv0bzs25rvgfkGiXh9Ki9xEJRx7Y0ObNoM-BXsY3Rh5R5NGXWpQB96h-W1VBuNWLMe_Q9iacfNgvK96uTvWZy3uTkVVby5v3jGXqnn8xSZf_iRyJVvVpQpi3dO5RmasUU"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">SchoolPlanner</span></div><span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Admin Panel</span></div><div class="px-space-md py-space-sm"><p class="px-space-sm py-space-xs font-label-sm text-label-sm uppercase tracking-wider text-outline">Manajemen Akademik</p></div><nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-primary-container text-on-primary font-label-lg shadow-[0_1px_3px_rgba(15,23,42,0.05)]"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="">Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg bg-primary-container text-on-primary shadow-[0_1px_3px_rgba(15,23,42,0.05)] transition-all" data-path="data-siswa" href="#"><span class="material-symbols-outlined text-[20px]">school</span><span class="">Data Siswa</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="data-guru" href="#"><span class="material-symbols-outlined text-[20px]">person_apron</span><span class="">Data Guru</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="data-kelas" href="#"><span class="material-symbols-outlined text-[20px]">meeting_room</span><span class="">Data Kelas</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="data-jurusan" href="#"><span class="material-symbols-outlined text-[20px]">account_tree</span><span class="">Data Jurusan</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="mata-pelajaran" href="#"><span class="material-symbols-outlined text-[20px]">auto_stories</span><span class="">Mata Pelajaran</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="jadwal" href="#"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span class="">Jadwal</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="ujian" href="#"><span class="material-symbols-outlined text-[20px]">assignment</span><span class="">Ujian</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="kegiatan" href="#"><span class="material-symbols-outlined text-[20px]">event_upcoming</span><span class="">Kegiatan</span></a></nav></div><div class="p-space-md shadow-[0_-1px_3px_rgba(15,23,42,0.03)] bg-surface-container-lowest flex flex-col gap-1"><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="profil" href="#"><span class="material-symbols-outlined text-[20px]">manage_accounts</span><span class="">Profil</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-all" data-path="keluar" href="#"><span class="material-symbols-outlined text-[20px]">logout</span><span class="">Keluar</span></a></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md"><div class="relative flex items-center w-80"><span class="material-symbols-outlined absolute left-3 text-on-surface-variant pointer-events-none text-[20px]">search</span><input class="w-full h-10 pl-10 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" placeholder="Cari siswa, guru, kelas, atau mapel..." type="text"></div><div class="h-5 w-px bg-surface-container-high"></div><div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-[18px]">calendar_today</span><span class="">Senin, 10 Maret 2025</span></div></div><div class="flex items-center gap-space-lg"><div class="flex items-center gap-2 bg-surface-container-high px-space-sm py-1 rounded-full"><span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface font-semibold">TA 2024/2025 Genap</span></div><button aria-label="Notifikasi" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button><div class="h-7 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDM72DAP42iSy1EgqFgiB3wQqcNXswrhan95dVCKaHfxMP5bX5Ji1yXXP6RIxC8YjcKnRWcOWe2Pe1DqdS9JwKoUxig1nWzswgBAyXDXwozIz5HN5MadceEqcSZf5nB5ga1lVU8AjskPUJXH4rgOyrfKOXntItATDj4Trq7dHFXc0t3EnBzQ1CLkSV00L2m3jTiz0N1K2s3BIka3-aur_H5pkfKwQCo_23Zjt7z6Pgo13YUC-hrAxui"><div class="flex flex-col text-left"><span class="font-label-lg text-label-lg text-on-surface leading-tight">Drs. H. Mulyadi, M.Pd.</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Administrator Sekolah</span></div></div></div></header><main class="relative w-full pt-16 bg-background px-space-xl py-space-lg"><div class="flex flex-col w-full gap-space-lg pb-12">
+<!-- Header Title and Metric Row -->
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-sm mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold px-2 py-0.5 rounded-full bg-primary-fixed/60">Manajemen Taruna &amp; Siswa</span>
+<span class="text-outline text-body-sm">•</span>
+<span class="font-label-sm text-label-sm text-outline">SMK Unggulan Terpadu</span>
+</div>
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight font-bold">Data Siswa</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Kelola informasi siswa yang terdaftar di SchoolPlanner.</p>
+</div>
+<!-- Quick Stat Chips -->
+<div class="flex items-center gap-3">
+<div class="bg-surface-container-lowest px-4 py-2 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed/40 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Total Siswa Aktif</p>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">1.248 <span class="font-label-sm text-label-sm text-tertiary font-medium">99.4%</span></p>
+</div>
+</div>
+<div class="bg-surface-container-lowest px-4 py-2 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed/50 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tingkat X / XI / XII</p>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">36 Rombel</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Management Bento Canvas: Left Table / Right Quick Add Drawer -->
+<div class="flex flex-col gap-space-md w-full"><div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm"><div class="flex flex-wrap items-center gap-2.5 flex-1"><button onclick="openAddModal()" class="h-10 px-4 bg-primary-container hover:bg-primary text-on-primary rounded-lg font-label-lg text-label-lg flex items-center gap-1.5 shadow-sm active:scale-95 transition-all shrink-0"><span class="material-symbols-outlined text-[20px]">add</span><span class="">Tambah Siswa</span></button><div class="relative flex-1 min-w-[260px]"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span><input class="w-full h-10 pl-10 pr-4 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-sm transition-all" id="tableSearch" placeholder="Cari nama, NIS/NISN..." type="text" oninput="filterTable()"></div></div><div class="flex flex-wrap items-center gap-2"><div class="relative"><select class="h-10 pl-3 pr-8 bg-surface-container-low rounded-lg font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer appearance-none" id="filterKelasSelect" onchange="filterTable()"><option value="Semua">Semua Kelas</option><option value="X">Kelas X</option><option value="XI">Kelas XI</option><option value="XII">Kelas XII</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span></div><div class="relative"><select class="h-10 pl-3 pr-8 bg-surface-container-low rounded-lg font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer appearance-none" id="filterJurusanSelect" onchange="filterTable()"><option value="Semua">Semua Jurusan</option><option value="RPL">RPL</option><option value="TKJ">TKJ</option><option value="DKV">DKV</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span></div><div class="relative"><select class="h-10 pl-3 pr-8 bg-surface-container-low rounded-lg font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer appearance-none" id="filterStatusSelect" onchange="filterTable()"><option value="Semua">Semua Status</option><option value="Aktif">Aktif</option><option value="Nonaktif">Nonaktif</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span></div><button onclick="exportTable()" title="Ekspor Data" class="h-10 px-3 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-primary hover:bg-surface-container flex items-center gap-1.5 transition-all font-label-md text-label-md"><span class="material-symbols-outlined text-[19px]">file_download</span><span class="hidden sm:inline">Ekspor</span></button></div></div><div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col"><div class="px-space-lg py-3.5 flex items-center justify-between bg-surface-container-low/40"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[20px]">assignment_ind</span><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Daftar Induk Siswa</span><span class="px-2 py-0.5 rounded-full bg-primary-fixed/60 text-primary font-label-sm text-label-sm font-semibold ml-2">1.248 Terdata</span></div><div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm"><span class="w-2 h-2 rounded-full bg-tertiary"></span><span class="">Database Terhubung &amp; Tersinkron</span></div></div><div class="overflow-x-auto w-full"><table class="w-full text-left font-body-md text-body-md"><thead class="bg-surface-container text-on-surface-variant font-label-md text-label-md uppercase tracking-wider"><tr><th class="py-3.5 px-4 w-12 text-center">No</th><th class="py-3.5 px-4 min-w-[240px]">Nama Siswa</th><th class="py-3.5 px-4">NIS / NISN</th><th class="py-3.5 px-4">Kelas</th><th class="py-3.5 px-4">Jurusan</th><th class="py-3.5 px-4 text-center">Status</th><th class="py-3.5 px-4 text-center min-w-[150px]">Aksi</th></tr></thead><tbody class="text-on-surface divide-y divide-surface-container-low" id="studentTableBody"><tr class="hover:bg-surface-container-low/60 transition-colors" data-id="1" data-nama="Muhammad Rizky Pratama" data-nis="20241001" data-nisn="0076291823" data-kelas="X RPL 1" data-jurusan="Rekayasa Perangkat Lunak" data-email="rizky.pratama@student.sch.id" data-status="Aktif"><td class="py-3.5 px-4 text-center text-outline font-label-md">01</td><td class="py-3.5 px-4"><div class="flex items-center gap-3"><img class="w-9 h-9 rounded-full object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCzjccSj7Dc3yt2K3yyREprFsnd2hjtP26htqB5qVbh5F6_xOY8csUQaFbk5_rHDJRyi7Zo9E1VmrDS1IBEBFXprlui1mtMUt4chGazZF3efue7IO69atXyWW6l-MMEokiqS6AbF4YvtBG6cpB5EHr5e9IyLdXeOIU5x1blH8B0svCbJ13LYZrD6fVTKzpVPUhN8EZ5kN2pBDmYFJeEXnlu7PFEgIhLtWEJXUH42LY9MNMFhbrB2vC" alt="Muhammad Rizky Pratama"><div><span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">Muhammad Rizky Pratama</span><span class="font-body-sm text-body-sm text-outline">rizky.pratama@student.sch.id</span></div></div></td><td class="py-3.5 px-4"><span class="font-label-md text-label-md font-semibold text-on-surface">20241001</span><span class="block font-body-sm text-body-sm text-outline">0076291823</span></td><td class="py-3.5 px-4"><span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">X RPL 1</span></td><td class="py-3.5 px-4"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary-container"></span><span class="font-body-md text-body-md text-on-surface">Rekayasa Perangkat Lunak</span></div></td><td class="py-3.5 px-4 text-center"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif</span></td><td class="py-3.5 px-4 text-center"><div class="inline-flex items-center justify-center gap-1.5"><button onclick="openDetailModal(this)" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all flex items-center justify-center" title="Lihat Detail"><span class="material-symbols-outlined text-[19px]">visibility</span></button><button onclick="openEditModal(this)" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all flex items-center justify-center" title="Edit Siswa"><span class="material-symbols-outlined text-[19px]">edit_note</span></button><button onclick="openDeleteModal(this)" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all flex items-center justify-center" title="Hapus Siswa"><span class="material-symbols-outlined text-[19px]">delete_outline</span></button></div></td></tr><tr class="hover:bg-surface-container-low/60 transition-colors" data-id="2" data-nama="Adinda Putri Zahra" data-nis="20241002" data-nisn="0078319201" data-kelas="X RPL 1" data-jurusan="Rekayasa Perangkat Lunak" data-email="adinda.zahra@student.sch.id" data-status="Aktif"><td class="py-3.5 px-4 text-center text-outline font-label-md">02</td><td class="py-3.5 px-4"><div class="flex items-center gap-3"><img class="w-9 h-9 rounded-full object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZlrlnQwZTQCaa3L0hwX_LcNcF2jPHPX86fpiytHV4ntR6faxOXZRAFnTub1CaRYN03-yARjBw9A2lFrJeR-ETPKUsa2tDFs-2YbW8PJ6sJbX6fblAYTJ3jXLLy_gRj9vtd_vPyb0PvVq_i7tfUW2Gc49UL5rMxB1Fwg0RCM5jIKiE3uUwUCKHA87aLvwa5RvHgcuXmNmoa4ZJeVepWO-OzZVA-XtheuPfnPM8XBuDhqOI8hH5JED9" alt="Adinda Putri Zahra"><div><span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">Adinda Putri Zahra</span><span class="font-body-sm text-body-sm text-outline">adinda.zahra@student.sch.id</span></div></div></td><td class="py-3.5 px-4"><span class="font-label-md text-label-md font-semibold text-on-surface">20241002</span><span class="block font-body-sm text-body-sm text-outline">0078319201</span></td><td class="py-3.5 px-4"><span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">X RPL 1</span></td><td class="py-3.5 px-4"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary-container"></span><span class="font-body-md text-body-md text-on-surface">Rekayasa Perangkat Lunak</span></div></td><td class="py-3.5 px-4 text-center"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif</span></td><td class="py-3.5 px-4 text-center"><div class="inline-flex items-center justify-center gap-1.5"><button onclick="openDetailModal(this)" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all flex items-center justify-center" title="Lihat Detail"><span class="material-symbols-outlined text-[19px]">visibility</span></button><button onclick="openEditModal(this)" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all flex items-center justify-center" title="Edit Siswa"><span class="material-symbols-outlined text-[19px]">edit_note</span></button><button onclick="openDeleteModal(this)" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all flex items-center justify-center" title="Hapus Siswa"><span class="material-symbols-outlined text-[19px]">delete_outline</span></button></div></td></tr><tr class="hover:bg-surface-container-low/60 transition-colors" data-id="3" data-nama="Bagas Setiawan" data-nis="20241003" data-nisn="0081294811" data-kelas="X TKJ 1" data-jurusan="Teknik Komputer &amp; Jaringan" data-email="bagas.setiawan@student.sch.id" data-status="Aktif"><td class="py-3.5 px-4 text-center text-outline font-label-md">03</td><td class="py-3.5 px-4"><div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center font-label-lg font-bold text-secondary">BS</div><div><span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">Bagas Setiawan</span><span class="font-body-sm text-body-sm text-outline">bagas.setiawan@student.sch.id</span></div></div></td><td class="py-3.5 px-4"><span class="font-label-md text-label-md font-semibold text-on-surface">20241003</span><span class="block font-body-sm text-body-sm text-outline">0081294811</span></td><td class="py-3.5 px-4"><span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">X TKJ 1</span></td><td class="py-3.5 px-4"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary-container"></span><span class="font-body-md text-body-md text-on-surface">Teknik Komputer &amp; Jaringan</span></div></td><td class="py-3.5 px-4 text-center"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif</span></td><td class="py-3.5 px-4 text-center"><div class="inline-flex items-center justify-center gap-1.5"><button onclick="openDetailModal(this)" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all flex items-center justify-center" title="Lihat Detail"><span class="material-symbols-outlined text-[19px]">visibility</span></button><button onclick="openEditModal(this)" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all flex items-center justify-center" title="Edit Siswa"><span class="material-symbols-outlined text-[19px]">edit_note</span></button><button onclick="openDeleteModal(this)" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all flex items-center justify-center" title="Hapus Siswa"><span class="material-symbols-outlined text-[19px]">delete_outline</span></button></div></td></tr><tr class="hover:bg-surface-container-low/60 transition-colors" data-id="4" data-nama="Dewi Sekar Wangi" data-nis="20241004" data-nisn="0079018420" data-kelas="XI RPL 1" data-jurusan="Rekayasa Perangkat Lunak" data-email="dewi.sekar@student.sch.id" data-status="Aktif"><td class="py-3.5 px-4 text-center text-outline font-label-md">04</td><td class="py-3.5 px-4"><div class="flex items-center gap-3"><img class="w-9 h-9 rounded-full object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASAnG9AqJcOZQATKe1M0Q97MpfFWjm3a6nDlEvRmuZTLHUf6B4ouRa7zKZvmsFUz4LbadSnAUgZFV_Wb267U3B9HvT6eA1cavZjdGnF08ll4jyd2_hWSQGEPua80NLK80nACnHPyoUkCIJT5gvrRj1lzD3OAC7bYF4MtyAEilqrJd0q-xQWiAKGnVSk4neMMiw1wSTsy8to8SxNu6bAZgBPkkegp6VXxMKLEUyl0BHYVaMlonShhel" alt="Dewi Sekar Wangi"><div><span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">Dewi Sekar Wangi</span><span class="font-body-sm text-body-sm text-outline">dewi.sekar@student.sch.id</span></div></div></td><td class="py-3.5 px-4"><span class="font-label-md text-label-md font-semibold text-on-surface">20241004</span><span class="block font-body-sm text-body-sm text-outline">0079018420</span></td><td class="py-3.5 px-4"><span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">XI RPL 1</span></td><td class="py-3.5 px-4"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary-container"></span><span class="font-body-md text-body-md text-on-surface">Rekayasa Perangkat Lunak</span></div></td><td class="py-3.5 px-4 text-center"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif</span></td><td class="py-3.5 px-4 text-center"><div class="inline-flex items-center justify-center gap-1.5"><button onclick="openDetailModal(this)" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all flex items-center justify-center" title="Lihat Detail"><span class="material-symbols-outlined text-[19px]">visibility</span></button><button onclick="openEditModal(this)" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all flex items-center justify-center" title="Edit Siswa"><span class="material-symbols-outlined text-[19px]">edit_note</span></button><button onclick="openDeleteModal(this)" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all flex items-center justify-center" title="Hapus Siswa"><span class="material-symbols-outlined text-[19px]">delete_outline</span></button></div></td></tr><tr class="hover:bg-surface-container-low/60 transition-colors" data-id="5" data-nama="Fajar Ramadhan" data-nis="20241005" data-nisn="0084729103" data-kelas="XI TKJ 2" data-jurusan="Teknik Komputer &amp; Jaringan" data-email="fajar.ramadhan@student.sch.id" data-status="Aktif"><td class="py-3.5 px-4 text-center text-outline font-label-md">05</td><td class="py-3.5 px-4"><div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center font-label-lg font-bold text-primary">FR</div><div><span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">Fajar Ramadhan</span><span class="font-body-sm text-body-sm text-outline">fajar.ramadhan@student.sch.id</span></div></div></td><td class="py-3.5 px-4"><span class="font-label-md text-label-md font-semibold text-on-surface">20241005</span><span class="block font-body-sm text-body-sm text-outline">0084729103</span></td><td class="py-3.5 px-4"><span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">XI TKJ 2</span></td><td class="py-3.5 px-4"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary-container"></span><span class="font-body-md text-body-md text-on-surface">Teknik Komputer &amp; Jaringan</span></div></td><td class="py-3.5 px-4 text-center"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif</span></td><td class="py-3.5 px-4 text-center"><div class="inline-flex items-center justify-center gap-1.5"><button onclick="openDetailModal(this)" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all flex items-center justify-center" title="Lihat Detail"><span class="material-symbols-outlined text-[19px]">visibility</span></button><button onclick="openEditModal(this)" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all flex items-center justify-center" title="Edit Siswa"><span class="material-symbols-outlined text-[19px]">edit_note</span></button><button onclick="openDeleteModal(this)" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all flex items-center justify-center" title="Hapus Siswa"><span class="material-symbols-outlined text-[19px]">delete_outline</span></button></div></td></tr><tr class="hover:bg-surface-container-low/60 transition-colors" data-id="6" data-nama="Gita Safitri" data-nis="20241006" data-nisn="0073281094" data-kelas="XII DKV 1" data-jurusan="Desain Komunikasi Visual" data-email="gita.safitri@student.sch.id" data-status="Nonaktif"><td class="py-3.5 px-4 text-center text-outline font-label-md">06</td><td class="py-3.5 px-4"><div class="flex items-center gap-3"><img class="w-9 h-9 rounded-full object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAW2YweGtav9K932EnvK9xGyCW5004zBctULuqMl2ZSmoC2cXYKDruVPW06JCpekmE8xGUp-NSc6pSbvgDLTw2fCxL7OutLndBBUjvbs0eOBhYQKwDO0jF32AEt7PGWtG-iu8-OqvI5e7v8ixJ4Nla3R0t7FS69TjVtoeG_hKJ4r18ZgZ88R3JXKY3osjOqmQKRuLxZb-QSnYUTmHYbARqZUWy68qMwC7CEFcHKjpzTHKBDtoaGHxGl" alt="Gita Safitri"><div><span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">Gita Safitri</span><span class="font-body-sm text-body-sm text-outline">gita.safitri@student.sch.id</span></div></div></td><td class="py-3.5 px-4"><span class="font-label-md text-label-md font-semibold text-on-surface">20241006</span><span class="block font-body-sm text-body-sm text-outline">0073281094</span></td><td class="py-3.5 px-4"><span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">XII DKV 1</span></td><td class="py-3.5 px-4"><div class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-body-md text-body-md text-on-surface">Desain Komunikasi Visual</span></div></td><td class="py-3.5 px-4 text-center"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container text-error font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-error"></span>Nonaktif</span></td><td class="py-3.5 px-4 text-center"><div class="inline-flex items-center justify-center gap-1.5"><button onclick="openDetailModal(this)" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all flex items-center justify-center" title="Lihat Detail"><span class="material-symbols-outlined text-[19px]">visibility</span></button><button onclick="openEditModal(this)" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all flex items-center justify-center" title="Edit Siswa"><span class="material-symbols-outlined text-[19px]">edit_note</span></button><button onclick="openDeleteModal(this)" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all flex items-center justify-center" title="Hapus Siswa"><span class="material-symbols-outlined text-[19px]">delete_outline</span></button></div></td></tr></tbody></table></div><div class="p-space-md bg-surface-container-lowest flex flex-col sm:flex-row items-center justify-between gap-space-sm border-t border-surface-container-low"><p class="font-body-sm text-body-sm text-on-surface-variant">Menampilkan <span class="font-bold text-on-surface">1 - 6</span> dari <span class="font-bold text-on-surface">1.248</span> siswa terdaftar</p><div class="flex items-center gap-1.5"><button class="h-8 px-2.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container disabled:opacity-40 font-label-md text-label-md flex items-center gap-1 transition-all" disabled=""><span class="material-symbols-outlined text-[16px]">chevron_left</span><span class="">Prev</span></button><button class="h-8 w-8 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold shadow-sm">1</button><button class="h-8 w-8 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all">2</button><button class="h-8 w-8 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all">3</button><span class="px-1 text-outline font-label-md">...</span><button class="h-8 w-8 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-all">208</button><button class="h-8 px-2.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md flex items-center gap-1 transition-all"><span class="">Next</span><span class="material-symbols-outlined text-[16px]">chevron_right</span></button></div></div></div></div>
+<!-- Modal Tambah Siswa --><div id="modalTambahSiswa" class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/50 backdrop-blur-sm hidden" onclick="if(event.target===this) closeAddModal()"><div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl shadow-xl border border-surface-container overflow-hidden animate-in fade-in zoom-in-95"><div class="px-6 py-4 border-b border-surface-container flex items-center justify-between bg-surface-container-low/50"><div class="flex items-center gap-2.5"><div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary"><span class="material-symbols-outlined text-[20px]">person_add</span></div><div><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Tambah Siswa Baru</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Lengkapi data pokok akun peserta didik</p></div></div><button onclick="closeAddModal()" class="w-8 h-8 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container flex items-center justify-center transition-all"><span class="material-symbols-outlined text-[20px]">close</span></button></div><form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); submitAddStudent();"><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Nama Siswa <span class="text-error">*</span></label><input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="addNama" placeholder="misal: Raihan Firmansyah" required="" type="text"></div><div class="grid grid-cols-2 gap-3"><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">NIS <span class="text-error">*</span></label><input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="addNIS" placeholder="20241007" required="" type="number"></div><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">NISN <span class="text-error">*</span></label><input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="addNISN" placeholder="0081234900" required="" type="number"></div></div><div class="grid grid-cols-2 gap-3"><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Kelas <span class="text-error">*</span></label><div class="relative"><select class="w-full h-10 pl-3 pr-7 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none appearance-none cursor-pointer" id="addKelas" required=""><option value="">Pilih Kelas...</option><option value="X RPL 1">X RPL 1</option><option value="X TKJ 1">X TKJ 1</option><option value="XI RPL 1">XI RPL 1</option><option value="XI TKJ 2">XI TKJ 2</option><option value="XII RPL 1">XII RPL 1</option><option value="XII DKV 1">XII DKV 1</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span></div></div><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Jurusan <span class="text-error">*</span></label><div class="relative"><select class="w-full h-10 pl-3 pr-7 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none appearance-none cursor-pointer" id="addJurusan" required=""><option value="">Pilih Jurusan...</option><option value="Rekayasa Perangkat Lunak">Rekayasa Perangkat Lunak</option><option value="Teknik Komputer &amp; Jaringan">Teknik Komputer &amp; Jaringan</option><option value="Desain Komunikasi Visual">Desain Komunikasi Visual</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span></div></div></div><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Email / Username</label><div class="relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">alternate_email</span><input class="w-full h-10 pl-9 pr-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest transition-all" id="addEmail" placeholder="nama.siswa@student.sch.id" type="email"></div></div><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Password Default</label><div class="relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">key</span><input class="w-full h-10 pl-9 pr-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none transition-all" id="addPassword" type="text" value="SMKPlanner2025#"></div></div><div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low/70"><div><span class="font-label-md text-label-md font-semibold text-on-surface block leading-tight">Status Siswa</span><span class="font-body-sm text-body-sm text-on-surface-variant">Aktifkan hak akses masuk portal</span></div><div class="relative"><select id="addStatus" class="h-9 px-3 bg-surface-container-lowest border border-surface-container-high rounded-lg font-label-md text-label-md text-on-surface focus:outline-none"><option value="Aktif">Aktif</option><option value="Nonaktif">Nonaktif</option></select></div></div><div class="flex items-center justify-end gap-2.5 pt-3 border-t border-surface-container"><button type="button" onclick="closeAddModal()" class="px-4 h-10 rounded-lg bg-surface-container-high text-on-surface-variant hover:bg-surface-dim font-label-lg text-label-lg transition-all">Batal</button><button type="submit" class="px-5 h-10 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-sm flex items-center gap-1.5 active:scale-95 transition-all"><span class="material-symbols-outlined text-[18px]">save</span><span class="">Simpan Siswa</span></button></div></form></div></div><!-- Modal Detail Siswa --><div id="modalDetailSiswa" class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/50 backdrop-blur-sm hidden" onclick="if(event.target===this) closeDetailModal()"><div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl shadow-xl border border-surface-container overflow-hidden animate-in fade-in zoom-in-95"><div class="px-6 py-4 border-b border-surface-container flex items-center justify-between bg-surface-container-low/50"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[22px]">badge</span><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Detail Data Siswa</h3></div><button onclick="closeDetailModal()" class="w-8 h-8 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container flex items-center justify-center transition-all"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="p-6 flex flex-col gap-5"><div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-low/60"><div id="detailAvatar" class="w-16 h-16 rounded-full bg-primary-fixed text-primary flex items-center justify-center text-xl font-bold shrink-0 overflow-hidden ring-2 ring-primary-container/20"></div><div><h4 id="detailNama" class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight"></h4><p id="detailEmail" class="font-body-sm text-body-sm text-outline"></p><div class="mt-1.5 flex items-center gap-2"><span id="detailBadgeStatus" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full font-label-sm text-label-sm font-semibold"></span><span id="detailBadgeKelas" class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold"></span></div></div></div><div class="grid grid-cols-2 gap-3.5 bg-surface-container-lowest p-1 rounded-xl"><div class="p-3 rounded-lg bg-surface-container-low/40"><p class="font-label-sm text-label-sm text-outline">Nomor Induk Siswa (NIS)</p><p id="detailNIS" class="font-label-lg text-label-lg font-bold text-on-surface mt-0.5"></p></div><div class="p-3 rounded-lg bg-surface-container-low/40"><p class="font-label-sm text-label-sm text-outline">NISN Nasional</p><p id="detailNISN" class="font-label-lg text-label-lg font-bold text-on-surface mt-0.5"></p></div><div class="p-3 rounded-lg bg-surface-container-low/40 col-span-2"><p class="font-label-sm text-label-sm text-outline">Kompetensi Keahlian (Jurusan)</p><p id="detailJurusan" class="font-label-lg text-label-lg font-bold text-on-surface mt-0.5"></p></div><div class="p-3 rounded-lg bg-surface-container-low/40 col-span-2"><p class="font-label-sm text-label-sm text-outline">Tahun Masuk / Status Registrasi</p><p class="font-body-md text-body-md text-on-surface mt-0.5">TA 2024/2025 Genap • Terverifikasi Dapodik</p></div></div><div class="flex items-center justify-end pt-2 border-t border-surface-container"><button onclick="closeDetailModal()" class="px-5 h-10 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface font-label-lg text-label-lg transition-all">Tutup</button></div></div></div></div><!-- Modal Edit Siswa --><div id="modalEditSiswa" class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/50 backdrop-blur-sm hidden" onclick="if(event.target===this) closeEditModal()"><div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl shadow-xl border border-surface-container overflow-hidden animate-in fade-in zoom-in-95"><div class="px-6 py-4 border-b border-surface-container flex items-center justify-between bg-surface-container-low/50"><div class="flex items-center gap-2.5"><div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[20px]">edit_note</span></div><div><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Edit Data Siswa</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Perbarui informasi biodata dan status akun</p></div></div><button onclick="closeEditModal()" class="w-8 h-8 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container flex items-center justify-center transition-all"><span class="material-symbols-outlined text-[20px]">close</span></button></div><form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); submitEditStudent();"><input type="hidden" id="editTargetId"><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Nama Siswa <span class="text-error">*</span></label><input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary transition-all" id="editNama" required="" type="text"></div><div class="grid grid-cols-2 gap-3"><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">NIS <span class="text-error">*</span></label><input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" id="editNIS" required="" type="number"></div><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">NISN <span class="text-error">*</span></label><input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" id="editNISN" required="" type="number"></div></div><div class="grid grid-cols-2 gap-3"><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Kelas <span class="text-error">*</span></label><div class="relative"><select class="w-full h-10 pl-3 pr-7 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none appearance-none cursor-pointer" id="editKelas" required=""><option value="X RPL 1">X RPL 1</option><option value="X TKJ 1">X TKJ 1</option><option value="XI RPL 1">XI RPL 1</option><option value="XI TKJ 2">XI TKJ 2</option><option value="XII RPL 1">XII RPL 1</option><option value="XII DKV 1">XII DKV 1</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span></div></div><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Jurusan <span class="text-error">*</span></label><div class="relative"><select class="w-full h-10 pl-3 pr-7 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none appearance-none cursor-pointer" id="editJurusan" required=""><option value="Rekayasa Perangkat Lunak">Rekayasa Perangkat Lunak</option><option value="Teknik Komputer &amp; Jaringan">Teknik Komputer &amp; Jaringan</option><option value="Desain Komunikasi Visual">Desain Komunikasi Visual</option></select><span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span></div></div></div><div><label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1">Email / Username</label><input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" id="editEmail" type="email"></div><div class="flex items-center justify-between p-3 rounded-lg bg-surface-container-low/70"><div><span class="font-label-md text-label-md font-semibold text-on-surface block leading-tight">Status Siswa</span><span class="font-body-sm text-body-sm text-on-surface-variant">Hak akses login siswa</span></div><div class="relative"><select id="editStatus" class="h-9 px-3 bg-surface-container-lowest border border-surface-container-high rounded-lg font-label-md text-label-md text-on-surface focus:outline-none"><option value="Aktif">Aktif</option><option value="Nonaktif">Nonaktif</option></select></div></div><div class="flex items-center justify-end gap-2.5 pt-3 border-t border-surface-container"><button type="button" onclick="closeEditModal()" class="px-4 h-10 rounded-lg bg-surface-container-high text-on-surface-variant hover:bg-surface-dim font-label-lg text-label-lg transition-all">Batal</button><button type="submit" class="px-5 h-10 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-sm flex items-center gap-1.5 active:scale-95 transition-all"><span class="material-symbols-outlined text-[18px]">check</span><span class="">Simpan Perubahan</span></button></div></form></div></div><!-- Modal Konfirmasi Hapus Siswa --><div id="modalHapusSiswa" class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/50 backdrop-blur-sm hidden" onclick="if(event.target===this) closeDeleteModal()"><div class="bg-surface-container-lowest w-full max-w-md rounded-2xl shadow-xl border border-surface-container p-6 animate-in fade-in zoom-in-95"><div class="flex flex-col items-center text-center gap-3"><div class="w-12 h-12 rounded-full bg-error-container text-error flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-[28px]">delete_forever</span></div><div><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Hapus Siswa</h3><p class="font-body-md text-body-md text-on-surface-variant mt-1.5">Apakah Anda yakin ingin menghapus data siswa <strong id="deleteStudentName" class="text-on-surface"></strong>? Tindakan ini tidak dapat dibatalkan.</p></div><div class="flex items-center justify-center gap-3 w-full mt-3"><button type="button" onclick="closeDeleteModal()" class="flex-1 h-10 rounded-lg bg-surface-container-high hover:bg-surface-dim text-on-surface font-label-lg text-label-lg transition-all">Batal</button><button type="button" onclick="confirmDeleteStudent()" class="flex-1 h-10 rounded-lg bg-error hover:opacity-90 text-on-error font-label-lg text-label-lg shadow-sm transition-all">Hapus</button></div></div></div></div></div><script>
+  let currentRowElement = null;
+
+  function openAddModal() {
+    document.getElementById('modalTambahSiswa').classList.remove('hidden');
+    document.getElementById('addNama').focus();
+  }
+  function closeAddModal() {
+    document.getElementById('modalTambahSiswa').classList.add('hidden');
+  }
+
+  function submitAddStudent() {
+    const nama = document.getElementById('addNama').value;
+    const nis = document.getElementById('addNIS').value;
+    const nisn = document.getElementById('addNISN').value;
+    const kelas = document.getElementById('addKelas').value;
+    const jurusan = document.getElementById('addJurusan').value;
+    const email = document.getElementById('addEmail').value || `${nama.toLowerCase().replace(/\s+/g, '.')}@student.sch.id`;
+    const status = document.getElementById('addStatus').value;
+
+    const tbody = document.getElementById('studentTableBody');
+    const newId = Date.now();
+    const newRow = document.createElement('tr');
+    newRow.className = 'hover:bg-surface-container-low/60 transition-colors animate-pulse';
+    newRow.setAttribute('data-id', newId);
+    newRow.setAttribute('data-nama', nama);
+    newRow.setAttribute('data-nis', nis);
+    newRow.setAttribute('data-nisn', nisn);
+    newRow.setAttribute('data-kelas', kelas);
+    newRow.setAttribute('data-jurusan', jurusan);
+    newRow.setAttribute('data-email', email);
+    newRow.setAttribute('data-status', status);
+
+    const statusBadge = status === 'Aktif' 
+      ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif</span>`
+      : `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container text-error font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-error"></span>Nonaktif</span>`;
+
+    newRow.innerHTML = `
+      <td class="py-3.5 px-4 text-center text-outline font-label-md">Baru</td>
+      <td class="py-3.5 px-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-label-md">
+            ${nama.charAt(0).toUpperCase()}
+          </div>
+          <div>
+            <span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">${nama}</span>
+            <span class="font-body-sm text-body-sm text-outline">${email}</span>
+          </div>
+        </div>
+      </td>
+      <td class="py-3.5 px-4">
+        <span class="font-label-md text-label-md font-semibold text-on-surface">${nis}</span>
+        <span class="block font-body-sm text-body-sm text-outline">${nisn}</span>
+      </td>
+      <td class="py-3.5 px-4">
+        <span class="px-2.5 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">${kelas}</span>
+      </td>
+      <td class="py-3.5 px-4">
+        <div class="flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+          <span class="font-body-md text-body-md text-on-surface">${jurusan}</span>
+        </div>
+      </td>
+      <td class="py-3.5 px-4 text-center">
+        ${statusBadge}
+      </td>
+      <td class="py-3.5 px-4 text-center">
+        <div class="inline-flex items-center justify-center gap-1.5">
+          <button onclick="openDetailModal(this)" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all flex items-center justify-center" title="Lihat Detail">
+            <span class="material-symbols-outlined text-[19px]">visibility</span>
+          </button>
+          <button onclick="openEditModal(this)" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all flex items-center justify-center" title="Edit Siswa">
+            <span class="material-symbols-outlined text-[19px]">edit_note</span>
+          </button>
+          <button onclick="openDeleteModal(this)" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all flex items-center justify-center" title="Hapus Siswa">
+            <span class="material-symbols-outlined text-[19px]">delete_outline</span>
+          </button>
+        </div>
+      </td>
+    `;
+
+    tbody.insertBefore(newRow, tbody.firstChild);
+    closeAddModal();
+    setTimeout(() => newRow.classList.remove('animate-pulse'), 1200);
+  }
+
+  function openDetailModal(btn) {
+    const tr = btn.closest('tr');
+    const nama = tr.getAttribute('data-nama');
+    const nis = tr.getAttribute('data-nis');
+    const nisn = tr.getAttribute('data-nisn');
+    const kelas = tr.getAttribute('data-kelas');
+    const jurusan = tr.getAttribute('data-jurusan');
+    const email = tr.getAttribute('data-email');
+    const status = tr.getAttribute('data-status');
+    const avatarImg = tr.querySelector('img');
+
+    document.getElementById('detailNama').textContent = nama;
+    document.getElementById('detailEmail').textContent = email;
+    document.getElementById('detailNIS').textContent = nis;
+    document.getElementById('detailNISN').textContent = nisn;
+    document.getElementById('detailKelas').textContent = kelas;
+    document.getElementById('detailJurusan').textContent = jurusan;
+    document.getElementById('detailBadgeKelas').textContent = kelas;
+    
+    const badgeStatus = document.getElementById('detailBadgeStatus');
+    if (status === 'Aktif') {
+      badgeStatus.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold';
+      badgeStatus.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif';
+    } else {
+      badgeStatus.className = 'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-error font-label-sm text-label-sm font-semibold';
+      badgeStatus.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-error"></span>Nonaktif';
+    }
+
+    const avatarDiv = document.getElementById('detailAvatar');
+    if (avatarImg) {
+      avatarDiv.innerHTML = `<img src="${avatarImg.src}" class="w-full h-full object-cover" />`;
+    } else {
+      avatarDiv.innerHTML = `<span>${nama.charAt(0).toUpperCase()}</span>`;
+    }
+
+    document.getElementById('modalDetailSiswa').classList.remove('hidden');
+  }
+  function closeDetailModal() {
+    document.getElementById('modalDetailSiswa').classList.add('hidden');
+  }
+
+  function openEditModal(btn) {
+    currentRowElement = btn.closest('tr');
+    document.getElementById('editNama').value = currentRowElement.getAttribute('data-nama');
+    document.getElementById('editNIS').value = currentRowElement.getAttribute('data-nis');
+    document.getElementById('editNISN').value = currentRowElement.getAttribute('data-nisn');
+    document.getElementById('editKelas').value = currentRowElement.getAttribute('data-kelas');
+    document.getElementById('editJurusan').value = currentRowElement.getAttribute('data-jurusan');
+    document.getElementById('editEmail').value = currentRowElement.getAttribute('data-email');
+    document.getElementById('editStatus').value = currentRowElement.getAttribute('data-status');
+    document.getElementById('modalEditSiswa').classList.remove('hidden');
+  }
+  function closeEditModal() {
+    document.getElementById('modalEditSiswa').classList.add('hidden');
+  }
+
+  function submitEditStudent() {
+    if (!currentRowElement) return;
+    const nama = document.getElementById('editNama').value;
+    const nis = document.getElementById('editNIS').value;
+    const nisn = document.getElementById('editNISN').value;
+    const kelas = document.getElementById('editKelas').value;
+    const jurusan = document.getElementById('editJurusan').value;
+    const email = document.getElementById('editEmail').value;
+    const status = document.getElementById('editStatus').value;
+
+    currentRowElement.setAttribute('data-nama', nama);
+    currentRowElement.setAttribute('data-nis', nis);
+    currentRowElement.setAttribute('data-nisn', nisn);
+    currentRowElement.setAttribute('data-kelas', kelas);
+    currentRowElement.setAttribute('data-jurusan', jurusan);
+    currentRowElement.setAttribute('data-email', email);
+    currentRowElement.setAttribute('data-status', status);
+
+    currentRowElement.children[1].querySelector('span.font-headline-sm').textContent = nama;
+    currentRowElement.children[1].querySelector('span.font-body-sm').textContent = email;
+    currentRowElement.children[2].children[0].textContent = nis;
+    currentRowElement.children[2].children[1].textContent = nisn;
+    currentRowElement.children[3].children[0].textContent = kelas;
+    currentRowElement.children[4].querySelector('span.font-body-md').textContent = jurusan;
+
+    const statusCell = currentRowElement.children[5];
+    if (status === 'Aktif') {
+      statusCell.innerHTML = `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Aktif</span>`;
+    } else {
+      statusCell.innerHTML = `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container text-error font-label-sm text-label-sm font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-error"></span>Nonaktif</span>`;
+    }
+
+    closeEditModal();
+  }
+
+  function openDeleteModal(btn) {
+    currentRowElement = btn.closest('tr');
+    const nama = currentRowElement.getAttribute('data-nama');
+    document.getElementById('deleteStudentName').textContent = nama;
+    document.getElementById('modalHapusSiswa').classList.remove('hidden');
+  }
+  function closeDeleteModal() {
+    document.getElementById('modalHapusSiswa').classList.add('hidden');
+  }
+  function confirmDeleteStudent() {
+    if (currentRowElement) {
+      currentRowElement.remove();
+      currentRowElement = null;
+    }
+    closeDeleteModal();
+  }
+
+  function filterTable() {
+    const search = document.getElementById('tableSearch')?.value.toLowerCase() || '';
+    const kelas = document.getElementById('filterKelasSelect')?.value || 'Semua';
+    const jurusan = document.getElementById('filterJurusanSelect')?.value || 'Semua';
+    const status = document.getElementById('filterStatusSelect')?.value || 'Semua';
+
+    const rows = document.querySelectorAll('#studentTableBody tr');
+    rows.forEach(r => {
+      const rNama = (r.getAttribute('data-nama') || '').toLowerCase();
+      const rNIS = (r.getAttribute('data-nis') || '').toLowerCase();
+      const rNISN = (r.getAttribute('data-nisn') || '').toLowerCase();
+      const rKelas = r.getAttribute('data-kelas') || '';
+      const rJurusan = r.getAttribute('data-jurusan') || '';
+      const rStatus = r.getAttribute('data-status') || '';
+
+      const matchSearch = rNama.includes(search) || rNIS.includes(search) || rNISN.includes(search);
+      const matchKelas = kelas === 'Semua' || rKelas.startsWith(kelas);
+      const matchJurusan = jurusan === 'Semua' || rJurusan.includes(jurusan);
+      const matchStatus = status === 'Semua' || rStatus === status;
+
+      r.style.display = (matchSearch && matchKelas && matchJurusan && matchStatus) ? '' : 'none';
+    });
+  }
+
+  function exportTable() {
+    alert('Ekspor data siswa dalam format spreadsheet (.xlsx) siap diunduh.');
+  }
+</script>
+<script>
+  function toggleFormHighlight() {
+    const formSection = document.getElementById('formSection');
+    const inputNama = document.getElementById('inputNama');
+    if (formSection) {
+      formSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      inputNama.focus();
+    }
+  }
+
+  function handleSaveStudent() {
+    const nama = document.getElementById('inputNama').value;
+    const nis = document.getElementById('inputNIS').value;
+    const nisn = document.getElementById('inputNISN').value;
+    const kelas = document.getElementById('inputKelas').value;
+    const jurusan = document.getElementById('inputJurusan').value;
+    const email = document.getElementById('inputEmail').value || `${nama.toLowerCase().replace(/\s+/g, '.')}@student.sch.id`;
+
+    if (!nama || !nis || !kelas || !jurusan) {
+      return;
+    }
+
+    const tbody = document.getElementById('studentTableBody');
+    const newRow = document.createElement('tr');
+    newRow.className = "hover:bg-surface-container-low/60 transition-colors animate-pulse";
+    newRow.innerHTML = `
+      <td class="py-3.5 px-4 text-center text-outline font-label-md">Baru</td>
+      <td class="py-3.5 px-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-label-md">
+            ${nama.charAt(0).toUpperCase()}
+          </div>
+          <div>
+            <span class="font-headline-sm text-headline-sm text-on-surface block leading-tight font-semibold">${nama}</span>
+            <span class="font-body-sm text-body-sm text-outline">${email}</span>
+          </div>
+        </div>
+      </td>
+      <td class="py-3.5 px-4">
+        <span class="font-label-md text-label-md font-semibold text-on-surface">${nis}</span>
+        <span class="block font-body-sm text-body-sm text-outline">${nisn || '-'}</span>
+      </td>
+      <td class="py-3.5 px-4">
+        <span class="px-2 py-1 rounded bg-surface-container-high font-label-sm text-label-sm font-semibold text-on-surface-variant">${kelas}</span>
+      </td>
+      <td class="py-3.5 px-4">
+        <div class="flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+          <span class="font-body-md text-body-md text-on-surface">${jurusan}</span>
+        </div>
+      </td>
+      <td class="py-3.5 px-4 text-center">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm font-semibold">
+          <span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+          Aktif
+        </span>
+      </td>
+      <td class="py-3.5 px-4">
+        <div class="flex items-center justify-center gap-1">
+          <button title="Lihat Profil" class="p-1.5 rounded-lg text-outline hover:text-primary hover:bg-surface-container transition-all">
+            <span class="material-symbols-outlined text-[19px]">visibility</span>
+          </button>
+          <button title="Edit Siswa" class="p-1.5 rounded-lg text-outline hover:text-secondary hover:bg-surface-container transition-all">
+            <span class="material-symbols-outlined text-[19px]">edit_note</span>
+          </button>
+          <button title="Hapus Data" class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-all" onclick="this.closest('tr').remove()">
+            <span class="material-symbols-outlined text-[19px]">delete_outline</span>
+          </button>
+        </div>
+      </td>
+    `;
+
+    tbody.insertBefore(newRow, tbody.firstChild);
+    document.getElementById('studentQuickForm').reset();
+    setTimeout(() => {
+      newRow.classList.remove('animate-pulse');
+    }, 1500);
+  }
+
+  // Quick Client-Side Table Filter Simulation
+  document.getElementById('searchInput')?.addEventListener('input', function(e) {
+    const val = e.target.value.toLowerCase();
+    const rows = document.querySelectorAll('#studentTableBody tr');
+    rows.forEach(r => {
+      const txt = r.textContent.toLowerCase();
+      r.style.display = txt.includes(val) ? '' : 'none';
+    });
+  });
+</script></main></div>
+
