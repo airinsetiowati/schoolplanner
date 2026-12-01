@@ -6,12 +6,16 @@
   "scripts": {
     "start": "node server.js",
     "seed": "node scripts/seed-admin.js",
-    "test": "node --test tests/auth.test.js tests/academic.test.js"
+    "test": "node --test tests/auth.test.js tests/academic.test.js",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "keywords": [],
   "type": "commonjs",
   "devDependencies": {
-    "tailwindcss": "^3.4.17"
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.2.11",
+    "@vitejs/plugin-react": "^4.3.1"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3"

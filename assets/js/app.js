@@ -224,7 +224,7 @@
     const roleLabel = roleNode ? roleNode.textContent.trim() : 'Akun Sekolah';
 
     const profileHref = role === 'login' ? '#' : 'profil.html';
-    const logoutHref = role === 'login' ? '#' : '../../index.html?logout=1';
+    const logoutHref = role === 'login' ? '#' : 'index.html?logout=1';
 
     pop.innerHTML =
       `<div class="app-popover-title">` +
@@ -1485,7 +1485,7 @@
           sessionStorage.removeItem('sp_user');
           await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' });
         } catch (_) {}
-        window.location.href = '../../index.html?logout=1';
+        window.location.href = 'index.html?logout=1';
       });
     });
   }
@@ -1501,7 +1501,7 @@
     };
     const response = await fetch(url, opts);
     if (response.status === 401 && !isLoginPage) {
-      window.location.replace('../../index.html?auth=required');
+      window.location.replace('index.html?auth=required');
       throw new Error('Sesi berakhir. Mengalihkan ke halaman masuk...');
     }
     const data = await response.json().catch(() => ({}));
@@ -2094,7 +2094,7 @@
     authCheckPromise = fetch('/api/auth/me', { credentials: 'same-origin' })
       .then(async (res) => {
         if (!res.ok) {
-          window.location.replace('../../index.html?auth=required');
+          window.location.replace('index.html?auth=required');
           return null;
         }
         const data = await res.json();
@@ -2104,7 +2104,7 @@
         }
         const user = data.user;
         if (!user || user.role !== role) {
-          const target = user?.role ? `../${user.role}/dashboard.html?denied=1` : '../../index.html?auth=required';
+          const target = user?.role ? `${user.role}/dashboard.html?denied=1` : 'index.html?auth=required';
           window.location.replace(target);
           return null;
         }
