@@ -95,6 +95,14 @@
     toast(String(message == null ? '' : message), { title: 'Informasi', duration: 4800 });
   };
   window.SchoolPlanner = window.SchoolPlanner || {};
+  window.SchoolPlanner.apiBase = (window.SCHOOLPLANNER_API_BASE || '').replace(/\/+$/, '');
+  window.SchoolPlanner.apiUrl = function (path) {
+    const value = String(path || '');
+    if (/^https?:\/\//i.test(value)) return value;
+    const base = window.SchoolPlanner.apiBase || '';
+    if (!base) return value;
+    return base + (value.startsWith('/') ? value : '/' + value);
+  };
   window.SchoolPlanner.toast = toast;
 
   /* --------------------------------------------------------------- drawer */
@@ -1483,7 +1491,7 @@
         try {
           sessionStorage.removeItem('sp_role');
           sessionStorage.removeItem('sp_user');
-          await fetch('/api/auth/logout', { method: 'POST', credentials: 'same-origin' });
+          await fetch(window.SchoolPlanner.apiUrl('/api/auth/logout'), { method: 'POST', credentials: 'include' });
         } catch (_) {}
         window.location.href = 'index.html?logout=1';
       });
@@ -1492,14 +1500,14 @@
 
   async function apiFetch(url, options = {}) {
     const opts = {
-      credentials: 'same-origin',
+      credentials: 'include',
       ...options,
       headers: {
         ...(options.body && !(options.body instanceof FormData) ? { 'Content-Type': 'application/json' } : {}),
         ...(options.headers || {}),
       },
     };
-    const response = await fetch(url, opts);
+    const response = await fetch(window.SchoolPlanner.apiUrl(url), opts);
     if (response.status === 401 && !isLoginPage) {
       window.location.replace('index.html?auth=required');
       throw new Error('Sesi berakhir. Mengalihkan ke halaman masuk...');
@@ -2091,7 +2099,7 @@
     if (isLoginPage || !['admin', 'guru', 'siswa'].includes(role)) {
       return Promise.resolve(null);
     }
-    authCheckPromise = fetch('/api/auth/me', { credentials: 'same-origin' })
+    authCheckPromise = fetch(window.SchoolPlanner.apiUrl('/api/auth/me'), { credentials: 'include' })
       .then(async (res) => {
         if (!res.ok) {
           window.location.replace('index.html?auth=required');

@@ -67,11 +67,12 @@ function parseCookies(cookieHeader) {
  * Build Set-Cookie header string for the session token.
  */
 function serializeSessionCookie(token, options = {}) {
+  const sameSite = options.sameSite || 'Lax';
   const parts = [
     `${SESSION_COOKIE_NAME}=${encodeURIComponent(token)}`,
     'Path=/',
     'HttpOnly',
-    'SameSite=Lax',
+    `SameSite=${sameSite}`,
   ];
   if (options.maxAgeSeconds != null) {
     parts.push(`Max-Age=${Math.max(0, Math.floor(options.maxAgeSeconds))}`);
@@ -82,8 +83,19 @@ function serializeSessionCookie(token, options = {}) {
   return parts.join('; ');
 }
 
-function clearSessionCookie() {
-  return `${SESSION_COOKIE_NAME}=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0`;
+function clearSessionCookie(options = {}) {
+  const sameSite = options.sameSite || 'Lax';
+  const parts = [
+    `${SESSION_COOKIE_NAME}=`,
+    'Path=/',
+    'HttpOnly',
+    `SameSite=${sameSite}`,
+    'Max-Age=0',
+  ];
+  if (options.secure) {
+    parts.push('Secure');
+  }
+  return parts.join('; ');
 }
 
 /**

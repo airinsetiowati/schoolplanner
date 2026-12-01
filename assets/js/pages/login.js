@@ -108,10 +108,12 @@ async function handleLoginSubmit(event) {
   `;
 
   try {
-    const response = await fetch('/api/auth/login', {
+    const apiBase = (window.SCHOOLPLANNER_API_BASE || (window.SchoolPlanner && window.SchoolPlanner.apiBase) || '').replace(/\/+$/, '');
+    const loginUrl = apiBase ? apiBase + '/api/auth/login' : '/api/auth/login';
+    const response = await fetch(loginUrl, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      credentials: 'same-origin',
+      credentials: 'include',
       body: JSON.stringify({
         role: currentRole,
         identifier,

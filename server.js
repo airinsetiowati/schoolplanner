@@ -30,6 +30,25 @@ const { seedInitialAdmin } = require('./src/seed');
 const { handleAcademicApi } = require('./src/academic-routes');
 
 const ROOT_DIR = path.resolve(__dirname);
+
+function isHttpsRequest(req) {
+  if (req && req.socket && req.socket.encrypted) return true;
+  const forwarded = String((req && req.headers && req.headers['x-forwarded-proto']) || '')
+    .split(',')[0]
+    .trim()
+    .toLowerCase();
+  return forwarded === 'https';
+}
+
+function getAllowedOrigin(req) {
+  const configured = String(process.env.CORS_ORIGIN || process.env.FRONTEND_ORIGIN || '').trim();
+  const allowed = configured
+    ? configured.split(',').map((value) => value.trim()).filter(Boolean)
+    : ['https://airinsetiowati.github.io'];
+  const origin = req && req.headers ? req.headers.origin : '';
+  if (origin && allowed.includes(origin)) return origin;
+  return null;
+}
 const DUMMY_BCRYPT_HASH = '$2b$10$CwTycUXWue0Thq9StjUM0uJ8uT8pU4sZ2F1t3lM9c9zP7tQ8u7B6e';
 
 const MIME_TYPES = {
@@ -185,6 +204,34 @@ function createAppServer(options = {}) {
 
   const server = http.createServer(async (req, res) => {
     try {
+      const requestOrigin = req.headers.origin || '';
+      const allowedOrigin = getAllowedOrigin(req);
+      if (requestOrigin && allowedOrigin) {
+        res.setHeader('Access-Control-Allow-Origin', allowedOrigin);
+        res.setHeader('Access-Control-Allow-Credentials', 'true');
+        res.setHeader('Vary', 'Origin');
+      }
+      if (req.method === 'OPTIONS') {
+        if (requestOrigin && allowedOrigin) {
+          res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
+          res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+        }
+        res.statusCode = 204;
+        res.end();
+        return;
+      }
+
+      const secureRequest = isHttpsRequest(req);
+      const crossSiteRequest = Boolean(requestOrigin) && (() => {
+        try {
+          return new URL(requestOrigin).host !== String(req.headers.host || '').split(':')[0];
+        } catch (_) {
+          return false;
+        }
+      })();
+      const cookieSameSite = crossSiteRequest ? 'None' : 'Lax';
+      const cookieOptions = { secure: secureRequest, sameSite: cookieSameSite };
+
       const reqUrl = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
       const pathname = decodeURIComponent(reqUrl.pathname);
       const cookies = parseCookies(req.headers.cookie);
@@ -247,6 +294,8 @@ function createAppServer(options = {}) {
           const safeUser = getSafeUserById(db, candidate.id);
           const cookieHeader = serializeSessionCookie(session.token, {
             maxAgeSeconds: session.maxAgeSeconds,
+             secure: cookieOptions.secure,
+             sameSite: cookieOptions.sameSite,
           });
 
           return sendJson(
@@ -264,7 +313,7 @@ function createAppServer(options = {}) {
           if (rawToken) {
             deleteSessionByToken(db, rawToken);
           }
-          return sendJson(res, 200, { ok: true }, { 'Set-Cookie': clearSessionCookie() });
+          return sendJson(res, 200, { ok: true }, { 'Set-Cookie': clearSessionCookie(cookieOptions) });
         }
 
         if (pathname === '/api/config' && req.method === 'GET') {
@@ -277,7 +326,7 @@ function createAppServer(options = {}) {
               res,
               401,
               { error: 'Sesi tidak valid atau telah berakhir.' },
-              { 'Set-Cookie': clearSessionCookie() }
+              { 'Set-Cookie': clearSessionCookie(cookieOptions) }
             );
           }
           return sendJson(res, 200, { user: authContext.user, emailDomain: getConfiguredEmailDomain() });
@@ -913,7 +962,7 @@ function createAppServer(options = {}) {
         const indexPath = path.join(ROOT_DIR, 'index.html');
         return serveStaticFile(res, indexPath, {
           noStore: true,
-          extraHeaders: rawToken ? { 'Set-Cookie': clearSessionCookie() } : {},
+          extraHeaders: rawToken ? { 'Set-Cookie': clearSessionCookie(cookieOptions) } : {},
         });
       }
 
@@ -927,7 +976,7 @@ function createAppServer(options = {}) {
       if (protectedMatch) {
         const requiredRole = protectedMatch[1];
         if (!authContext) {
-          const headers = rawToken ? { 'Set-Cookie': clearSessionCookie() } : {};
+          const headers = rawToken ? { 'Set-Cookie': clearSessionCookie(cookieOptions) } : {};
           return redirect(res, '/index.html?auth=required', headers);
         }
         if (authContext.user.role !== requiredRole) {
@@ -978,7 +1027,7 @@ function createAppServer(options = {}) {
 
 async function startServer() {
   const port = Number(process.env.PORT || 3000);
-  const host = process.env.HOST || '127.0.0.1';
+  const host = process.env.HOST || '0.0.0.0';
   const db = createDatabase();
 
   // Initialize first Admin once if none exists (idempotent)
