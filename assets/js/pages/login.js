@@ -125,7 +125,17 @@ async function handleLoginSubmit(event) {
     const data = await response.json().catch(() => ({}));
     if (!response.ok) {
       resetSubmitButton(submitBtn);
-      showLoginError(data.error || 'Identitas atau kata sandi tidak valid.');
+      let message = data.error || 'Autentikasi gagal. Periksa kembali identitas dan kata sandi.';
+      if (response.status >= 500) {
+        message = data.error || 'Terjadi kesalahan pada server atau database. Hubungi Administrator.';
+      } else if (response.status === 404) {
+        message = data.error || 'Akun tidak ditemukan untuk peran yang dipilih.';
+      } else if (response.status === 401) {
+        message = data.error || 'Kata sandi tidak sesuai.';
+      } else if (response.status === 403) {
+        message = data.error || 'Akun tidak aktif atau akses ditolak.';
+      }
+      showLoginError(message);
       passwordInput.value = '';
       passwordInput.focus();
       return;
@@ -144,7 +154,9 @@ async function handleLoginSubmit(event) {
     window.location.href = data.redirectTo || `pages/${currentRole}/dashboard.html`;
   } catch (_) {
     resetSubmitButton(submitBtn);
-    showLoginError('Tidak dapat terhubung ke server autentikasi. Pastikan server aktif.');
+    showLoginError(
+      'Tidak dapat terhubung ke server autentikasi. Backend mungkin belum aktif atau URL API belum dikonfigurasi dengan benar.'
+    );
   }
 }
 

@@ -265,11 +265,14 @@ function createAppServer(options = {}) {
           }
 
           const candidate = findUserForLogin(db, role, identifier);
-          const hashToCheck = candidate ? candidate.password_hash : DUMMY_BCRYPT_HASH;
-          const passwordValid = await verifyPassword(password, hashToCheck);
+          if (!candidate) {
+            await verifyPassword(password, DUMMY_BCRYPT_HASH);
+            return sendJson(res, 404, { error: 'Akun tidak ditemukan untuk peran yang dipilih.' });
+          }
 
-          if (!candidate || !passwordValid) {
-            return sendJson(res, 401, { error: 'Identitas atau kata sandi tidak valid.' });
+          const passwordValid = await verifyPassword(password, candidate.password_hash);
+          if (!passwordValid) {
+            return sendJson(res, 401, { error: 'Kata sandi tidak sesuai.' });
           }
 
           if (candidate.status !== 'Aktif') {
